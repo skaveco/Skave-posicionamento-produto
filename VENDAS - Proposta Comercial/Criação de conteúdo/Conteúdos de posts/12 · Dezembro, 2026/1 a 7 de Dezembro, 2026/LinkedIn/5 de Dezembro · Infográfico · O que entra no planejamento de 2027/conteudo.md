@@ -17,7 +17,7 @@ link_arte:
 ## Texto publicável
 
 ### Anexo
-Imagem `arte/arte.png` (1080 × 1350), infográfico de antes e depois em duas colunas: "O que quase sempre entra" (meta, verba, contratação) e "O que quase nunca entra" (as 3 decisões de mensagem). Modo escuro, no padrão do modelo de infográfico (`Modelos de posts/LinkedIn-infografico.md`, gerador `gerar_lista.py`).
+Imagem `arte/arte.png` (1080 × 1350), infográfico "O planejamento de 2027": um círculo grande cheio (meta, verba, contratação, ferramenta nova, evento…) e um pequeno, vazio, para "A mensagem da empresa", com a frase "Tem espaço pra tudo. Menos pra decidir o que a empresa vai dizer." Estilo das referências Self:Creative (`Modelos de posts/LinkedIn-infografico/referencias/`), gerador `gerar_infografico.py`.
 
 ## Legenda
 
@@ -41,7 +41,7 @@ Qual dessas três já está no seu planejamento?
 
 ## Notas de produção
 
-Adaptação para o LinkedIn de [6 de Dezembro · Carrossel · 3 decisões sobre a mensagem do seu SaaS que quase ninguém coloca no](<../../6 de Dezembro · Carrossel · 3 decisões sobre a mensagem do seu SaaS que quase ninguém coloca no/conteudo.md>). No LinkedIn, o post é a legenda: as duas primeiras linhas fazem o gancho antes do "ver mais", o texto traz mais contexto que no Instagram, a chamada é para comentar e não há convite para seguir. Sem "tua" no texto. Até três hashtags no fim; link, se houver, no primeiro comentário. Arte refeita como infográfico em 30 de Novembro, 2026 (Ritter: no LinkedIn, só infográfico ou Tweet). Arte pronta em `arte/`; falta só a aprovação do texto.
+Adaptação para o LinkedIn de [6 de Dezembro · Carrossel · 3 decisões sobre a mensagem do seu SaaS que quase ninguém coloca no](<../../6 de Dezembro · Carrossel · 3 decisões sobre a mensagem do seu SaaS que quase ninguém coloca no/conteudo.md>). No LinkedIn, o post é a legenda: as duas primeiras linhas fazem o gancho antes do "ver mais", o texto traz mais contexto que no Instagram, a chamada é para comentar e não há convite para seguir. Sem "tua" no texto. Até três hashtags no fim; link, se houver, no primeiro comentário. Arte refeita em 30 de Novembro, 2026, no estilo das referências de infográfico que Ritter mandou (Self:Creative). Arte pronta em `arte/`; falta só a aprovação do texto.
 
 ## Base e dependências
 

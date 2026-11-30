@@ -17,7 +17,7 @@ link_arte:
 ## Texto publicável
 
 ### Anexo
-Imagem `arte/arte.png` (1080 × 1350), infográfico de antes e depois em duas colunas: "Na cabeça do fundador" e "Escrita, onde o time usa". Modo claro, no padrão do modelo de infográfico (`Modelos de posts/LinkedIn-infografico.md`, gerador `gerar_lista.py`).
+Imagem `arte/arte.png` (1080 × 1350), infográfico em rosca "Onde mora a explicação do seu SaaS:": fatias pequenas para site, proposta, time de vendas e apresentação, e quase tudo "Na cabeça do fundador", com a frase "Se o seu time ainda te liga pra explicar a empresa, a sua marca mora no seu celular." Estilo das referências Self:Creative (`Modelos de posts/LinkedIn-infografico/referencias/`), gerador `gerar_infografico.py`.
 
 ## Legenda
 
@@ -35,7 +35,7 @@ Quantas vezes nesta semana alguém do seu time te perguntou como responder um cl
 
 ## Notas de produção
 
-Adaptação para o LinkedIn de do Tweet do celular (que saiu do Instagram em 30 de Novembro, 2026; texto no histórico do Git). No LinkedIn, o post é a legenda: as duas primeiras linhas fazem o gancho antes do "ver mais", o texto traz mais contexto que no Instagram, a chamada é para comentar e não há convite para seguir. Sem "tua" no texto. Até três hashtags no fim; link, se houver, no primeiro comentário. Arte refeita como infográfico em 30 de Novembro, 2026 (Ritter: no LinkedIn, infográfico no formato das referências). Arte pronta em `arte/`; falta só a aprovação do texto.
+Adaptação para o LinkedIn de do Tweet do celular (que saiu do Instagram em 30 de Novembro, 2026; texto no histórico do Git). No LinkedIn, o post é a legenda: as duas primeiras linhas fazem o gancho antes do "ver mais", o texto traz mais contexto que no Instagram, a chamada é para comentar e não há convite para seguir. Sem "tua" no texto. Até três hashtags no fim; link, se houver, no primeiro comentário. Arte refeita em 30 de Novembro, 2026, no estilo das referências de infográfico que Ritter mandou (Self:Creative). Arte pronta em `arte/`; falta só a aprovação do texto.
 
 ## Base e dependências
 
