@@ -17,7 +17,7 @@ link_arte: https://claude.ai/artifact/SxYsCMmc5oB2Xgw7eb8Vdw#page-s1-7
 ## Texto publicável
 
 ### Slide 1
-**Título:** As 4 dúvidas que todo mundo tem antes de contratar um projeto de marca, respondidas por quem contratou 👉
+**Título:** As dúvidas que todo mundo tem antes de contratar um projeto de marca respondidas pelos meus clientes 👉
 
 ### Slide 2
 **1. "Vão entender o meu negócio?"**

@@ -17,7 +17,9 @@ link_arte: https://claude.ai/artifact/SxYsCMmc5oB2Xgw7eb8Vdw#page-s1-7
 ## Texto publicável
 
 ### Arte
-O seu produto ganhou três versões esse ano, e a sua home ainda explica a primeira. Se você cuidasse do produto do jeito que cuida da marca, ele ainda tava na versão 1.
+O seu produto ganhou três versões esse ano, e a sua home ainda explica a primeira.
+
+Se você cuidasse do produto do jeito que cuida da marca, ele ainda tava na versão 1.
 
 ## Legenda
 

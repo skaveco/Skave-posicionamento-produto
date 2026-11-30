@@ -17,7 +17,7 @@ link_arte: https://claude.ai/artifact/SxYsCMmc5oB2Xgw7eb8Vdw#page-s1-7
 ## Texto publicável
 
 ### Arte
-Se o seu time ainda te liga pra perguntar como explicar a empresa pro cliente, a sua marca mora no seu celular. E ele toca até nas férias.
+Se o seu time ainda te liga pra perguntar como explicar a empresa pro cliente, a sua marca mora no seu celular.
 
 ## Legenda
 

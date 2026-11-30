@@ -17,10 +17,10 @@ link_arte: https://claude.ai/artifact/SxYsCMmc5oB2Xgw7eb8Vdw#page-s1-7
 ## Texto publicável
 
 ### Slide 1
-**Título:** O seu SaaS cresceu, o time cresceu, a carteira cresceu. A marca ficou no tamanho do primeiro cliente 👉
+**Título:** É isso que rola quando seu SaaS cresce, o time cresce, a carteira cresce, mas marca ficou no tamanho do primeiro cliente 👉
 
 ### Slide 2
-**O cliente vê a marca antes do produto**
+**Primeiro ponto: O cliente vê a marca antes do produto**
 Antes de ver qualquer tela, ele passa pelo site, pelo seu Instagram e pela proposta. É ali que ele decide se a sua empresa parece do tamanho que ela tem.
 
 ### Slide 3

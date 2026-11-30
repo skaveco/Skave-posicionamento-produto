@@ -17,18 +17,18 @@ link_arte: https://claude.ai/artifact/SxYsCMmc5oB2Xgw7eb8Vdw#page-s1-7
 ## Texto publicável
 
 ### Slide 1
-**Título:** Em toda confraternização de fim de ano alguém vai te perguntar o que a tua empresa faz. E você tem uns dez segundos 👉
+**Título:** Toda festa de fim de ano alguém te pergunta o que você faz. É assim que você deve responder 👉
 
 ### Slide 2
 **A resposta mais comum é a lista**
 "A gente tem um sistema que faz gestão, financeiro, agenda, relatório…" Antes da terceira funcionalidade, a pessoa já tá procurando o garçom.
 
 ### Slide 3
-**Só que essa pessoa pode ser o seu próximo cliente**
+**Já parou pra pensar que essa pessoa pode ser seu próximo cliente?**
 Ou conhecer alguém que é. Nessas festas tem dono de empresa, parceiro, investidor e aquele cunhado que trabalha numa empresa que usa o seu concorrente.
 
 ### Slide 4
-**O que fica na cabeça**
+**É isso que fica na cabeça**
 Pra quem você faz e o problema que você tira da frente dele. "Eu ajudo clínica a parar de perder paciente que falta na consulta" a pessoa repete no dia seguinte. A lista, ela esquece antes da sobremesa.
 
 ### Slide 5

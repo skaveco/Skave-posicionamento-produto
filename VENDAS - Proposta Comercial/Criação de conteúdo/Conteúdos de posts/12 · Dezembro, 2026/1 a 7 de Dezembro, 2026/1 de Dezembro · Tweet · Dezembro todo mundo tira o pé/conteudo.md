@@ -17,7 +17,9 @@ link_arte: https://claude.ai/artifact/SxYsCMmc5oB2Xgw7eb8Vdw#page-s1-7
 ## Texto publicável
 
 ### Arte
-Dezembro todo mundo tira o pé. Eu acho o melhor mês pra decidir o que a sua empresa vai dizer em 2027, porque em janeiro você já vai estar correndo atrás de meta com a mesma frase de sempre.
+Dezembro todo mundo tira o pé.
+
+Eu acho o melhor mês pra decidir o que a sua empresa vai dizer em 2027, porque em janeiro você já vai estar correndo atrás de meta com a mesma frase de sempre.
 
 ## Legenda
 

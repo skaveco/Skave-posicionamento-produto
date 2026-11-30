@@ -17,7 +17,7 @@ link_arte: https://claude.ai/artifact/SxYsCMmc5oB2Xgw7eb8Vdw#page-s1-7
 ## Texto publicável
 
 ### Slide 1
-**Título:** Como colocar no papel a frase que vende o seu SaaS, em 3 passos. O terceiro é o que quase todo mundo pula 👉
+**Título:** Como colocar no papel a frase que vende o seu SaaS, em 3 passos 👉
 
 ### Slide 2
 **1. Junta o que o cliente já te disse**

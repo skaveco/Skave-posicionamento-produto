@@ -17,7 +17,9 @@ link_arte: https://claude.ai/artifact/SxYsCMmc5oB2Xgw7eb8Vdw#page-s1-7
 ## Texto publicável
 
 ### Arte
-"Mas qual a diferença pro concorrente?" Se essa pergunta apareceu em toda reunião do ano e só você sabia responder, já sabe o que arrumar primeiro em 2027.
+"Mas qual a diferença pro concorrente?"
+
+Se essa pergunta apareceu em toda reunião do ano e só você sabia responder, já sabe o que arrumar primeiro em 2027.
 
 ## Legenda
 
