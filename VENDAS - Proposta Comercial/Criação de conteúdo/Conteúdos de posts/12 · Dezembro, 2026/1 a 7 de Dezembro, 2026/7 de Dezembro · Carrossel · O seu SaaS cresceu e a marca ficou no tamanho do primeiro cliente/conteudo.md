@@ -7,7 +7,7 @@ funil: Topo
 pilar: Marca que vende
 dor: A marca parece menos madura que a operação (documento 04, dores na operação)
 ordem: 2
-status: rascunho
+status: aprovado
 producao:
 template:
 modo_cor:

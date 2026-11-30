@@ -7,7 +7,7 @@ funil: Fundo
 pilar: Marca que vende
 dor: Receio de investir em marca e receber apenas uma mudança estética (documento 04, dores emocionais); objeções "É só estética?" e "Preciso de tudo isso?" (documento 12)
 ordem: 2
-status: rascunho
+status: aprovado
 producao:
 template:
 modo_cor:

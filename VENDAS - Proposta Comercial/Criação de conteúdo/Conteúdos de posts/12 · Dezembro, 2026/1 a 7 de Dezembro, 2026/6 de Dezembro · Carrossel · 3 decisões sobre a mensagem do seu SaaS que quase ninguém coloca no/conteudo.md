@@ -7,7 +7,7 @@ funil: Topo
 pilar: Marca que vende
 dor: Site, proposta, redes e apresentação comercial descrevem o produto de maneiras diferentes (documento 04, dores práticas)
 ordem: 3
-status: rascunho
+status: aprovado
 producao:
 template:
 modo_cor:

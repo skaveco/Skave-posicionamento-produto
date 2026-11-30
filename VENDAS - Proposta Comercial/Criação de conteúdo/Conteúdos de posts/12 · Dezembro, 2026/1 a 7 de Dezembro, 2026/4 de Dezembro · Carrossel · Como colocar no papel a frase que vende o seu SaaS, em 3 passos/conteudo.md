@@ -7,7 +7,7 @@ funil: Meio
 pilar: Marca que vende
 dor: O comercial precisa explicar o diferencial em cada negociação (documento 04, dores na operação)
 ordem: 1
-status: rascunho
+status: aprovado
 producao:
 template:
 modo_cor:
