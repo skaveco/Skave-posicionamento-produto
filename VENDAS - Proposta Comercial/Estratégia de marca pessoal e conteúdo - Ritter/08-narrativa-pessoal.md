@@ -13,6 +13,15 @@
 
 Antes de publicar datas, cargos ou episódios, Ritter deve confirmar a formulação factual e o nível de detalhe que deseja compartilhar.
 
+## Histórias confirmadas por Ritter
+
+*Contadas por ele em 30 de Novembro, 2026. Podem ser usadas em pautas, com as palavras dele.*
+
+- **Do "sim, senhor" ao comando:** foi soldado e cabo, em missões operacionais, acostumado a dizer "sim, senhor" e executar. Quando virou sargento, precisou aprender a comandar e a delegar.
+- **O "pronto":** muitas vezes era o comandante da missão. Passava as orientações, dizia o que tinha de ser feito e voltava só para coletar o "pronto", o ok de que a missão foi cumprida.
+- **Frases do quartel que ficaram:** "Missão dada é missão cumprida" (sem desculpas, independentemente das circunstâncias) e "Tudo que é ruim pode piorar" (estar sempre preparado para o que vem pela frente).
+- **O que ele leva para a Skave:** hierarquia e respeito, com clientes e com o time; cumprir o que foi combinado; pontualidade ("se a reunião é às 8h, não é 8h01 nem 8h02"); disciplina, na empresa e na vida.
+
 ## Crenças e traços para comunicar
 
 Honestidade, lealdade, respeito, responsabilidade, transparência e empatia. A tese de que ninguém cresce sozinho aproxima a história de networking e parcerias. Determinação, comunicação, acolhimento e humor ajudam a mostrar a pessoa por trás da função de estrategista.
