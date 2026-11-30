@@ -2,6 +2,10 @@
 
 Registro simples das mudanças nas regras de conteúdo. A mais recente fica em cima. As regras completas estão na skill `skave-ideias-ritter`; os exemplos, em `Modelos de posts/`.
 
+## 30 de Novembro, 2026 · LinkedIn só com infográfico ou Tweet
+
+- Ritter quer as artes do LinkedIn só como infográfico ou Tweet. Sai o carrossel em PDF. Os carrosséis de 2/12 (4 sinais) e 5/12 (3 decisões de 2027) viraram infográficos de itens numerados, feitos com `Modelos de posts/LinkedIn-infografico/gerar_lista.py`.
+
 ## 30 de Novembro, 2026 · Fotos sem efeito nos carrosséis
 
 - Ritter pediu para tirar os efeitos das fotos: sai o esfumado nas bordas das fotos de estúdio (regra de 23 de Novembro). Toda foto entra limpa, com recorte simples. Aplicado em 6/12 e 7/12.

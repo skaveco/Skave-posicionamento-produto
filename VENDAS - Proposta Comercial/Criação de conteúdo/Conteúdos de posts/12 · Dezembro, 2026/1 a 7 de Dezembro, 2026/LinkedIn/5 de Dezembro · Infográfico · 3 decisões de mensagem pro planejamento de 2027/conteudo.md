@@ -1,15 +1,15 @@
 ---
-titulo: 3 decisões sobre a mensagem do seu SaaS que quase ninguém coloca no planejamento de 2027
+titulo: 3 decisões de mensagem pro planejamento de 2027
 data: 5 de Dezembro, 2026
 rede: LinkedIn
-formato: Carrossel
+formato: Infográfico
 funil: Topo
 pilar: Marca que vende
 dor: Site, proposta, redes e apresentação comercial descrevem o produto de maneiras diferentes (documento 04, dores práticas)
 ordem: 1
 status: rascunho
 producao: Claude Design
-template: PDF com as artes do Instagram
+template: Infográfico (padrão do Tweet)
 modo_cor: Escuro
 link_arte:
 ---
@@ -17,7 +17,7 @@ link_arte:
 ## Texto publicável
 
 ### Anexo
-PDF `arte/carrossel.pdf` (5 páginas, 1080 × 1350), montado com as artes do carrossel do Instagram [6 de Dezembro · Carrossel · 3 decisões sobre a mensagem do seu SaaS que quase ninguém coloca no](<../../6 de Dezembro · Carrossel · 3 decisões sobre a mensagem do seu SaaS que quase ninguém coloca no/conteudo.md>). Título do documento no LinkedIn: "3 decisões sobre a mensagem do seu SaaS que quase ninguém coloca no planejamento de 2027".
+Imagem `arte/arte.png` (1080 × 1350), infográfico com as 3 decisões numeradas, uma frase de apoio em cada, o destaque "A que o time mais sente no dia a dia" e a frase de fechamento. Modo escuro, no padrão do modelo de infográfico (`Modelos de posts/LinkedIn-infografico.md`, gerador `gerar_lista.py`).
 
 ## Legenda
 
@@ -41,7 +41,7 @@ Qual dessas três já está no seu planejamento?
 
 ## Notas de produção
 
-Adaptação para o LinkedIn de [6 de Dezembro · Carrossel · 3 decisões sobre a mensagem do seu SaaS que quase ninguém coloca no](<../../6 de Dezembro · Carrossel · 3 decisões sobre a mensagem do seu SaaS que quase ninguém coloca no/conteudo.md>). No LinkedIn, o post é a legenda: as duas primeiras linhas fazem o gancho antes do "ver mais", o texto traz mais contexto que no Instagram, a chamada é para comentar e não há convite para seguir. Sem "tua" no texto. Até três hashtags no fim; link, se houver, no primeiro comentário. Arte pronta em `arte/`; falta só a aprovação do texto.
+Adaptação para o LinkedIn de [6 de Dezembro · Carrossel · 3 decisões sobre a mensagem do seu SaaS que quase ninguém coloca no](<../../6 de Dezembro · Carrossel · 3 decisões sobre a mensagem do seu SaaS que quase ninguém coloca no/conteudo.md>). No LinkedIn, o post é a legenda: as duas primeiras linhas fazem o gancho antes do "ver mais", o texto traz mais contexto que no Instagram, a chamada é para comentar e não há convite para seguir. Sem "tua" no texto. Até três hashtags no fim; link, se houver, no primeiro comentário. Arte refeita como infográfico em 30 de Novembro, 2026 (Ritter: no LinkedIn, só infográfico ou Tweet). Arte pronta em `arte/`; falta só a aprovação do texto.
 
 ## Base e dependências
 

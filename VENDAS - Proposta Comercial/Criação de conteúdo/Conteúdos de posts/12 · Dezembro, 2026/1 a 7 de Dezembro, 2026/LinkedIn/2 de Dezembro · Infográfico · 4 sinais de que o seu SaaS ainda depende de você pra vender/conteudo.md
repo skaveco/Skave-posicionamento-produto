@@ -2,22 +2,22 @@
 titulo: 4 sinais de que o seu SaaS ainda depende de você pra vender
 data: 2 de Dezembro, 2026
 rede: LinkedIn
-formato: Carrossel
+formato: Infográfico
 funil: Topo
 pilar: Vida de fundador de SaaS
 dor: Equipe e parceiros dependem do fundador para decidir o que dizer; o comercial precisa explicar o diferencial em cada negociação (documento 04, dores na operação)
 ordem: 1
 status: rascunho
 producao: Claude Design
-template: PDF com as artes do Instagram
-modo_cor: Escuro
+template: Infográfico (padrão do Tweet)
+modo_cor: Claro
 link_arte:
 ---
 
 ## Texto publicável
 
 ### Anexo
-PDF `arte/carrossel.pdf` (5 páginas, 1080 × 1350), montado com as artes do carrossel do Instagram [2 de Dezembro · Carrossel · 4 sinais de que o seu SaaS ainda depende de você pra vender](<../../2 de Dezembro · Carrossel · 4 sinais de que o seu SaaS ainda depende de você pra vender/conteudo.md>). Título do documento no LinkedIn: "4 sinais de que o seu SaaS ainda depende de você pra vender".
+Imagem `arte/arte.png` (1080 × 1350), infográfico com os 4 sinais numerados, o destaque "Aqui a margem começa a ir embora" no sinal 4 e a frase de fechamento. Modo claro, no padrão do modelo de infográfico (`Modelos de posts/LinkedIn-infografico.md`, gerador `gerar_lista.py`).
 
 ## Legenda
 
@@ -43,7 +43,7 @@ Quantos desses quatro aparecem hoje na sua empresa?
 
 ## Notas de produção
 
-Adaptação para o LinkedIn de [2 de Dezembro · Carrossel · 4 sinais de que o seu SaaS ainda depende de você pra vender](<../../2 de Dezembro · Carrossel · 4 sinais de que o seu SaaS ainda depende de você pra vender/conteudo.md>). No LinkedIn, o post é a legenda: as duas primeiras linhas fazem o gancho antes do "ver mais", o texto traz mais contexto que no Instagram, a chamada é para comentar e não há convite para seguir. Sem "tua" no texto. Até três hashtags no fim; link, se houver, no primeiro comentário. Arte pronta em `arte/`; falta só a aprovação do texto.
+Adaptação para o LinkedIn de [2 de Dezembro · Carrossel · 4 sinais de que o seu SaaS ainda depende de você pra vender](<../../2 de Dezembro · Carrossel · 4 sinais de que o seu SaaS ainda depende de você pra vender/conteudo.md>). No LinkedIn, o post é a legenda: as duas primeiras linhas fazem o gancho antes do "ver mais", o texto traz mais contexto que no Instagram, a chamada é para comentar e não há convite para seguir. Sem "tua" no texto. Até três hashtags no fim; link, se houver, no primeiro comentário. Arte refeita como infográfico em 30 de Novembro, 2026 (Ritter: no LinkedIn, só infográfico ou Tweet). Arte pronta em `arte/`; falta só a aprovação do texto.
 
 ## Base e dependências
 
