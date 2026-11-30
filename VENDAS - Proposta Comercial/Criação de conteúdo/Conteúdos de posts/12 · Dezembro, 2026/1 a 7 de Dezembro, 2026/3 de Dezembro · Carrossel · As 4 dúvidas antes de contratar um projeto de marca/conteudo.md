@@ -35,7 +35,7 @@ link_arte:
 [Print: avaliação de Gustavo Itamaro, `depoimentos/gustavo-itamaro.png`]
 
 ### Slide 5
-**Título:** Se ainda sobrou alguma dúvida, comenta FRASE que eu te mando o teste.
+**Título:** Essas foram as dúvidas deles antes de contratar. Qual é a sua? Comenta aqui que eu respondo.
 
 ## Visual
 
@@ -45,11 +45,11 @@ link_arte:
 
 ## Legenda
 
-Eu podia responder essas dúvidas do meu jeito, mas quem já passou pelo processo responde melhor. Os depoimentos são reais, tirados das avaliações do Google, do jeito que os clientes escreveram. Se você tá na dúvida se a sua empresa precisa disso, comenta FRASE que eu te mando no direct o teste de posicionamento em 3 perguntas. E me segue, que eu mostro mais desses projetos por dentro.
+Eu podia responder essas dúvidas do meu jeito, mas quem já passou pelo processo responde melhor. Os depoimentos são reais, tirados das avaliações do Google, do jeito que os clientes escreveram. Se você tem uma dúvida que não tá aqui, deixa nos comentários que eu respondo uma por uma. E me segue, que eu mostro mais desses projetos por dentro.
 
 ## Notas de produção
 
-Post de prova (fundo), em formato de lista: cada objeção respondida por um cliente. Curto e sem tentar viralizar (documento 17). Modo claro sugerido, que deixa os prints escuros do Google em destaque. CTA principal: comentar FRASE. Convite para seguir na legenda.
+Post de prova (fundo), em formato de lista: cada objeção respondida por um cliente. Curto e sem tentar viralizar (documento 17). Modo claro sugerido, que deixa os prints escuros do Google em destaque. CTA principal: comentar a própria dúvida (Ritter responde todos os comentários). Sem o teste de posicionamento: Ritter tirou o FRASE deste post em 30 de Novembro, 2026, porque o fechamento não combinava com os depoimentos. Convite para seguir na legenda.
 
 Escolhido por Ritter em 30 de Novembro, 2026, entre três propostas (opção 3). Cada depoimento foi ligado à dúvida que ele responde: Ricardo (entendeu a empresa e a forma como ele pensa), Leonardo (traduziu exatamente o que queríamos transmitir), Nubia (minuciosa e personalizada) e Gustavo (entregaram mais do que o combinado). O de Paulo Rievrs fala de landing page, fora do Posicionamento de Marca, e fica para os destaques de prova.
 
@@ -57,4 +57,4 @@ Escolhido por Ritter em 30 de Novembro, 2026, entre três propostas (opção 3).
 
 - Prints em `depoimentos/`, enviados por Ritter. São avaliações públicas no Google, mostradas sem edição. As dúvidas são escritas pela Skave; as respostas são as palavras dos clientes.
 - Não dizer que os clientes são SaaS (não são).
-- Automação do FRASE: responder os comentários à mão se a automação estiver só no direct.
+- Dúvidas boas que aparecerem nos comentários podem virar Reels de resposta, como na caixinha.
