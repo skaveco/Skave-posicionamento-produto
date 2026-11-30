@@ -42,7 +42,7 @@ Depois do projeto, a gente olha de novo, junto, e anota o que mais mudou no per�
 E tem um sinal que aparece antes dos números: o seu time explicando a empresa sem te chamar.
 
 ### Take 9
-Se você quer começar pelo antes, comenta FRASE que eu te mando o teste de posicionamento em 3 perguntas.
+Manda esse vídeo pro seu sócio e anota esses três números ainda essa semana. Eles são o seu antes.
 
 ## Opções de gancho
 
@@ -66,11 +66,11 @@ Todas funcionam com o Take 2 como está.
 
 ## Legenda
 
-Quem promete faturamento com marca tá vendendo o que não controla. Dá pra medir, desde que o antes seja anotado antes. Comenta FRASE que eu te mando o teste. E me segue, que eu falo de marca com número na mesa e sem promessa.
+Quem promete faturamento com marca tá vendendo o que não controla. Dá pra medir, desde que o antes seja anotado antes. Manda pro seu sócio que ainda tem receio de investir em marca. E me segue, que eu falo de marca com número na mesa e sem promessa.
 
 ## Notas de produção
 
-**Reel roteirizado de controle** do teste "Opinião do founder". Selfie falando pra câmera, cortes a cada fala. Post de fundo (objeção). CTA principal: comentar FRASE. Convite para seguir na legenda.
+**Reel roteirizado de controle** do teste "Opinião do founder". Selfie falando pra câmera, cortes a cada fala. Post de fundo (objeção). CTA principal: mandar pro sócio e anotar os três números. Sem o teste de posicionamento (decisão de Ritter, 30 de Novembro, 2026). Convite para seguir na legenda.
 
 ## Base e dependências
 

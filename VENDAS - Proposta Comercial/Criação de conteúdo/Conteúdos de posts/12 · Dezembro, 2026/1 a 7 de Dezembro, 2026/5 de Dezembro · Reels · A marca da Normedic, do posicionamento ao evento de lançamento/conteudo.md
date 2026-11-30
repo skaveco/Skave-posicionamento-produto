@@ -43,11 +43,11 @@ Esse é um pedaço da palestra em que eu mostro a marca da Normedic, um software
 
 [Ritter: duas ou três frases, com as suas palavras, sobre o que a gente decidiu antes do visual: pra quem a marca fala, o que ela precisava deixar claro e por que o lançamento foi naquele evento.]
 
-O que eu mais gosto nesse projeto é que a marca chegou no evento já sabendo o que dizer. Se você quer saber como a sua empresa tá sendo entendida hoje, comenta FRASE que eu te mando o teste de posicionamento. E me segue pra ver mais projetos por dentro.
+O que eu mais gosto nesse projeto é que a marca chegou no evento já sabendo o que dizer. Comenta aqui o que essa marca te passa à primeira vista, que eu te conto se era isso que a gente queria. E me segue pra ver mais projetos por dentro.
 
 ## Notas de produção
 
-Post de prova (fundo), curto e sem tentar viralizar. Reel de frase com o trecho real da palestra e imagens reais do evento, áudio da palestra em alta. CTA principal: comentar FRASE. Convite para seguir no fim da legenda.
+Post de prova (fundo), curto e sem tentar viralizar. Reel de frase com o trecho real da palestra e imagens reais do evento, áudio da palestra em alta. CTA principal: comentar o que a marca passa à primeira vista (Ritter responde). Sem o teste de posicionamento (decisão de Ritter, 30 de Novembro, 2026). Convite para seguir no fim da legenda.
 
 ## Base e dependências
 

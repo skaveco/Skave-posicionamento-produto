@@ -2,6 +2,11 @@
 
 Registro simples das mudanças nas regras de conteúdo. A mais recente fica em cima. As regras completas estão na skill `skave-ideias-ritter`; os exemplos, em `Modelos de posts/`.
 
+## 30 de Novembro, 2026 · Sem teste de posicionamento nos posts
+
+- Ritter tirou o teste de posicionamento (palavra-chave FRASE) dos próximos posts. Saiu do carrossel de depoimentos de 3/12 e dos Reels de 5/12 (Normedic) e 6/12 (retorno), trocado por comentário ou envio pro sócio.
+- Post de depoimento termina no último depoimento, sem slide de fechamento; o convite fica na legenda.
+
 ## 30 de Novembro, 2026 · Teste "Opinião do founder"
 
 - Ritter percebeu que vídeos naturais, com a visão e a opinião do founder, funcionam melhor que roteiro. Aprovou o teste na semana de 1 a 7 de Dezembro: parte dos reels falados vira "Opinião do founder" (gravação natural, com gancho, opinião e tópicos em vez de falas por take), e os outros ficam roteirizados como controle.

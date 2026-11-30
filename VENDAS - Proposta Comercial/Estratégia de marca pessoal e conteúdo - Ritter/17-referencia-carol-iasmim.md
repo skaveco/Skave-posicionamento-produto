@@ -20,7 +20,7 @@
 | Aparecer mais | Um Reels falado por dia, selfie, com a frase-gancho escrita na tela nos primeiros 2 segundos. Gravação em bloco, numa sessão de cerca de 1 hora. |
 | Trecho de palestra | Reels de frase com vídeo real de palco, áudio em alta e texto por cima, legenda curta que puxa comentário. |
 | Separar alcance de venda | Post de oferta é só oferta e não é medido por alcance. Os demais não tentam vender. |
-| Palavra-chave | **FRASE**, que envia por DM o teste de posicionamento em 3 perguntas. Só entra no ar quando o teste e a automação existirem. |
+| Palavra-chave | **FRASE**, que envia por DM o teste de posicionamento em 3 perguntas. **Suspensa em 30 de Novembro, 2026**, por decisão de Ritter: o teste saiu dos posts. |
 | Método com nome e destaques de prova | Pendência de perfil: escolher o nome do método e montar destaques de prova (cases, clientes, palestras). |
 
 ## O que não aplicamos
