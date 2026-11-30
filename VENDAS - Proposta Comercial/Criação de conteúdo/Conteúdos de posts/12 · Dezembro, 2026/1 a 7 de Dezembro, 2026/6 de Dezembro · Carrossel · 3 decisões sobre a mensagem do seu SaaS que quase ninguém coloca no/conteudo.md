@@ -17,7 +17,7 @@ link_arte: https://claude.ai/artifact/SxYsCMmc5oB2Xgw7eb8Vdw#page-s1-7
 ## Texto publicável
 
 ### Slide 1
-**Título:** 3 decisões sobre a mensagem do seu SaaS que quase ninguém coloca no planejamento de 2027. A terceira é a que mais dói 👉
+**Título:** 3 decisões sobre a mensagem do seu SaaS que quase ninguém coloca no planejamento de 2027 👉
 
 ### Slide 2
 **1. Pra quem você vai falar primeiro**
@@ -36,7 +36,7 @@ Toda funcionalidade nova quer espaço na home. Decidir o que sai é o que deixa 
 
 ## Visual
 
-- Slide 1: foto ritter_estudio-escuro_camiseta-verde_mao-no-queixo.png (Tweet com foto; estúdio, uso pontual da semana)
+- Slide 1: foto ritter_estudio-escuro_jaqueta-couro_maos-unidas-pensativo.png (Tweet com foto; estúdio, uso pontual da semana). Trocada em 30 de Novembro, 2026: a da mão no queixo já tinha sido usada.
 - Slides 2 a 4: Tweet textual, sem elemento visual
 - Slide 5: foto ritter_palestra-valor-percebido_polo-branca_falando-plano-medio.jpg (Tweet com foto)
 
