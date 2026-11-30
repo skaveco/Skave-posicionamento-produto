@@ -18,6 +18,7 @@ Documentação da Skave (posicionamento, produto, vendas) e operação de conte�
     - `Linguagem-do-Ritter.md`: jeito real de o Ritter falar, atualizado a cada correção dele. Lido antes de escrever qualquer copy; os vícios de linguagem proibidos estão na skill `skave-ideias-ritter`.
     - `Conteúdos de posts/<NN · Mês, ano>/<intervalo da semana>/<dia · Formato · título>/conteudo.md` (+ `arte/`): fonte oficial de cada post. Posts do LinkedIn ficam em `<intervalo da semana>/LinkedIn/`, separados dos do Instagram (filtro de rede no calendário).
     - `Stories/`: base de stories do RSL (`Sequencias-de-stories.md`, com as 10 sequências de venda, e `Ganchos-para-stories.md`, com os 30 ganchos), os PDFs originais e o `Registro-de-stories.md` (sugestões, postagens e métricas). Usada pela skill `skave-stories-do-dia`.
+    - `Relatórios de desempenho/`: exportações do Instagram (planilha) e a análise de cada período, com o que mudar no plano.
     - `Materiais de captação/`: materiais enviados por palavra-chave no direct (hoje, o teste de posicionamento da palavra FRASE).
     - `Ensaio Fotogáfico Ritter/_catalogo.md`: fotos reais do Ritter, originais em PNG. Nunca comprimir nem converter para JPEG.
 - `.claude/skills/`: skills do fluxo de conteúdo, carregadas automaticamente.
