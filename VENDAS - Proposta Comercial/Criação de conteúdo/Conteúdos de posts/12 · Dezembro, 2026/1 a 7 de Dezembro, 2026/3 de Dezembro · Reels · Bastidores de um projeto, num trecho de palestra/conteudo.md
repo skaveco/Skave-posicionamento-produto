@@ -6,7 +6,7 @@ formato: Reels
 tipo_reels: Frase
 funil: Meio
 pilar: Marca que vende
-dor: Receio de investir em marca e receber apenas uma mudança estética (documento 04, dores emocionais)
+dor: Receio de investir em marca e receber apenas uma mudança estética, ou algo fora do que esperava (documento 04, dores emocionais)
 ordem: 1
 status: rascunho
 producao:
@@ -16,41 +16,34 @@ link_arte:
 ---
 
 ## Texto publicável
-
 ### Frase
-Antes de desenhar qualquer coisa, eu passo semanas entendendo por que o cliente escolhe a empresa.
-Te conto como na legenda.
+Nenhum cliente meu vê a marca pela primeira vez no dia da entrega.
+Te conto por quê na legenda.
 
 ## Opções de gancho
-
 ### Na tela (a frase do vídeo)
 
-1. "Antes de desenhar qualquer coisa, eu passo semanas entendendo por que o cliente escolhe a empresa." (recomendada)
-2. "O que acontece num projeto de marca antes do logo aparecer"
-3. "O logo é a última coisa que eu faço"
+1. "Nenhum cliente meu vê a marca pela primeira vez no dia da entrega." (recomendada)
+2. "O jeito mais fácil de errar um projeto de marca é mostrar tudo só no final."
+3. "Antes de apresentar a marca, eu valido o caminho com o cliente."
 
 ## Texto na tela
-
-- Vídeo todo: "Antes de desenhar qualquer coisa, eu passo semanas entendendo por que o cliente escolhe a empresa. Te conto como na legenda."
+- Vídeo todo: "Nenhum cliente meu vê a marca pela primeira vez no dia da entrega. Te conto por quê na legenda."
 
 ## Vídeo de fundo
-
-palestra (o corte que você tem, mostrando a forma de trabalhar e os bastidores de um case)
+palestra (`forma de fazer da Skave.mp4`, no Drive): o trecho em que Ritter explica que o processo é guiado junto com o cliente
 
 ## Legenda
+O maior medo de quem contrata um projeto de marca é chegar no dia da apresentação e não se reconhecer no que vê.
 
-O visual de um projeto de marca é a parte que todo mundo vê. Esse trecho é da parte que quase ninguém vê.
+Por isso, na Skave, o processo é guiado junto com o cliente. Antes de chegar no visual, a gente apresenta a estratégia e valida com ele se os caminhos que a gente quer seguir fazem sentido pro negócio e pro que ele espera. Só depois desse alinhamento o design anda.
 
-Num Posicionamento de Marca da Skave, a primeira etapa é a Escavação: conversar com o fundador e com o time pra entender o negócio, o cliente e o que ele quer conquistar. Depois vem a estratégia, olhando concorrência e categoria pra decidir o que diferencia a empresa e qual mensagem ela vai usar. Só aí entra o design. E no fim a marca vai pros canais, com o time preparado pra usar sem depender do fundador.
-
-Quando o logo chega, ele já tem um motivo. Me segue, que eu vou abrir mais bastidores por aqui.
+Assim ninguém leva susto no final, e a marca nova já chega com a cara da empresa. Me segue, que eu vou abrir mais bastidores por aqui.
 
 ## Notas de produção
 
 Reel de frase com trecho real de palestra, áudio da palestra em alta e a frase por cima. A legenda leva o conteúdo. CTA principal: ler a legenda e salvar. Convite para seguir no fim da legenda.
 
 ## Base e dependências
-
-- **Depende de você:** o corte. Depois de ver o que você fala nele, ajusto a frase e a legenda para conversar com o trecho.
-- Se o case aparece no telão ou é citado pelo nome, confirmar que o cliente autoriza o uso no Instagram.
-- Etapas do método conforme o documento 07 da estratégia.
+- Vídeo: `forma de fazer da Skave.mp4` (Drive de Ritter). Resumo do que é dito, enviado por Ritter em 30 de Novembro, 2026: o processo é guiado junto com o cliente, e uma das etapas é validar com ele se os caminhos estão de acordo com a expectativa, para não apresentar um projeto fora do que ele esperava.
+- Os marcos de apresentação da estratégia e alinhamento visual estão nos modelos de proposta (Brand Launch e Brand Evolution).

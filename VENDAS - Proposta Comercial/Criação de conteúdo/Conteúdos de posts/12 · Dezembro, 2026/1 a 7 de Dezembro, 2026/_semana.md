@@ -44,8 +44,6 @@ Os cortes de palestra (3 e 5 de Dezembro) ficam fora da comparação.
 
 ## Pendências
 
-- **Cortes de palestra:** os dois vídeos estão no Drive de Ritter (pasta https://drive.google.com/drive/folders/12VoqOF-6oA4anBs9LjMNCUqDc8CKrcfd): `forma de fazer da Skave.mp4` (3/12) e `diferenciacao normedic.mp4` (5/12). A sessão na nuvem não consegue baixar vídeo do Drive; falta o resumo do que é dito em cada um para ajustar frase e legenda.
-- **Normedic:** autorização confirmada (30/11). Falta o vídeo do case, que Ritter vai mandar.
 - **Exército (2/12):** confirmar a formulação e o episódio que o Ritter quer contar.
 - **Caixinha:** abrir na terça (1/12) com o lembrete na quarta. Pergunta sugerida: "Qual pergunta do cliente só você sabe responder na sua empresa?" Se chegar pergunta boa até quinta, ela entra no lugar do reel de 3/12.
 
