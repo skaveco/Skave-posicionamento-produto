@@ -7,7 +7,7 @@ Primeira semana de terça a segunda (pedido de Ritter em 30 de Novembro, 2026). 
 | 1 de Dezembro | 1º | Carrossel · Lista | [Minhas 5 metas até o fim do ano](<1 de Dezembro · Carrossel · Minhas 5 metas até o fim do ano/conteudo.md>) | Topo | Anti-manada e disciplina | arte pronta |
 | 1 de Dezembro | 2º | Tweet | [Dezembro todo mundo tira o pé](<1 de Dezembro · Tweet · Dezembro todo mundo tira o pé/conteudo.md>) | Topo | Anti-manada e disciplina | arte pronta |
 | 1 de Dezembro | 3º | Reels · Expectativa x realidade | [As minhas férias de dezembro](<1 de Dezembro · Reels · As minhas férias de dezembro/conteudo.md>) | Topo | Vida de fundador de SaaS | aprovado |
-| 2 de Dezembro | 1º | Tweet | [Colocar IA no seu comercial antes de decidir o que a sua empresa diz](<2 de Dezembro · Tweet · Colocar IA no seu comercial antes de decidir o que a sua empresa diz/conteudo.md>) | Topo | Humano na era da IA | arte pronta |
+| 2 de Dezembro | 1º | Estático · Infográfico | [Rebobinando uma venda perdida no preço](<2 de Dezembro · Estático · Rebobinando uma venda perdida no preço/conteudo.md>) | Topo | Marca que vende | arte pronta |
 | 2 de Dezembro | 2º | Reels · Opinião | [O que o Exército me ensinou sobre o seu comercial](<2 de Dezembro · Reels · O que o Exército me ensinou sobre o seu comercial/conteudo.md>) | Topo | Anti-manada e disciplina | aprovado |
 | 2 de Dezembro | 3º | Carrossel · Lista | [4 sinais de que o seu SaaS ainda depende de você pra vender](<2 de Dezembro · Carrossel · 4 sinais de que o seu SaaS ainda depende de você pra vender/conteudo.md>) | Topo | Vida de fundador de SaaS | arte pronta |
 | 3 de Dezembro | 1º | Reels · Frase (palestra) | [Bastidores de um projeto, num trecho de palestra](<3 de Dezembro · Reels · Bastidores de um projeto, num trecho de palestra/conteudo.md>) | Meio | Marca que vende | aprovado |
@@ -15,7 +15,7 @@ Primeira semana de terça a segunda (pedido de Ritter em 30 de Novembro, 2026). 
 | 3 de Dezembro | 3º | Reels · Roteiro | [Você é o melhor vendedor do seu SaaS](<3 de Dezembro · Reels · Você é o melhor vendedor do seu SaaS/conteudo.md>) | Topo | Vida de fundador de SaaS | aprovado |
 | 4 de Dezembro | 1º | Carrossel · Lista | [Como colocar no papel a frase que vende o seu SaaS, em 3 passos](<4 de Dezembro · Carrossel · Como colocar no papel a frase que vende o seu SaaS, em 3 passos/conteudo.md>) | Meio | Marca que vende | arte pronta |
 | 4 de Dezembro | 2º | Reels · Opinião | [A maioria dos SaaS não precisa de um logo novo](<4 de Dezembro · Reels · A maioria dos SaaS não precisa de um logo novo/conteudo.md>) | Topo | Marca que vende | aprovado |
-| 4 de Dezembro | 3º | Tweet | [Se o seu time ainda te liga pra perguntar como explicar a empresa](<4 de Dezembro · Tweet · Se o seu time ainda te liga pra perguntar como explicar a empresa/conteudo.md>) | Topo | Vida de fundador de SaaS | arte pronta |
+| 4 de Dezembro | 3º | Tweet | [Colocar IA no seu comercial antes de decidir o que a sua empresa diz](<4 de Dezembro · Tweet · Colocar IA no seu comercial antes de decidir o que a sua empresa diz/conteudo.md>) | Topo | Humano na era da IA | arte pronta |
 | 5 de Dezembro | 1º | Reels · Frase (palestra) | [A marca da Normedic, do posicionamento ao evento de lançamento](<5 de Dezembro · Reels · A marca da Normedic, do posicionamento ao evento de lançamento/conteudo.md>) | Fundo | Marca que vende | aprovado |
 | 5 de Dezembro | 2º | Carrossel · Texto | [Em toda confraternização de fim de ano alguém vai te perguntar o que a tua empresa faz](<5 de Dezembro · Carrossel · Em toda confraternização de fim de ano alguém vai te perguntar o que/conteudo.md>) | Topo | Networking e parcerias | arte pronta |
 | 5 de Dezembro | 3º | Reels · Opinião | [O produto que se vende sozinho](<5 de Dezembro · Reels · O produto que se vende sozinho/conteudo.md>) | Topo | Vida de fundador de SaaS | aprovado |
@@ -25,6 +25,8 @@ Primeira semana de terça a segunda (pedido de Ritter em 30 de Novembro, 2026). 
 | 7 de Dezembro | 1º | Reels · Opinião | [Marca é coisa de empresa grande?](<7 de Dezembro · Reels · Marca é coisa de empresa grande/conteudo.md>) | Topo | Marca que vende | aprovado |
 | 7 de Dezembro | 2º | Carrossel · Texto | [O seu SaaS cresceu e a marca ficou no tamanho do primeiro cliente](<7 de Dezembro · Carrossel · O seu SaaS cresceu e a marca ficou no tamanho do primeiro cliente/conteudo.md>) | Topo | Marca que vende | arte pronta |
 | 7 de Dezembro | 3º | Tweet | [Se um cliente grande entrasse no teu site hoje](<7 de Dezembro · Tweet · Se um cliente grande entrasse no teu site hoje/conteudo.md>) | Topo | Marca que vende | arte pronta |
+
+**Troca de 30 de Novembro, 2026:** o infográfico "Rebobinando uma venda perdida no preço" entrou no Instagram em 2/12; o Tweet da IA foi de 2/12 para 4/12; o Tweet do celular saiu do Instagram e ficou só no LinkedIn (4/12). O texto dele está no histórico do Git.
 
 ## Teste "Opinião do founder"
 

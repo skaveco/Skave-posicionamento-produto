@@ -1,12 +1,12 @@
 ---
 titulo: Colocar IA no seu comercial antes de decidir o que a sua empresa diz
-data: 2 de Dezembro, 2026
+data: 4 de Dezembro, 2026
 rede: Instagram
 formato: Tweet
 funil: Topo
 pilar: Humano na era da IA
 dor: Equipe e parceiros dependem do fundador para decidir o que dizer (documento 04, dores na operação)
-ordem: 1
+ordem: 3
 status: arte pronta
 producao: Claude Design
 template: Estático · Tweet (template branco)
