@@ -1,5 +1,5 @@
 ---
-titulo: 3 decisões de mensagem pro planejamento de 2027
+titulo: O que entra no planejamento de 2027
 data: 5 de Dezembro, 2026
 rede: LinkedIn
 formato: Infográfico
@@ -17,7 +17,7 @@ link_arte:
 ## Texto publicável
 
 ### Anexo
-Imagem `arte/arte.png` (1080 × 1350), infográfico com as 3 decisões numeradas, uma frase de apoio em cada, o destaque "A que o time mais sente no dia a dia" e a frase de fechamento. Modo escuro, no padrão do modelo de infográfico (`Modelos de posts/LinkedIn-infografico.md`, gerador `gerar_lista.py`).
+Imagem `arte/arte.png` (1080 × 1350), infográfico de antes e depois em duas colunas: "O que quase sempre entra" (meta, verba, contratação) e "O que quase nunca entra" (as 3 decisões de mensagem). Modo escuro, no padrão do modelo de infográfico (`Modelos de posts/LinkedIn-infografico.md`, gerador `gerar_lista.py`).
 
 ## Legenda
 

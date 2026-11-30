@@ -17,7 +17,7 @@ link_arte:
 ## Texto publicável
 
 ### Anexo
-Imagem `arte/arte.png` (1080 × 1350), infográfico com os 4 sinais numerados, o destaque "Aqui a margem começa a ir embora" no sinal 4 e a frase de fechamento. Modo claro, no padrão do modelo de infográfico (`Modelos de posts/LinkedIn-infografico.md`, gerador `gerar_lista.py`).
+Imagem `arte/arte.png` (1080 × 1350), infográfico em linha do tempo (caminho da venda): os 4 sinais marcados na apresentação, na dúvida do cliente, na proposta e no fechamento, com o destaque "Aqui a margem começa a ir embora". Modo claro, no padrão do modelo de infográfico (`Modelos de posts/LinkedIn-infografico.md`, gerador `gerar_lista.py`).
 
 ## Legenda
 
