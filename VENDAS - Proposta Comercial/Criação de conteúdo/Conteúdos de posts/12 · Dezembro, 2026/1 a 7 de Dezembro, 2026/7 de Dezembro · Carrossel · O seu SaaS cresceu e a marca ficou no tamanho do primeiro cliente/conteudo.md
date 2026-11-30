@@ -42,7 +42,7 @@ Quando a empresa parece menor do que é, o cliente negocia como se ela fosse. E 
 
 ## Legenda
 
-Faz um teste rápido: mostra a sua home pra alguém de fora e pergunta quantos clientes ele acha que você tem. Se o chute for bem menor que o número real, a marca ficou pra trás. Manda pro seu sócio, e me segue que eu falo de como a marca alcança a empresa.
+Quem chega no seu site não sabe quantos clientes você tem nem o quanto o produto evoluiu. Ele só sabe o que a marca mostra. Manda pro seu sócio, e me segue que eu falo de como a marca alcança a empresa.
 
 ## Notas de produção
 

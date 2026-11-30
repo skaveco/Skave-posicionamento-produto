@@ -28,7 +28,7 @@ Pega as últimas cinco vendas e anota o que o próprio cliente falou na hora de 
 Pra quem é, que problema resolve e por que escolher você e não o outro. Se precisar de vírgula demais, ainda tá grande.
 
 ### Slide 4
-**3. Testa com quem não é você**
+**3. Lê pra quem não é você**
 Lê a frase pro seu vendedor, pra um cliente e pra um parceiro e pede pra cada um repetir com as palavras dele. Se os três disserem a mesma coisa, ela tá pronta pra ir pra proposta, pro site e pra apresentação.
 
 ### Slide 5

@@ -6,6 +6,7 @@ Registro simples das mudanças nas regras de conteúdo. A mais recente fica em c
 
 - Ritter tirou o teste de posicionamento (palavra-chave FRASE) dos próximos posts. Saiu do carrossel de depoimentos de 3/12 e dos Reels de 5/12 (Normedic) e 6/12 (retorno), trocado por comentário ou envio pro sócio.
 - Post de depoimento termina no último depoimento, sem slide de fechamento; o convite fica na legenda.
+- Na sequência, Ritter pediu para tirar **todos** os testes: nada de "faz o teste", "testa hoje" ou exercício de teste nos posts e nas legendas. Saíram das legendas de 2, 4, 5 e 7/12 e do passo 3 do carrossel de 4/12. A skill não sugere mais teste como CTA.
 
 ## 30 de Novembro, 2026 · Teste "Opinião do founder"
 

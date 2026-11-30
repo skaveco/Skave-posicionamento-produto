@@ -21,7 +21,7 @@ Se o seu time ainda te liga pra perguntar como explicar a empresa pro cliente, a
 
 ## Legenda
 
-Conta quantas vezes essa semana alguém do time te perguntou como responder um cliente. Cada uma é uma frase que ainda não tá escrita. Salva o carrossel de hoje cedo pra resolver isso, e me segue que eu sigo nesse assunto.
+Cada vez que alguém do time te pergunta como responder um cliente, é uma frase que ainda não tá escrita. Salva o carrossel de hoje cedo pra resolver isso, e me segue que eu sigo nesse assunto.
 
 ## Notas de produção
 

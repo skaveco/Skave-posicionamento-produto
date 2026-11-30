@@ -42,7 +42,7 @@ Pra quem você faz e o problema que você tira da frente dele. "Eu ajudo clínic
 
 ## Legenda
 
-Testa ainda hoje: explica a sua empresa em uma frase pra alguém que não é do mercado e vê se a pessoa consegue repetir. Salva pra treinar antes da próxima confraternização. Me segue, que eu falo muito de como explicar software sem lista de funcionalidade.
+Quem te pergunta numa festa não quer saber tudo que o sistema faz. Quer entender em uma frase pra quem ele serve. Salva pra ter essa frase pronta antes da próxima confraternização. Me segue, que eu falo muito de como explicar software sem lista de funcionalidade.
 
 ## Notas de produção
 

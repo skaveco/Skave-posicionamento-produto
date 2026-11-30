@@ -21,7 +21,7 @@ O seu produto ganhou três versões esse ano, e a sua home ainda explica a prime
 
 ## Legenda
 
-Abre a home e compara com a última versão do produto. Se a página não fala de nada que você lançou esse ano, ela ficou pra trás. Me segue, que eu mostro como fazer a marca acompanhar o produto.
+Produto evolui toda semana. A marca costuma ficar parada no dia em que foi feita. Me segue, que eu mostro como fazer a marca acompanhar o produto.
 
 ## Notas de produção
 

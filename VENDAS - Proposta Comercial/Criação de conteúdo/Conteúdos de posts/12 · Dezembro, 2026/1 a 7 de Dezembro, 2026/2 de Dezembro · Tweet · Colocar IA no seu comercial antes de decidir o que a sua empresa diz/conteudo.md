@@ -21,7 +21,7 @@ Colocar IA no seu comercial antes de decidir o que a sua empresa diz só faz o s
 
 ## Legenda
 
-Antes de configurar qualquer assistente, escreve a frase que explica por que o cliente escolhe você. É ela que a ferramenta vai repetir mil vezes. Salva pra lembrar disso no próximo teste de IA, e me segue que eu falo bastante de como usar IA sem ficar igual a todo mundo.
+Antes de configurar qualquer assistente, escreve a frase que explica por que o cliente escolhe você. É ela que a ferramenta vai repetir mil vezes. Salva pra lembrar disso antes da próxima ferramenta de IA, e me segue que eu falo bastante de como usar IA sem ficar igual a todo mundo.
 
 ## Notas de produção
 
