@@ -52,5 +52,6 @@ Post de prova (fundo), curto e sem tentar viralizar. Reel de frase com o trecho 
 ## Base e dependências
 
 - **Depende de você:** o corte e as imagens do evento; o trecho da legenda entre colchetes; o nome exato do evento.
-- **Autorização:** confirmar com a Normedic que podemos mostrar a marca e citar o nome no Instagram (documento 13).
+- **Autorização:** confirmada por Ritter em 30 de Novembro, 2026 (a Normedic autoriza mostrar a marca e citar o nome).
+- **Vídeo do case:** Ritter vai mandar um vídeo mostrando um pouco do case; ajustar frase e legenda quando chegar.
 - Normedic aparece nos modelos de proposta como "marca nova para gestão de clínicas". É projeto anterior ao Brand Launch: não apresentar como case do Launch nem do Evolution (script de oferta). Nenhum resultado numérico citado.

@@ -45,7 +45,7 @@ Os cortes de palestra (3 e 5 de Dezembro) ficam fora da comparação.
 ## Pendências
 
 - **Cortes de palestra:** enviar os dois cortes (bastidores de um case; Normedic e o evento A Nova Era da Medicina) para ajustar frase e legenda.
-- **Normedic:** confirmar a autorização para mostrar a marca e citar o nome.
+- **Normedic:** autorização confirmada (30/11). Falta o vídeo do case, que Ritter vai mandar.
 - **Exército (2/12):** confirmar a formulação e o episódio que o Ritter quer contar.
 - **Caixinha:** abrir na terça (1/12) com o lembrete na quarta. Pergunta sugerida: "Qual pergunta do cliente só você sabe responder na sua empresa?" Se chegar pergunta boa até quinta, ela entra no lugar do reel de 3/12.
 
