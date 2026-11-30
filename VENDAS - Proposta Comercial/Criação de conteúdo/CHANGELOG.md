@@ -4,7 +4,7 @@ Registro simples das mudanças nas regras de conteúdo. A mais recente fica em c
 
 ## 30 de Novembro, 2026 · LinkedIn só com infográfico ou Tweet
 
-- Ritter quer as artes do LinkedIn como infográfico, no formato das referências que ele mandou em 24 de Novembro (reenviadas em 30 de Novembro e guardadas em `Modelos de posts/LinkedIn-infografico/referencias/`: estilo Self:Creative, uma ideia desenhada, título serifado, pouco texto). Sai o carrossel em PDF e o Tweet em imagem só entra se ele pedir. Os carrosséis de 2/12 (4 sinais) e 5/12 (3 decisões de 2027) viraram infográficos de itens numerados, feitos com `Modelos de posts/LinkedIn-infografico/gerar_lista.py`.
+- Ritter quer as artes do LinkedIn como infográfico, no formato das referências que ele mandou em 24 de Novembro (reenviadas em 30 de Novembro e guardadas em `Modelos de posts/LinkedIn-infografico/referencias/`: uma ideia desenhada e pouco texto). As referências são só base de ideia: o visual segue sempre o padrão da marca (avatar, selo, Instrument Sans, verdes). Sai o carrossel em PDF e o Tweet em imagem só entra se ele pedir. Os carrosséis de 2/12 (4 sinais) e 5/12 (3 decisões de 2027) viraram infográficos de itens numerados, feitos com `Modelos de posts/LinkedIn-infografico/gerar_lista.py`.
 
 ## 30 de Novembro, 2026 · Fotos sem efeito nos carrosséis
 
