@@ -19,12 +19,12 @@ Tema da semana a partir de 24 de Novembro: **SaaS B2B não deveria competir por 
 | 27 de Novembro | 1º | Reels · Falado | [O seu vendedor não perde pro preço](<27 de Novembro · Reels · O seu vendedor não perde pro preço/conteudo.md>) | Topo | Vida de fundador de SaaS | publicado |
 | 27 de Novembro | 2º | Carrossel · Texto | [A Black Friday pode trazer o cliente que vai cancelar primeiro no seu SaaS](<27 de Novembro · Carrossel · A Black Friday pode trazer o cliente que vai cancelar primeiro/conteudo.md>) | Topo | Marca que vende | publicado |
 | 27 de Novembro | 3º | Tweet | [Seu time pode decorar todas as respostas pra objeção de preço](<27 de Novembro · Tweet · Seu time pode decorar todas as respostas pra objeção de preço/conteudo.md>) | Topo | Vida de fundador de SaaS | publicado |
-| 28 de Novembro | 1º | Carrossel · Lista | [3 jeitos de apresentar o seu SaaS em 30 segundos num evento, sem listar funcionalidade](<28 de Novembro · Carrossel · 3 jeitos de apresentar o seu SaaS em 30 segundos num evento, sem/conteudo.md>) | Topo | Networking e parcerias | arte pronta |
-| 28 de Novembro | 2º | Tweet | [Quando o cliente diz tá caro](<28 de Novembro · Tweet · Quando o cliente diz tá caro/conteudo.md>) | Topo | Marca que vende | arte pronta |
-| 28 de Novembro | 3º | Reels · Falado | [Teste de posicionamento em 3 perguntas, de graça](<28 de Novembro · Reels · Teste de posicionamento em 3 perguntas, de graça/conteudo.md>) | Fundo | Marca que vende | arte pronta |
-| 29 de Novembro | 1º | Tweet | [Domingo é dia de pensar numa pergunta só](<29 de Novembro · Tweet · Domingo é dia de pensar numa pergunta só/conteudo.md>) | Topo | Vida de fundador de SaaS | arte pronta |
-| 29 de Novembro | 2º | Reels · Falado | [Ninguém indica o segundo SaaS mais barato do mercado](<29 de Novembro · Reels · Ninguém indica o segundo SaaS mais barato do mercado/conteudo.md>) | Topo | Marca que vende | arte pronta |
-| 29 de Novembro | 3º | Carrossel · Texto | [Como saber se o seu SaaS parou de competir por preço](<29 de Novembro · Carrossel · Como saber se o seu SaaS parou de competir por preço/conteudo.md>) | Fundo | Marca que vende | arte pronta |
+| 28 de Novembro | 1º | Carrossel · Lista | [3 jeitos de apresentar o seu SaaS em 30 segundos num evento, sem listar funcionalidade](<28 de Novembro · Carrossel · 3 jeitos de apresentar o seu SaaS em 30 segundos num evento, sem/conteudo.md>) | Topo | Networking e parcerias | publicado |
+| 28 de Novembro | 2º | Tweet | [Quando o cliente diz tá caro](<28 de Novembro · Tweet · Quando o cliente diz tá caro/conteudo.md>) | Topo | Marca que vende | publicado |
+| 28 de Novembro | 3º | Reels · Falado | [Teste de posicionamento em 3 perguntas, de graça](<28 de Novembro · Reels · Teste de posicionamento em 3 perguntas, de graça/conteudo.md>) | Fundo | Marca que vende | publicado |
+| 29 de Novembro | 1º | Tweet | [Domingo é dia de pensar numa pergunta só](<29 de Novembro · Tweet · Domingo é dia de pensar numa pergunta só/conteudo.md>) | Topo | Vida de fundador de SaaS | publicado |
+| 29 de Novembro | 2º | Reels · Falado | [Ninguém indica o segundo SaaS mais barato do mercado](<29 de Novembro · Reels · Ninguém indica o segundo SaaS mais barato do mercado/conteudo.md>) | Topo | Marca que vende | publicado |
+| 29 de Novembro | 3º | Carrossel · Texto | [Como saber se o seu SaaS parou de competir por preço](<29 de Novembro · Carrossel · Como saber se o seu SaaS parou de competir por preço/conteudo.md>) | Fundo | Marca que vende | publicado |
 
 ## Teste dos formatos virais
 

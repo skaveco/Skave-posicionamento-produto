@@ -2,6 +2,11 @@
 
 Registro simples das mudanças nas regras de conteúdo. A mais recente fica em cima. As regras completas estão na skill `skave-ideias-ritter`; os exemplos, em `Modelos de posts/`.
 
+## 30 de Novembro, 2026 · Teste "Opinião do founder"
+
+- Ritter percebeu que vídeos naturais, com a visão e a opinião do founder, funcionam melhor que roteiro. Aprovou o teste na semana de 1 a 7 de Dezembro: parte dos reels falados vira "Opinião do founder" (gravação natural, com gancho, opinião e tópicos em vez de falas por take), e os outros ficam roteirizados como controle.
+- Novo formato bem-humorado, "Expectativa x realidade", inspirado no reel de 26/11 ("a maior mentira que contei pra mim mesmo"). Regras na skill `skave-ideias-ritter` e no guia de formatos virais.
+
 ## 30 de Novembro, 2026 · Semana de terça a segunda
 
 - Ritter pede os conteúdos sempre na segunda-feira. O lote passa a ir de terça até a segunda seguinte (primeiro: 1 a 7 de Dezembro, 2026), em vez de começar no dia do pedido.

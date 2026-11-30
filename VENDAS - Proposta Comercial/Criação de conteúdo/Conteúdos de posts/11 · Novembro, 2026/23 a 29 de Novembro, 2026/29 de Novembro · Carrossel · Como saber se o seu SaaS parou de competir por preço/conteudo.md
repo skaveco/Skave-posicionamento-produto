@@ -7,7 +7,7 @@ funil: Fundo
 pilar: Marca que vende
 dor: O comprador compara preço porque não percebe a diferença; receio de investir em marca sem saber avaliar o retorno (documento 04, dores práticas e emocionais)
 ordem: 3
-status: arte pronta
+status: publicado
 producao: Claude Design
 template: Tweet com foto (slides 1 e 5) + Tweet textual (slides 2 a 4)
 modo_cor: Claro

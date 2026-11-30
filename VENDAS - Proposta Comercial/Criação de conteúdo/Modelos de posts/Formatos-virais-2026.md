@@ -14,6 +14,7 @@ Ritter decidiu seguir esta linha em 23 de Novembro, 2026, começando por um test
 | **Cortes rápidos** | Fala picotada, um corte a cada 2 ou 3 segundos, com palavra-chave na tela. | Cerca de 60 segundos | Bom para reels falados com lista ou passo a passo. |
 | **Tela dividida (jornalismo)** | Comentar uma notícia com a matéria de um lado e o Ritter do outro. | Cerca de 90 segundos | Bom para análise de caso. Só com a página da notícia lida e conferida. |
 | **React** | Reagir e comentar outro vídeo. | Livre | Possível com vídeos de SaaS, pitches e anúncios públicos. Comentar a mensagem, sem atacar a pessoa. |
+| **Expectativa x realidade** | Duas telas: o que o founder esperava e o que aconteceu, com cortes reais da rotina. Tom bem-humorado. | Até 15 segundos | Ótimo (30 de Novembro, 2026): o "maior mentira que contei pra mim mesmo" (26/11, fora do plano) foi o melhor post de 13 a 29 de Novembro, com 1.093 visualizações e 50 interações. |
 | **Carrossel neutro** | De 6 a 10 slides, fundo branco ou preto, educativo e direto, com cara de stories. | — | Já é o carrossel no modelo Tweet adotado em 23 de Novembro, 2026 (que segue com o limite de cinco slides). |
 | **Meme**, **Produto engraçado**, **Achadinho** | Humor, exagero, "produtos de X lugar para quem quer X". | 30 a 60 segundos | Fora, por enquanto: pouco a ver com Posicionamento de Marca B2B. |
 

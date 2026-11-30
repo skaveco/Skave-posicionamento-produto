@@ -81,3 +81,4 @@ As 8h, 11h55 e 18h têm desempenho parecido (mediana de 100 a 126 de alcance). A
 
 - O post do Tweet de 26/11 (8h) saiu com a legenda do Tweet de 19/11 ("IA virou ponto de partida em muito software"). Conferir se a legenda certa era outra.
 - Não há dado de seguidores por post nem de origem do seguidor (aderente ou não). Para o próximo relatório, anotar quantos dos novos seguidores são donos ou sócios de SaaS.
+- O que eram os extras, segundo Ritter (30 de Novembro, 2026): o de 26/11 era um vídeo bem-humorado de expectativa x realidade ("quando a empresa se estruturar eu vou ter mais tempo", e na outra tela "o tempo:" com cortes dele trabalhando ainda mais). O de 25/11 respondia a um anúncio que dizia para não confiar em especialista em SaaS que não tem SaaS, com a analogia de que isso é como acreditar que médico só cura doença que ele mesmo teve. Os dois são opinião e rotina real do founder, sem roteiro, e deram origem ao teste "Opinião do founder".
