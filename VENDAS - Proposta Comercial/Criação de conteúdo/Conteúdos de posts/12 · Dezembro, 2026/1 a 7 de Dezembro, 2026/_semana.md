@@ -11,7 +11,7 @@ Primeira semana de terça a segunda (pedido de Ritter em 30 de Novembro, 2026). 
 | 2 de Dezembro | 2º | Reels · Opinião | [O que o Exército me ensinou sobre o seu comercial](<2 de Dezembro · Reels · O que o Exército me ensinou sobre o seu comercial/conteudo.md>) | Topo | Anti-manada e disciplina | rascunho |
 | 2 de Dezembro | 3º | Carrossel · Lista | [4 sinais de que o seu SaaS ainda depende de você pra vender](<2 de Dezembro · Carrossel · 4 sinais de que o seu SaaS ainda depende de você pra vender/conteudo.md>) | Topo | Vida de fundador de SaaS | rascunho |
 | 3 de Dezembro | 1º | Reels · Frase (palestra) | [Bastidores de um projeto, num trecho de palestra](<3 de Dezembro · Reels · Bastidores de um projeto, num trecho de palestra/conteudo.md>) | Meio | Marca que vende | rascunho |
-| 3 de Dezembro | 2º | Carrossel · Depoimentos | [O que os meus clientes dizem depois do projeto](<3 de Dezembro · Carrossel · O que os meus clientes dizem depois do projeto/conteudo.md>) | Fundo | Marca que vende | rascunho |
+| 3 de Dezembro | 2º | Carrossel · Depoimentos | [As 4 dúvidas antes de contratar um projeto de marca, respondidas por quem contratou](<3 de Dezembro · Carrossel · As 4 dúvidas antes de contratar um projeto de marca/conteudo.md>) | Fundo | Marca que vende | rascunho |
 | 3 de Dezembro | 3º | Reels · Roteiro | [Você é o melhor vendedor do seu SaaS](<3 de Dezembro · Reels · Você é o melhor vendedor do seu SaaS/conteudo.md>) | Topo | Vida de fundador de SaaS | aprovado |
 | 4 de Dezembro | 1º | Carrossel · Lista | [Como colocar no papel a frase que vende o seu SaaS, em 3 passos](<4 de Dezembro · Carrossel · Como colocar no papel a frase que vende o seu SaaS, em 3 passos/conteudo.md>) | Meio | Marca que vende | rascunho |
 | 4 de Dezembro | 2º | Reels · Opinião | [A maioria dos SaaS não precisa de um logo novo](<4 de Dezembro · Reels · A maioria dos SaaS não precisa de um logo novo/conteudo.md>) | Topo | Marca que vende | rascunho |
@@ -46,7 +46,6 @@ Os cortes de palestra (3 e 5 de Dezembro) ficam fora da comparação.
 
 - **Cortes de palestra:** enviar os dois cortes (bastidores de um case; Normedic e o evento A Nova Era da Medicina) para ajustar frase e legenda.
 - **Normedic:** confirmar a autorização para mostrar a marca e citar o nome.
-- **Depoimentos (3/12):** prints de três avaliações do Google, autorização dos nomes e um print do post de referência (o link do Instagram não abre daqui).
 - **Exército (2/12):** confirmar a formulação e o episódio que o Ritter quer contar.
 - **Caixinha:** abrir na terça (1/12) com o lembrete na quarta. Pergunta sugerida: "Qual pergunta do cliente só você sabe responder na sua empresa?" Se chegar pergunta boa até quinta, ela entra no lugar do reel de 3/12.
 
