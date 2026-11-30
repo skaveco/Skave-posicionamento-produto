@@ -34,14 +34,11 @@ link_arte:
 **4. "Vale o que eu vou pagar?"**
 [Print: avaliação de Gustavo Itamaro, `depoimentos/gustavo-itamaro.png`]
 
-### Slide 5
-**Título:** Essas foram as dúvidas deles antes de contratar. Qual é a sua? Comenta aqui que eu respondo.
-
 ## Visual
 
 - Slide 1: foto ritter_palestra-valor-percebido_polo-branca_close-falando.jpg (Tweet com foto)
 - Slides 2 a 4: Tweet textual com a dúvida escrita em cima, como título, e o print da avaliação logo abaixo. Recortar só a avaliação (nome, estrelas, data e texto), sem a resposta da Skave e sem os botões "Editar" e "Excluir". Não editar o texto do cliente. No slide 2, o texto do Ricardo é longo: print sozinho, na largura toda; conferir a leitura no celular. No slide 4, as duas avaliações são curtas e cabem uma em cima da outra, cada uma com a sua dúvida.
-- Slide 5: Tweet textual, sem foto.
+- Sem slide de fechamento: o carrossel termina no último depoimento (decisão de Ritter, 30 de Novembro, 2026).
 
 ## Legenda
 
@@ -49,7 +46,7 @@ Eu podia responder essas dúvidas do meu jeito, mas quem já passou pelo process
 
 ## Notas de produção
 
-Post de prova (fundo), em formato de lista: cada objeção respondida por um cliente. Curto e sem tentar viralizar (documento 17). Modo claro sugerido, que deixa os prints escuros do Google em destaque. CTA principal: comentar a própria dúvida (Ritter responde todos os comentários). Sem o teste de posicionamento: Ritter tirou o FRASE deste post em 30 de Novembro, 2026, porque o fechamento não combinava com os depoimentos. Convite para seguir na legenda.
+Post de prova (fundo), em formato de lista: cada objeção respondida por um cliente. Curto e sem tentar viralizar (documento 17). Modo claro sugerido, que deixa os prints escuros do Google em destaque. Sem slide de fechamento, a pedido de Ritter: o carrossel termina no último depoimento, e o CTA fica só na legenda. CTA principal: comentar a própria dúvida (Ritter responde todos os comentários). Sem o teste de posicionamento: Ritter tirou o FRASE deste post em 30 de Novembro, 2026, porque o fechamento não combinava com os depoimentos. Convite para seguir na legenda.
 
 Escolhido por Ritter em 30 de Novembro, 2026, entre três propostas (opção 3). Cada depoimento foi ligado à dúvida que ele responde: Ricardo (entendeu a empresa e a forma como ele pensa), Leonardo (traduziu exatamente o que queríamos transmitir), Nubia (minuciosa e personalizada) e Gustavo (entregaram mais do que o combinado). O de Paulo Rievrs fala de landing page, fora do Posicionamento de Marca, e fica para os destaques de prova.
 

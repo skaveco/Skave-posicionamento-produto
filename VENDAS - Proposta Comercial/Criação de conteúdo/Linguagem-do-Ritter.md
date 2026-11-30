@@ -2,7 +2,7 @@
 
 Registro vivo do jeito de Mateus Ritter falar e escrever. A skill [skave-ideias-ritter](../../.claude/skills/skave-ideias-ritter/SKILL.md) lê este arquivo antes de cada geração ou revisão e o atualiza sempre que Ritter corrige uma frase no chat ou edita um `conteudo.md` diretamente.
 
-**Último registro:** 25 de Novembro, 2026
+**Último registro:** 30 de Novembro, 2026
 
 Registre padrões, não só frases soltas. O objetivo é que o texto soe como o Ritter, e não como uma copy genérica com expressões dele espalhadas.
 
@@ -49,6 +49,7 @@ Registre padrões, não só frases soltas. O objetivo é que o texto soe como o 
 | 24 de Novembro, 2026 | Edição no canvas, carrossel e Tweet de 30 de Novembro | “E o vendedor novo começa do zero”; “Enquanto isso, o desconto aparece”; fechamento com subtítulo “Salva e escreve essa frase ainda essa semana.”; “Se o seu SaaS só fecha quando você entra na reunião” | “O vendedor novo começa do zero”; “Enquanto isso, o desconto continua”; fechamento só com a frase final, sem subtítulo; “Se a tua empresa só fecha venda quando você entra na reunião” | Tira o “E” de abertura do título do slide. Prefere o verbo que mostra o problema em andamento (“continua”) ao que sugere novidade (“aparece”). No último slide, deixa a frase de impacto sozinha e leva a chamada para a legenda. No Tweet, fala da empresa (“a tua empresa”) e da ação concreta (“fecha venda”) em vez de “o seu SaaS só fecha”. |
 | 24 de Novembro, 2026 | Ajuste no chat, Reels de 27 de Novembro | “perdemos no preço”; “descobrir em que momento com uma pergunta só”; “Treinar objeção ajuda.”; “A pergunta é esta”; “faz essa pergunta hoje.” | “perdemos a venda por preço” … “bem antes dele verbalizar”; “descobrir o momento exato com apenas uma simples pergunta”; “Treinar objeção ajuda, eu diria que é essencial.”; “A pergunta que te prometi no começo do vídeo é esta”; “faz essa pergunta hoje mesmo aí na tua operação.” | No Reels falado, prefere frases mais completas e faladas a frases enxutas. Retoma a promessa do gancho (“que te prometi no começo do vídeo”), reforça com “mesmo”, “exato”, “apenas uma simples” e “aí na tua operação”, e valoriza a prática antes de apontar o limite (“eu diria que é essencial”). Usa “tua” na fala. |
 | 25 de Novembro, 2026 | Escolha no chat, texto de tela do Reels de 30 de Novembro | “Por que ele vende mais com um produto pior” | “É por isso que um concorrente pior vende mais que você” | No texto de tela, troca a pergunta por uma afirmação que promete a explicação (“É por isso que…”), deixa o sujeito explícito (“um concorrente pior”) e fala direto com quem assiste (“que você”). |
+| 30 de Novembro, 2026 | Pedido no chat, carrossel de depoimentos de 3 de Dezembro | Fechamento com o teste de posicionamento ("comenta FRASE que eu te mando o teste") e, depois, pedindo a dúvida de quem lê | Sem slide de fechamento: o carrossel termina no último depoimento, e o convite fica só na legenda | Em post de prova, o depoimento fala sozinho. Ele não quer CTA de captação colado num post de depoimento, nem um slide final que tire o peso do que o cliente disse. |
 ## O que ele não fala
 
 - O mesmo fechamento em todos os posts. Ele percebe a repetição e não quer.
