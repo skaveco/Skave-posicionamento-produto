@@ -7,11 +7,11 @@ funil: Fundo
 pilar: Marca que vende
 dor: Receio de investir em marca e receber apenas uma mudança estética (documento 04, dores emocionais); objeções "É só estética?" e "Preciso de tudo isso?" (documento 12)
 ordem: 2
-status: aprovado
-producao:
-template:
-modo_cor:
-link_arte:
+status: em produção
+producao: Claude Design
+template: Tweet com foto (slide 1) + Tweet textual com cartões de depoimento (slides 2 a 4)
+modo_cor: Claro
+link_arte: https://claude.ai/artifact/SxYsCMmc5oB2Xgw7eb8Vdw#page-s1-7
 ---
 
 ## Texto publicável
@@ -37,7 +37,7 @@ link_arte:
 ## Visual
 
 - Slide 1: foto ritter_palestra-valor-percebido_polo-branca_close-falando.jpg (Tweet com foto)
-- Slides 2 a 4: Tweet textual com a dúvida escrita em cima, como título, e o print da avaliação logo abaixo. Recortar só a avaliação (nome, estrelas, data e texto), sem a resposta da Skave e sem os botões "Editar" e "Excluir". Não editar o texto do cliente. No slide 2, o texto do Ricardo é longo: print sozinho, na largura toda; conferir a leitura no celular. No slide 4, as duas avaliações são curtas e cabem uma em cima da outra, cada uma com a sua dúvida.
+- Slides 2 a 4: Tweet textual com a dúvida escrita em cima e, abaixo, um cartão com o depoimento: nome do cliente, cinco estrelas, "Avaliação no Google" e o texto do cliente, palavra por palavra, sem correções. Os prints originais ficam em `depoimentos/` como fonte; no slide, em 1080 px, a letra do print ficava pequena demais para ler.
 - Sem slide de fechamento: o carrossel termina no último depoimento (decisão de Ritter, 30 de Novembro, 2026).
 
 ## Legenda

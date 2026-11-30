@@ -7,11 +7,11 @@ funil: Topo
 pilar: Networking e parcerias
 dor: É difícil explicar o valor do software em poucas palavras (documento 04, dores práticas)
 ordem: 2
-status: aprovado
-producao:
-template:
-modo_cor:
-link_arte:
+status: em produção
+producao: Claude Design
+template: Tweet com foto (slides 1 e 5) + Tweet textual (slides 2 a 4)
+modo_cor: Claro
+link_arte: https://claude.ai/artifact/SxYsCMmc5oB2Xgw7eb8Vdw#page-s1-7
 ---
 
 ## Texto publicável

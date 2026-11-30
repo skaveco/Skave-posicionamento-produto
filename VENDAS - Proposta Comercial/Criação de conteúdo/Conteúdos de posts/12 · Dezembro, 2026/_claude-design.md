@@ -1,0 +1,20 @@
+# Claude Design — Dezembro, 2026
+
+- **Canvas de produção:** a primeira semana de Dezembro continua no canvas de Novembro, [Publicações — Novembro, 2026](https://claude.ai/artifact/SxYsCMmc5oB2Xgw7eb8Vdw), que já tinha a página de 30 de Novembro e as fotos enviadas. Página `1 a 7 de Dezembro, 2026`, id `s1-7`, criada em 30 de Novembro, 2026.
+- Avatar no canvas: `/_blob/ec1fa96dc175db7beb969dc68f4f35df` (ver `11 · Novembro, 2026/_claude-design.md`).
+
+## Fotos e imagens enviadas em 30 de Novembro, 2026
+
+| Arquivo | Endereço no canvas |
+| --- | --- |
+| `ritter_palestra-bni_camisa-branca_perfil-dedo-erguido.jpg` | `/_blob/8d9b6001ad4505cccab7fd452b52e5cd` |
+| `ritter_palestra-bni_camisa-branca_gesticulando-energia.jpg` | `/_blob/7e12dcfc74f72e224056cae306d69500` |
+| `ritter_palestra-valor-percebido_polo-branca_close-falando.jpg` | `/_blob/71af96bd69f18d2489e0ceae4f0293bf` |
+| `ritter_palestra-valor-percebido_polo-branca_gesticulando-plateia.jpg` | `/_blob/44a91be8b787e396a3eafc0d091c762c` |
+| `ritter_palestra-bni_camisa-branca_perfil-mao-aberta.jpg` | `/_blob/82aec2533b0c9a6f5bef61b6f79a240c` |
+| `ritter_palestra-bni_camisa-branca_passador-erguido.jpg` | `/_blob/1c0248e04a2f57dd8df90c4d14043296` |
+| `ritter_palestra-valor-percebido_polo-branca_falando-plano-medio.jpg` | `/_blob/f2473d4669989c518c4d0f0cdb30b4a4` |
+| `ritter_palestra-valor-percebido_polo-branca_telao-mais-bem-pago.jpg` | `/_blob/ee21c92f61283a0e4da5231e0f6c50eb` |
+| Recortes dos depoimentos (3/12): Ricardo, Leonardo, Nubia, Gustavo | `/_blob/8bfe31f331e6111ede1b879d46b97697`, `/_blob/ee0b76a3e64f03a6e6787b66f0138909`, `/_blob/f3954dd20df9bec7ae05c4b59a9aa5d5`, `/_blob/4e7168c862fa031e0c57cd62877dd10a` (não usados nas artes: viraram cartões de texto) |
+
+Reaproveitadas do canvas de Novembro: restaurante sorrindo de lado (`/_blob/24a6ae5e26d01e1f3b14b3c46917172f`), estúdio escuro mão no queixo (`/_blob/5153c3933f53e7c375189d75aa7a3d95`) e estúdio claro mãos enquadrando (`/_blob/698b3af39ed0329e3c0dda98bf504210`).
