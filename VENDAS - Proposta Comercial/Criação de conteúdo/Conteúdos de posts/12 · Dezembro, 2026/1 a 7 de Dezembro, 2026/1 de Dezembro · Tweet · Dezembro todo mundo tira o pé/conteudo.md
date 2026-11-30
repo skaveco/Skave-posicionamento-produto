@@ -7,7 +7,7 @@ funil: Topo
 pilar: Anti-manada e disciplina
 dor: É difícil explicar o valor do software em poucas palavras (documento 04, dores práticas)
 ordem: 2
-status: em produção
+status: arte pronta
 producao: Claude Design
 template: Estático · Tweet (template branco)
 modo_cor: Claro (template branco)

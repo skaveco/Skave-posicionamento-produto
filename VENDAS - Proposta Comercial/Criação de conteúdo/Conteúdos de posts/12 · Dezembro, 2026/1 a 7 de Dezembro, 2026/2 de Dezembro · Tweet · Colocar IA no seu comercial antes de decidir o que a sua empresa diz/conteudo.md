@@ -7,7 +7,7 @@ funil: Topo
 pilar: Humano na era da IA
 dor: Equipe e parceiros dependem do fundador para decidir o que dizer (documento 04, dores na operação)
 ordem: 1
-status: em produção
+status: arte pronta
 producao: Claude Design
 template: Estático · Tweet (template branco)
 modo_cor: Claro (template branco)

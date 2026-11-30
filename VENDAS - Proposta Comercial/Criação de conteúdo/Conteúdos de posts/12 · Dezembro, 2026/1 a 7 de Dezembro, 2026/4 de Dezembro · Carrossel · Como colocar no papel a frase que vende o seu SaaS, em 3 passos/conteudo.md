@@ -7,7 +7,7 @@ funil: Meio
 pilar: Marca que vende
 dor: O comercial precisa explicar o diferencial em cada negociação (documento 04, dores na operação)
 ordem: 1
-status: em produção
+status: arte pronta
 producao: Claude Design
 template: Tweet com foto (slides 1 e 5) + Tweet textual (slides 2 a 4)
 modo_cor: Escuro
