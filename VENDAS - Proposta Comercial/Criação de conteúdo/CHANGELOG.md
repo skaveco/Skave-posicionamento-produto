@@ -2,6 +2,11 @@
 
 Registro simples das mudanças nas regras de conteúdo. A mais recente fica em cima. As regras completas estão na skill `skave-ideias-ritter`; os exemplos, em `Modelos de posts/`.
 
+## 30 de Novembro, 2026 · Semana de terça a segunda
+
+- Ritter pede os conteúdos sempre na segunda-feira. O lote passa a ir de terça até a segunda seguinte (primeiro: 1 a 7 de Dezembro, 2026), em vez de começar no dia do pedido.
+- A pasta da semana segue o mesmo intervalo (`<terça> a <segunda>`), dentro do mês da terça.
+
 ## 25 de Novembro, 2026 · Texto na tela dos reels no calendário
 
 - Todo reel ganha a seção `## Texto na tela` no `conteudo.md`, com uma linha só: o texto dos primeiros segundos da gravação (no reel de frase, a frase do vídeo todo). Ajuste de Ritter no mesmo dia: a edição precisa ser rápida, então sai o texto por take e as palavras-chave ao longo do vídeo, inclusive as notas na tela do reel de 25.
