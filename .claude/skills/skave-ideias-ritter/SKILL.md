@@ -286,6 +286,8 @@ Ritter definiu (16 de Novembro, 2026) que os reels passam a ter **dois tipos**, 
 
 Registre o tipo em `tipo_reels` no frontmatter e mostre-o na grade apresentada no chat (“Reels · Falado”, “Reels · Frase”). O nome da pasta continua `Reels`. **Divida os reels do lote mais ou menos pela metade entre os dois tipos e alterne ao longo dos dias**, sem dois dias seguidos do mesmo tipo quando der. Escolha o tipo pela pauta: história pessoal, opinião e raciocínio que dependem da voz dele vão para o falado; checklist, passo a passo e constatação forte que cabe em uma frase vão para o de frase. Reels sem `tipo_reels`, gravados antes desta regra, são falados.
 
+**Trecho de palestra (30 de Novembro, 2026):** reel com corte real de palestra vai **sem texto na tela, só com a legenda da fala**. Não escreva `### Frase` nem opções de tela; `## Texto na tela` fica "Nenhum" e a legenda do post leva o contexto.
+
 #### Opinião do founder (teste aprovado em 30 de Novembro, 2026)
 
 Ritter percebeu que vídeos naturais, com assunto natural e a visão do founder, estão funcionando melhor que roteiro: os dois melhores posts de 13 a 29 de Novembro foram vídeos dele fora do plano (relatório em `Criação de conteúdo/Relatórios de desempenho/`). Na semana de 1 a 7 de Dezembro, parte dos reels falados vira **Opinião do founder**, e os outros ficam roteirizados como controle, para comparar alcance, comentários e seguidores.

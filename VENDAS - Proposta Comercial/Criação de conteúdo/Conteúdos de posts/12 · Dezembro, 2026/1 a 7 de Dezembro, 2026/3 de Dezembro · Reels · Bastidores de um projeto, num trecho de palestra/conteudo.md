@@ -16,19 +16,11 @@ link_arte:
 ---
 
 ## Texto publicável
-### Frase
-Nenhum cliente meu vê a marca pela primeira vez no dia da entrega.
-Te conto por quê na legenda.
-
-## Opções de gancho
-### Na tela (a frase do vídeo)
-
-1. "Nenhum cliente meu vê a marca pela primeira vez no dia da entrega." (recomendada)
-2. "O jeito mais fácil de errar um projeto de marca é mostrar tudo só no final."
-3. "Antes de apresentar a marca, eu valido o caminho com o cliente."
+### Vídeo
+O trecho da palestra (`forma de fazer da Skave.mp4`) como está, com a fala do Ritter. Sem texto na tela: só a legenda da fala.
 
 ## Texto na tela
-- Vídeo todo: "Nenhum cliente meu vê a marca pela primeira vez no dia da entrega. Te conto por quê na legenda."
+- Nenhum. Só a legenda da fala (decisão de Ritter, 30 de Novembro, 2026).
 
 ## Vídeo de fundo
 palestra (`forma de fazer da Skave.mp4`, no Drive): o trecho em que Ritter explica que o processo é guiado junto com o cliente
@@ -42,7 +34,7 @@ Assim ninguém leva susto no final, e a marca nova já chega com a cara da empre
 
 ## Notas de produção
 
-Reel de frase com trecho real de palestra, áudio da palestra em alta e a frase por cima. A legenda leva o conteúdo. CTA principal: ler a legenda e salvar. Convite para seguir no fim da legenda.
+Trecho real de palestra, áudio em alta. **Sem texto na tela, só a legenda da fala** (pedido de Ritter, 30 de Novembro, 2026). A legenda leva o conteúdo. CTA principal: ler a legenda e salvar. Convite para seguir no fim da legenda.
 
 ## Base e dependências
 - Vídeo: `forma de fazer da Skave.mp4` (Drive de Ritter). Resumo do que é dito, enviado por Ritter em 30 de Novembro, 2026: o processo é guiado junto com o cliente, e uma das etapas é validar com ele se os caminhos estão de acordo com a expectativa, para não apresentar um projeto fora do que ele esperava.

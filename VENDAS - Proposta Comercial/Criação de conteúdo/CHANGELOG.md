@@ -2,6 +2,10 @@
 
 Registro simples das mudanças nas regras de conteúdo. A mais recente fica em cima. As regras completas estão na skill `skave-ideias-ritter`; os exemplos, em `Modelos de posts/`.
 
+## 30 de Novembro, 2026 · Trecho de palestra só com legenda
+
+- Reels com corte de palestra vão sem texto na tela, só com a legenda da fala. Aplicado em 3/12 e 5/12.
+
 ## 30 de Novembro, 2026 · Sem teste de posicionamento nos posts
 
 - Ritter tirou o teste de posicionamento (palavra-chave FRASE) dos próximos posts. Saiu do carrossel de depoimentos de 3/12 e dos Reels de 5/12 (Normedic) e 6/12 (retorno), trocado por comentário ou envio pro sócio.
