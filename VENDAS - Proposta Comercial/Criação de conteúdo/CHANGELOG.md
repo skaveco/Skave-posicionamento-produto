@@ -2,6 +2,10 @@
 
 Registro simples das mudanças nas regras de conteúdo. A mais recente fica em cima. As regras completas estão na skill `skave-ideias-ritter`; os exemplos, em `Modelos de posts/`.
 
+## 30 de Novembro, 2026 · Fotos sem efeito nos carrosséis
+
+- Ritter pediu para tirar os efeitos das fotos: sai o esfumado nas bordas das fotos de estúdio (regra de 23 de Novembro). Toda foto entra limpa, com recorte simples. Aplicado em 6/12 e 7/12.
+
 ## 30 de Novembro, 2026 · Trecho de palestra só com legenda
 
 - Reels com corte de palestra vão sem texto na tela, só com a legenda da fala. Aplicado em 3/12 e 5/12.
