@@ -24,7 +24,7 @@ Primeira semana de terça a segunda (pedido de Ritter em 30 de Novembro, 2026). 
 | 6 de Dezembro | 3º | Carrossel · Lista | [3 decisões sobre a mensagem do seu SaaS que quase ninguém coloca no planejamento de 2027](<6 de Dezembro · Carrossel · 3 decisões sobre a mensagem do seu SaaS que quase ninguém coloca no/conteudo.md>) | Topo | Marca que vende | em produção |
 | 7 de Dezembro | 1º | Reels · Opinião | [Marca é coisa de empresa grande?](<7 de Dezembro · Reels · Marca é coisa de empresa grande/conteudo.md>) | Topo | Marca que vende | aprovado |
 | 7 de Dezembro | 2º | Carrossel · Texto | [O seu SaaS cresceu e a marca ficou no tamanho do primeiro cliente](<7 de Dezembro · Carrossel · O seu SaaS cresceu e a marca ficou no tamanho do primeiro cliente/conteudo.md>) | Topo | Marca que vende | em produção |
-| 7 de Dezembro | 3º | Tweet | [O seu produto ganhou três versões esse ano](<7 de Dezembro · Tweet · O seu produto ganhou três versões esse ano/conteudo.md>) | Topo | Marca que vende | em produção |
+| 7 de Dezembro | 3º | Tweet | [Se um cliente grande entrasse no teu site hoje](<7 de Dezembro · Tweet · Se um cliente grande entrasse no teu site hoje/conteudo.md>) | Topo | Marca que vende | em produção |
 
 ## Teste "Opinião do founder"
 
