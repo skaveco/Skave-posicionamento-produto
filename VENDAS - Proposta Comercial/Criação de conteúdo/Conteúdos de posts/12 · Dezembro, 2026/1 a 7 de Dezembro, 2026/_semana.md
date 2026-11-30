@@ -6,7 +6,7 @@ Primeira semana de terça a segunda (pedido de Ritter em 30 de Novembro, 2026). 
 | --- | ---: | --- | --- | --- | --- | --- |
 | 1 de Dezembro | 1º | Carrossel · Lista | [Minhas 5 metas até o fim do ano](<1 de Dezembro · Carrossel · Minhas 5 metas até o fim do ano/conteudo.md>) | Topo | Anti-manada e disciplina | arte pronta |
 | 1 de Dezembro | 2º | Tweet | [Dezembro todo mundo tira o pé](<1 de Dezembro · Tweet · Dezembro todo mundo tira o pé/conteudo.md>) | Topo | Anti-manada e disciplina | arte pronta |
-| 1 de Dezembro | 3º | Reels · Expectativa x realidade | [As minhas férias de dezembro](<1 de Dezembro · Reels · As minhas férias de dezembro/conteudo.md>) | Topo | Vida de fundador de SaaS | aprovado |
+| 1 de Dezembro | 3º | Reels · Expectativa x realidade | [Hoje eu saio às 18h](<1 de Dezembro · Reels · Hoje eu saio às 18h/conteudo.md>) | Topo | Vida de fundador de SaaS | aprovado |
 | 2 de Dezembro | 1º | Estático · Infográfico | [Rebobinando uma venda perdida no preço](<2 de Dezembro · Estático · Rebobinando uma venda perdida no preço/conteudo.md>) | Topo | Marca que vende | arte pronta |
 | 2 de Dezembro | 2º | Reels · Opinião | [O que o Exército me ensinou sobre o seu comercial](<2 de Dezembro · Reels · O que o Exército me ensinou sobre o seu comercial/conteudo.md>) | Topo | Anti-manada e disciplina | aprovado |
 | 2 de Dezembro | 3º | Carrossel · Lista | [4 sinais de que o seu SaaS ainda depende de você pra vender](<2 de Dezembro · Carrossel · 4 sinais de que o seu SaaS ainda depende de você pra vender/conteudo.md>) | Topo | Vida de fundador de SaaS | arte pronta |
@@ -34,7 +34,7 @@ Aprovado por Ritter em 30 de Novembro, 2026. Vídeos naturais, com a opinião do
 
 | Data | Reels | Grupo |
 | --- | --- | --- |
-| 1 de Dezembro | As minhas férias de dezembro | Natural (Expectativa x realidade) |
+| 1 de Dezembro | Hoje eu saio às 18h | Natural (Expectativa x realidade) |
 | 2 de Dezembro | O que o Exército me ensinou sobre o seu comercial | Natural (Opinião) |
 | 3 de Dezembro | Você é o melhor vendedor do seu SaaS | Controle (roteiro, Cortes rápidos) |
 | 4 de Dezembro | A maioria dos SaaS não precisa de um logo novo | Natural (Opinião) |
