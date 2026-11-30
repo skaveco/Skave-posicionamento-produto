@@ -48,4 +48,11 @@ Os cortes de palestra (3 e 5 de Dezembro) ficam fora da comparação.
 
 ## LinkedIn
 
-A definir depois da aprovação dos textos do Instagram: carrossel em PDF dos 4 sinais (2/12), infográfico "Rebobinando uma venda perdida no preço" (3/12, texto já aprovado) e o Tweet do celular (4/12).
+Posts adaptados das pautas do Instagram, na pasta `LinkedIn/` desta semana. Ficam fora dos totais do `_calendario.md` e aparecem no calendário só com o filtro LinkedIn. Aprovados por Ritter em 30 de Novembro, 2026 (pautas e infográfico escuro); textos em rascunho.
+
+| Data | Formato | Publicação | Status |
+| --- | --- | --- | --- |
+| 2 de Dezembro | Carrossel · PDF | [4 sinais de que o seu SaaS ainda depende de você pra vender](<LinkedIn/2 de Dezembro · Carrossel · 4 sinais de que o seu SaaS ainda depende de você pra vender/conteudo.md>) | rascunho |
+| 3 de Dezembro | Infográfico | [Rebobinando uma venda perdida no preço](<LinkedIn/3 de Dezembro · Infográfico · Rebobinando uma venda perdida no preço/conteudo.md>) | rascunho |
+| 4 de Dezembro | Tweet | [Se o seu time ainda te liga pra perguntar como explicar a empresa](<LinkedIn/4 de Dezembro · Tweet · Se o seu time ainda te liga pra perguntar como explicar a empresa/conteudo.md>) | rascunho |
+| 5 de Dezembro | Carrossel · PDF | [3 decisões sobre a mensagem do seu SaaS que quase ninguém coloca no planejamento de 2027](<LinkedIn/5 de Dezembro · Carrossel · 3 decisões sobre a mensagem do seu SaaS que quase ninguém coloca no/conteudo.md>) | rascunho |

@@ -1,0 +1,50 @@
+---
+titulo: 4 sinais de que o seu SaaS ainda depende de você pra vender
+data: 2 de Dezembro, 2026
+rede: LinkedIn
+formato: Carrossel
+funil: Topo
+pilar: Vida de fundador de SaaS
+dor: Equipe e parceiros dependem do fundador para decidir o que dizer; o comercial precisa explicar o diferencial em cada negociação (documento 04, dores na operação)
+ordem: 1
+status: rascunho
+producao: Claude Design
+template: PDF com as artes do Instagram
+modo_cor: Escuro
+link_arte:
+---
+
+## Texto publicável
+
+### Anexo
+PDF `arte/carrossel.pdf` (5 páginas, 1080 × 1350), montado com as artes do carrossel do Instagram [2 de Dezembro · Carrossel · 4 sinais de que o seu SaaS ainda depende de você pra vender](<../../2 de Dezembro · Carrossel · 4 sinais de que o seu SaaS ainda depende de você pra vender/conteudo.md>). Título do documento no LinkedIn: "4 sinais de que o seu SaaS ainda depende de você pra vender".
+
+## Legenda
+
+Tem um jeito simples de saber se o seu SaaS ainda depende de você pra vender.
+
+Olha pras últimas reuniões de venda e procura estes quatro sinais.
+
+O primeiro: o vendedor te chama pra fechar. A reunião anda bem até a hora da proposta, e aí chega a mensagem: dá pra você entrar?
+
+O segundo: cada vendedor apresenta a empresa de um jeito. Um fala de integração, outro de preço, outro de suporte. O cliente ouve três empresas diferentes.
+
+O terceiro: o cliente pede pra falar com você. Ele já entendeu que quem sabe explicar o produto é o dono.
+
+O quarto: sem você na reunião, só fecha com desconto. O desconto é o que o vendedor usa quando falta o argumento que só você tem.
+
+Nenhum desses sinais é culpa do time. Eles aparecem quando a mensagem nunca saiu da cabeça do fundador.
+
+Por onde começar: grava a próxima reunião de venda e marca as frases que fazem o cliente entender. Elas são o começo da mensagem que o time precisa.
+
+Quantos desses quatro aparecem hoje na sua empresa?
+
+#SaaS #Vendas #Posicionamento
+
+## Notas de produção
+
+Adaptação para o LinkedIn de [2 de Dezembro · Carrossel · 4 sinais de que o seu SaaS ainda depende de você pra vender](<../../2 de Dezembro · Carrossel · 4 sinais de que o seu SaaS ainda depende de você pra vender/conteudo.md>). No LinkedIn, o post é a legenda: as duas primeiras linhas fazem o gancho antes do "ver mais", o texto traz mais contexto que no Instagram, a chamada é para comentar e não há convite para seguir. Sem "tua" no texto. Até três hashtags no fim; link, se houver, no primeiro comentário. Arte pronta em `arte/`; falta só a aprovação do texto.
+
+## Base e dependências
+
+Mesma base do post de origem. Sem fontes externas.
