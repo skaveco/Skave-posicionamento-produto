@@ -81,3 +81,27 @@ def checklist(mode):
 .sep{{margin-top:10px;font-size:22px;font-weight:600;color:{c['txt']};letter-spacing:.02em}}'''
     return page(mode,'O planejamento de 2027 de quase todo SaaS',f'<div class="sheet"><div class="sh"><span>Planejamento 2027</span><span>4 de 7</span></div>{rows}</div>','Meta de venda sem mensagem decidida é o time explicando a empresa do zero o ano todo.',css)
 for n,h in [('own-agenda',agenda('light')),('own-celular',celular('light')),('own-checklist',checklist('dark'))]: open(n+'.html','w').write(h)
+
+# 2/12 (troca de 1 de Dezembro) · quatro canais, quatro empresas
+def canais(mode):
+    c=PAL[mode]
+    cards=[('Site','browser','“Plataforma completa de gestão”'),('Instagram','perfil','“Automatize tudo”'),('Apresentação do vendedor','slide','“O sistema mais fácil do mercado”'),('Proposta','doc','“Feito sob medida pra você”')]
+    def chrome(k):
+        if k=='browser': return f'<div class="bar"><i></i><i></i><i></i><span></span></div>'
+        if k=='perfil': return f'<div class="bar"><b class="av"></b><span class="sh"></span></div>'
+        if k=='slide': return f'<div class="bar"><span class="sh"></span><em>1/12</em></div>'
+        return f'<div class="bar"><span class="sh"></span><span class="sh s2"></span></div>'
+    html=''.join(f'<div class="cd"><div class="lb">{l}</div>{chrome(k)}<div class="q">{q}</div></div>' for l,k,q in cards)
+    css=f'''.g{{display:grid;grid-template-columns:1fr 1fr;gap:20px}}
+.cd{{background:{c['card']};border:2px solid {c['line']};border-radius:22px;padding:24px 26px;display:flex;flex-direction:column;gap:16px;min-height:200px;box-sizing:border-box}}
+.lb{{font-size:20px;font-weight:600;color:{c['sup']};letter-spacing:.02em}}
+.bar{{display:flex;align-items:center;gap:8px;padding-bottom:12px;border-bottom:2px solid {c['line']}}}
+.bar i{{width:12px;height:12px;border-radius:50%;background:{c['line']}}}
+.bar span{{flex:1;height:12px;border-radius:6px;background:{c['soft']};margin-left:8px}}
+.bar .sh{{flex:none;width:120px;margin-left:0}}
+.bar .s2{{width:70px}}
+.bar .av{{width:28px;height:28px;border-radius:50%;background:{c['txt']}}}
+.bar em{{margin-left:auto;font-style:normal;font-size:16px;color:{c['sup']}}}
+.q{{font-size:31px;line-height:1.25;font-weight:500}}'''
+    return page(mode,'O cliente conheceu quatro empresas. Todas eram você.',f'<div class="g">{html}</div>','Se cada canal diz uma coisa, o cliente conhece uma empresa diferente em cada um.',css)
+open('own-canais.html','w').write(canais('light'))

@@ -53,7 +53,7 @@ Posts adaptados das pautas do Instagram, na pasta `LinkedIn/` desta semana. Fica
 
 | Data | Formato | Publicação | Status |
 | --- | --- | --- | --- |
-| 2 de Dezembro | Infográfico | [4 sinais de que o seu SaaS ainda depende de você pra vender](<LinkedIn/2 de Dezembro · Infográfico · 4 sinais de que o seu SaaS ainda depende de você pra vender/conteudo.md>) | rascunho |
+| 2 de Dezembro | Infográfico | [O cliente conheceu quatro empresas. Todas eram você](<LinkedIn/2 de Dezembro · Infográfico · O cliente conheceu quatro empresas. Todas eram você/conteudo.md>) | rascunho |
 | 3 de Dezembro | Infográfico | [Rebobinando uma venda perdida no preço](<LinkedIn/3 de Dezembro · Infográfico · Rebobinando uma venda perdida no preço/conteudo.md>) | rascunho |
 | 4 de Dezembro | Infográfico | [Onde mora a explicação do seu SaaS](<LinkedIn/4 de Dezembro · Infográfico · Onde mora a explicação do seu SaaS/conteudo.md>) | rascunho |
 | 5 de Dezembro | Infográfico | [O que entra no planejamento de 2027](<LinkedIn/5 de Dezembro · Infográfico · O que entra no planejamento de 2027/conteudo.md>) | rascunho |
