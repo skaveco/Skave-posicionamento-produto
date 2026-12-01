@@ -8,7 +8,7 @@ funil: Meio
 pilar: Marca que vende
 dor: Receio de investir em marca e receber apenas uma mudança estética (documento 04, dores emocionais)
 ordem: extra (14h30)
-status: rascunho
+status: aprovado
 producao: Vídeo editado por Ritter
 template:
 modo_cor:
@@ -40,5 +40,5 @@ Conversa com o Reels de 4/12 ("A maioria dos SaaS não precisa de um logo novo")
 
 ## Base e dependências
 
-- **Autorização:** confirmar que a pessoa da reunião autorizou mostrar o trecho (voz, rosto e qualquer detalhe que a identifique, como nome ou marca). Sem autorização, cortar ou desfocar o que a identifica.
+- **Autorização:** confirmada por Ritter em 1 de Dezembro, 2026 ("tudo ok").
 - Não dizer que a pessoa é dona de SaaS se não for.
