@@ -17,7 +17,7 @@ link_arte:
 ## Texto publicável
 
 ### Anexo
-Imagem `arte/arte.png` (1080 × 1350), infográfico em rosca "Onde mora a explicação do seu SaaS:": fatias pequenas para site, proposta, time de vendas e apresentação, e quase tudo "Na cabeça do fundador", com a frase "Se o seu time ainda te liga pra explicar a empresa, a sua marca mora no seu celular." Padrão visual da marca (avatar, selo, Instrument Sans, verdes do brand kit), com a ideia desenhada a partir das referências em `Modelos de posts/LinkedIn-infografico/referencias/`. Gerador `gerar_infografico.py`.
+Imagem `arte/arte.png` (1080 × 1350), infográfico "Onde mora a explicação do seu SaaS": um celular cheio de mensagens do time ("Como eu explico isso pro cliente?") ao lado de uma tabela em que site, proposta e apresentação têm "quase nada" escrito e o celular do fundador tem "tudo". Padrão visual da marca, com desenho próprio da pauta. Gerador `Modelos de posts/LinkedIn-infografico/gerar_infografico.py`.
 
 ## Legenda
 
@@ -35,7 +35,7 @@ Quantas vezes nesta semana alguém do seu time te perguntou como responder um cl
 
 ## Notas de produção
 
-Adaptação para o LinkedIn de do Tweet do celular (que saiu do Instagram em 30 de Novembro, 2026; texto no histórico do Git). No LinkedIn, o post é a legenda: as duas primeiras linhas fazem o gancho antes do "ver mais", o texto traz mais contexto que no Instagram, a chamada é para comentar e não há convite para seguir. Sem "tua" no texto. Até três hashtags no fim; link, se houver, no primeiro comentário. Arte refeita em 30 de Novembro, 2026, no padrão da marca, usando as referências de infográfico que Ritter mandou só como base (decisão de 30 de Novembro, 2026). Arte pronta em `arte/`; falta só a aprovação do texto.
+Adaptação para o LinkedIn de do Tweet do celular (que saiu do Instagram em 30 de Novembro, 2026; texto no histórico do Git). No LinkedIn, o post é a legenda: as duas primeiras linhas fazem o gancho antes do "ver mais", o texto traz mais contexto que no Instagram, a chamada é para comentar e não há convite para seguir. Sem "tua" no texto. Até três hashtags no fim; link, se houver, no primeiro comentário. Arte refeita em 30 de Novembro, 2026, no padrão da marca e com desenho próprio de cada pauta; das referências, só a ideia do formato (decisão de Ritter em 1 de Dezembro, 2026). Arte pronta em `arte/`; falta só a aprovação do texto.
 
 ## Base e dependências
 

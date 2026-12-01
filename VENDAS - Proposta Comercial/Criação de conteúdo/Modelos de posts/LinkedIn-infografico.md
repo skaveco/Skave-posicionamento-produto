@@ -1,14 +1,14 @@
 # Modelo · Infográfico de LinkedIn
 
-## Referências e padrão (30 de Novembro, 2026)
+## Referências e padrão (atualizado em 1 de Dezembro, 2026)
 
-Ritter mandou de novo as referências de infográfico, guardadas em `LinkedIn-infografico/referencias/` (posts de Victor Wendt, Self:Creative). **Elas são base de ideia, não de design: não copie fonte, fundo de papel nem layout.** O visual segue sempre o padrão da marca de Ritter.
+As referências de infográfico que Ritter mandou estão em `LinkedIn-infografico/referencias/` (posts de Victor Wendt, Self:Creative). **Delas, só vale a ideia do formato:** uma imagem que explica uma mensagem só, com um desenho no centro e pouco texto. **Não repita os gráficos nem os elementos delas** (dois círculos, curva, rosca, gargalo, funil, grade de frameworks, fonte serifada, fundo de papel). Ritter achou parecido demais na primeira tentativa.
 
-- **O que vem das referências:** a ideia desenhada. Uma imagem que mostra a mensagem num desenho simples (dois círculos comparando tamanhos, uma curva, uma rosca com uma fatia enorme, um gargalo, um funil, Venn, matriz), com pouco texto nomeando as partes.
-- **Escolha o desenho pela mensagem** (referência "Como criar frameworks", da mesma série): revelar o que ninguém vê → iceberg ou raio-X; acumular → flywheel, dominó; transformar → antes e depois, ponte, linha do tempo; sequenciar → escada, roadmap; sustentar → pirâmide, camadas; conectar → Venn; posicionar → matriz 2×2, radar, gargalo, rosca. Se a mensagem cabe numa frase, talvez nem precise de desenho.
-- **O que vem da marca (sempre):** o padrão do Tweet e deste modelo. Avatar com selo, "Mateus Ritter" e "Posicionamento para SaaS B2B" no topo; Instrument Sans; título em peso 600; cores do brand kit (`#252F25`, `#F8F8F6`, apoio `#667266` ou `#ABB9AB`, linhas `#D7D7C9` ou `#445644`); quando precisar de mais tons, variações de verde, nunca cores fora da paleta. Modo claro ou escuro.
+- **O desenho nasce da pauta e do mundo do dono de SaaS:** uma agenda da semana, a tela de um celular com mensagens do time, um checklist de planejamento, uma proposta, um CRM, uma página de site, uma conversa. Algo que ele reconhece da própria rotina.
+- **Uma mensagem por imagem**, e o desenho prova essa mensagem sem precisar de explicação. Se a mensagem cabe numa frase, talvez seja Tweet e não infográfico.
+- **Visual da marca, sempre:** avatar com selo, "Mateus Ritter" e "Posicionamento para SaaS B2B" no topo; Instrument Sans; título em peso 600; cores do brand kit (`#252F25`, `#F8F8F6`, apoio `#667266` ou `#ABB9AB`, linhas `#D7D7C9` ou `#445644`, superfície `#E4E4D2` ou `#3A4A3A`); frase de fechamento embaixo. Modo claro ou escuro.
 - **Formato:** 1080 × 1350 (4:5), PNG.
-- Gerador: `gerar_infografico.py` (gargalo, rosca e dois círculos no padrão da marca), para adaptar a cada pauta.
+- Gerador: `gerar_infografico.py` (agenda, celular e checklist), para adaptar a cada pauta.
 
 O exemplo "Rebobinando" abaixo continua valendo como está; os próximos seguem o estilo acima.
 

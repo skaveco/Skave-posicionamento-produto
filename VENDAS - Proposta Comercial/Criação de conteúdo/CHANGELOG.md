@@ -2,6 +2,10 @@
 
 Registro simples das mudanças nas regras de conteúdo. A mais recente fica em cima. As regras completas estão na skill `skave-ideias-ritter`; os exemplos, em `Modelos de posts/`.
 
+## 1 de Dezembro, 2026 · Infográficos com desenho próprio
+
+- Ritter achou os infográficos de 2, 4 e 5/12 parecidos demais com as referências (gargalo, rosca e círculos). Das referências fica só a ideia do formato; o desenho nasce da pauta e da rotina do dono de SaaS (agenda, celular, checklist). Refeitos assim, no padrão da marca.
+
 ## 30 de Novembro, 2026 · LinkedIn só com infográfico ou Tweet
 
 - Ritter quer as artes do LinkedIn como infográfico, no formato das referências que ele mandou em 24 de Novembro (reenviadas em 30 de Novembro e guardadas em `Modelos de posts/LinkedIn-infografico/referencias/`: uma ideia desenhada e pouco texto). As referências são só base de ideia: o visual segue sempre o padrão da marca (avatar, selo, Instrument Sans, verdes). Sai o carrossel em PDF e o Tweet em imagem só entra se ele pedir. Os carrosséis de 2/12 (4 sinais) e 5/12 (3 decisões de 2027) viraram infográficos de itens numerados, feitos com `Modelos de posts/LinkedIn-infografico/gerar_lista.py`.
