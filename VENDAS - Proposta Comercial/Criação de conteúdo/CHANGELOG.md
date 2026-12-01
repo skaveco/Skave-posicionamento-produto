@@ -2,6 +2,10 @@
 
 Registro simples das mudanças nas regras de conteúdo. A mais recente fica em cima. As regras completas estão na skill `skave-ideias-ritter`; os exemplos, em `Modelos de posts/`.
 
+## 1 de Dezembro, 2026 · Mais 200 ganchos na base
+
+- Entrou no `Ganchos-de-conteúdos.md` o "Bônus 2: 200 ganchos validados" (@caiomktviral, Método Perfil 100K), separado em 10 mecanismos (quebra de crença, curiosidade, prova, erro, confissão, identificação, inimigo comum, urgência, transformação, pergunta), mais 25 ganchos visuais de cena. O PDF original ficou em `Criação de conteúdo/`. A skill passa a usar também esse bônus nos reels, adaptando ao dono de SaaS e evitando o "Não é X. É Y.".
+
 ## 1 de Dezembro, 2026 · Infográficos com desenho próprio
 
 - Ritter achou os infográficos de 2, 4 e 5/12 parecidos demais com as referências (gargalo, rosca e círculos). Das referências fica só a ideia do formato; o desenho nasce da pauta e da rotina do dono de SaaS (agenda, celular, checklist). Refeitos assim, no padrão da marca.
