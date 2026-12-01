@@ -4,9 +4,9 @@ Só o dia 30. A partir de 1 de Dezembro, a semana vai de terça a segunda (pedid
 
 | Data | Ordem | Formato | Publicação | Funil | Pilar | Status |
 | --- | ---: | --- | --- | --- | --- | --- |
-| 30 de Novembro | 1º | Reels · Falado | [O concorrente pior que cresce mais que você](<30 de Novembro · Reels · O concorrente pior que cresce mais que você/conteudo.md>) | Topo | Marca que vende | arte pronta |
-| 30 de Novembro | 2º | Carrossel · Texto | [O dia em que o seu melhor vendedor pede demissão](<30 de Novembro · Carrossel · O dia em que o seu melhor vendedor pede demissão/conteudo.md>) | Topo | Vida de fundador de SaaS | arte pronta |
-| 30 de Novembro | 3º | Tweet | [Se o seu SaaS só fecha quando você entra na reunião](<30 de Novembro · Tweet · Se o seu SaaS só fecha quando você entra na reunião/conteudo.md>) | Topo | Vida de fundador de SaaS | arte pronta |
+| 30 de Novembro | 1º | Reels · Falado | [O concorrente pior que cresce mais que você](<30 de Novembro · Reels · O concorrente pior que cresce mais que você/conteudo.md>) | Topo | Marca que vende | publicado |
+| 30 de Novembro | 2º | Carrossel · Texto | [O dia em que o seu melhor vendedor pede demissão](<30 de Novembro · Carrossel · O dia em que o seu melhor vendedor pede demissão/conteudo.md>) | Topo | Vida de fundador de SaaS | publicado |
+| 30 de Novembro | 3º | Tweet | [Se o seu SaaS só fecha quando você entra na reunião](<30 de Novembro · Tweet · Se o seu SaaS só fecha quando você entra na reunião/conteudo.md>) | Topo | Vida de fundador de SaaS | publicado |
 
 | Data | Reels | Formato viral |
 | --- | --- | --- |
@@ -24,6 +24,6 @@ Posts adaptados das pautas do Instagram, de 3 a 4 por semana, na pasta `LinkedIn
 
 | Data | Formato | Publicação | Status |
 | --- | --- | --- | --- |
-| 30 de Novembro | Carrossel · PDF | [O dia em que o seu melhor vendedor pede demissão](<LinkedIn/30 de Novembro · Carrossel · O dia em que o seu melhor vendedor pede demissão/conteudo.md>) | arte pronta |
+| 30 de Novembro | Carrossel · PDF | [O dia em que o seu melhor vendedor pede demissão](<LinkedIn/30 de Novembro · Carrossel · O dia em que o seu melhor vendedor pede demissão/conteudo.md>) | publicado |
 
 **LinkedIn, para outro momento:** infográfico "Rebobinando uma venda perdida no preço" (modelo em `Modelos de posts/LinkedIn-infografico.md`). Texto aprovado; falta escolher o modo de cor e a data.

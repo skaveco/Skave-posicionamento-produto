@@ -8,7 +8,7 @@ funil: Topo
 pilar: Marca que vende
 dor: Incômodo ao ver concorrentes percebidos como inferiores conquistarem mais espaço; sensação de que o produto é melhor do que a marca faz parecer (documento 04, dores emocionais)
 ordem: 1
-status: arte pronta
+status: publicado
 producao:
 template:
 modo_cor:
