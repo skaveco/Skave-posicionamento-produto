@@ -9,7 +9,7 @@ Primeira semana de terça a segunda (pedido de Ritter em 30 de Novembro, 2026). 
 | 1 de Dezembro | 14h30 (extra) | Carrossel · Dump | [Dump de novembro](<1 de Dezembro · Carrossel · Dump de novembro/conteudo.md>) | Topo | Da farda à Skave | arte pronta |
 | 1 de Dezembro | 3º | Carrossel · Expectativa x realidade | [Hoje eu saio às 18h](<1 de Dezembro · Carrossel · Hoje eu saio às 18h/conteudo.md>) | Topo | Vida de fundador de SaaS | arte pronta |
 | 2 de Dezembro | 1º | Estático · Infográfico | [Rebobinando uma venda perdida no preço](<2 de Dezembro · Estático · Rebobinando uma venda perdida no preço/conteudo.md>) | Topo | Marca que vende | arte pronta |
-| 2 de Dezembro | 2º | Reels · Opinião | [O que o Exército me ensinou sobre o seu comercial](<2 de Dezembro · Reels · O que o Exército me ensinou sobre o seu comercial/conteudo.md>) | Topo | Anti-manada e disciplina | aprovado |
+| 2 de Dezembro | 2º | Reels · Opinião | [Palavra dada é palavra cumprida](<2 de Dezembro · Reels · Palavra dada é palavra cumprida/conteudo.md>) | Topo | Anti-manada e disciplina | rascunho |
 | 2 de Dezembro | 14h30 (extra) | Reels · Recorte de reunião | [Recorte de reunião, identidade visual e estratégia de marca](<2 de Dezembro · Reels · Recorte de reunião, identidade visual e estratégia de marca/conteudo.md>) | Meio | Marca que vende | aprovado |
 | 2 de Dezembro | 3º | Carrossel · Lista | [4 sinais de que o seu SaaS ainda depende de você pra vender](<2 de Dezembro · Carrossel · 4 sinais de que o seu SaaS ainda depende de você pra vender/conteudo.md>) | Topo | Vida de fundador de SaaS | arte pronta |
 | 3 de Dezembro | 1º | Reels · Frase (palestra) | [Bastidores de um projeto, num trecho de palestra](<3 de Dezembro · Reels · Bastidores de um projeto, num trecho de palestra/conteudo.md>) | Meio | Marca que vende | aprovado |
@@ -36,7 +36,7 @@ Aprovado por Ritter em 30 de Novembro, 2026. Vídeos naturais, com a opinião do
 
 | Data | Reels | Grupo |
 | --- | --- | --- |
-| 2 de Dezembro | O que o Exército me ensinou sobre o seu comercial | Natural (Opinião) |
+| 2 de Dezembro | Palavra dada é palavra cumprida | Natural (Opinião) |
 | 3 de Dezembro | Você é o melhor vendedor do seu SaaS | Controle (roteiro, Cortes rápidos) |
 | 4 de Dezembro | A maioria dos SaaS não precisa de um logo novo | Natural (Opinião) |
 | 5 de Dezembro | O produto que se vende sozinho | Natural (Opinião) |
