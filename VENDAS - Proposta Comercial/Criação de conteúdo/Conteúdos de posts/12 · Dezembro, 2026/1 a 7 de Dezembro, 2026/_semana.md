@@ -6,7 +6,7 @@ Primeira semana de terça a segunda (pedido de Ritter em 30 de Novembro, 2026). 
 | --- | ---: | --- | --- | --- | --- | --- |
 | 1 de Dezembro | 1º | Carrossel · Lista | [Minhas 5 metas até o fim do ano](<1 de Dezembro · Carrossel · Minhas 5 metas até o fim do ano/conteudo.md>) | Topo | Anti-manada e disciplina | arte pronta |
 | 1 de Dezembro | 2º | Tweet | [Dezembro todo mundo tira o pé](<1 de Dezembro · Tweet · Dezembro todo mundo tira o pé/conteudo.md>) | Topo | Anti-manada e disciplina | arte pronta |
-| 1 de Dezembro | 3º | Carrossel · Expectativa x realidade | [Hoje eu saio às 18h](<1 de Dezembro · Carrossel · Hoje eu saio às 18h/conteudo.md>) | Topo | Vida de fundador de SaaS | aprovado |
+| 1 de Dezembro | 3º | Carrossel · Expectativa x realidade | [Hoje eu saio às 18h](<1 de Dezembro · Carrossel · Hoje eu saio às 18h/conteudo.md>) | Topo | Vida de fundador de SaaS | arte pronta |
 | 2 de Dezembro | 1º | Estático · Infográfico | [Rebobinando uma venda perdida no preço](<2 de Dezembro · Estático · Rebobinando uma venda perdida no preço/conteudo.md>) | Topo | Marca que vende | arte pronta |
 | 2 de Dezembro | 2º | Reels · Opinião | [O que o Exército me ensinou sobre o seu comercial](<2 de Dezembro · Reels · O que o Exército me ensinou sobre o seu comercial/conteudo.md>) | Topo | Anti-manada e disciplina | aprovado |
 | 2 de Dezembro | 3º | Carrossel · Lista | [4 sinais de que o seu SaaS ainda depende de você pra vender](<2 de Dezembro · Carrossel · 4 sinais de que o seu SaaS ainda depende de você pra vender/conteudo.md>) | Topo | Vida de fundador de SaaS | arte pronta |

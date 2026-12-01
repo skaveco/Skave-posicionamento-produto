@@ -7,8 +7,8 @@ funil: Topo
 pilar: Vida de fundador de SaaS
 dor: Cansaço do fundador por ser a única pessoa que sabe explicar a empresa (documento 04, dores emocionais)
 ordem: 3
-status: aprovado
-producao:
+status: arte pronta
+producao: Instagram (editor nativo)
 template:
 modo_cor:
 link_arte:
@@ -24,14 +24,15 @@ link_arte:
 
 ## Visual
 
-- Slide 1: foto (expectativa: você saindo tranquilo, fechando o notebook ou pegando a chave). A definir com Ritter.
-- Slide 2: foto (realidade: você no celular, atendendo ou respondendo áudio). A definir com Ritter.
+- Slides 1 e 2: fotos e arte feitas por Ritter direto no editor do Instagram.
 
 ## Legenda
 
 Rindo pra não chorar. Enquanto a explicação da sua empresa morar só na sua cabeça, o seu expediente não acaba às 18h. O primeiro passo é escrever a frase que você usa pra vender, pro time conseguir usar sem te ligar. Me segue, que essa semana eu mostro como fazer isso.
 
 ## Notas de produção
+
+**Arte feita por Ritter direto no Instagram em 1 de Dezembro, 2026**, com as fotos dele. Fica fora do fluxo de arte das skills de produção.
 
 **Carrossel de 2 imagens, expectativa x realidade** (decisão de Ritter em 30 de Novembro, 2026: o tema funciona melhor assim do que em Reels). Modelo Tweet com foto nos dois slides, modo escuro (o carrossel das metas do mesmo dia é claro). Tom bem-humorado. CTA principal: mandar pro sócio, na legenda. Convite para seguir na legenda.
 
