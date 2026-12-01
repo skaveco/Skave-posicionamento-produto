@@ -7,7 +7,7 @@ funil: Topo
 pilar: Marca que vende
 dor: Site, proposta, redes e apresentação comercial descrevem o produto de maneiras diferentes (documento 04, dores práticas)
 ordem: 1
-status: rascunho
+status: arte pronta
 producao: Claude Design
 template: Infográfico (padrão do Tweet)
 modo_cor: Claro

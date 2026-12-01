@@ -7,7 +7,7 @@ funil: Topo
 pilar: Vida de fundador de SaaS
 dor: Equipe e parceiros dependem do fundador para decidir o que dizer (documento 04, dores na operação)
 ordem: 1
-status: rascunho
+status: arte pronta
 producao: Claude Design
 template: Infográfico (padrão do Tweet)
 modo_cor: Claro
@@ -35,7 +35,7 @@ Quantas vezes nesta semana alguém do seu time te perguntou como responder um cl
 
 ## Notas de produção
 
-Adaptação para o LinkedIn de do Tweet do celular (que saiu do Instagram em 30 de Novembro, 2026; texto no histórico do Git). No LinkedIn, o post é a legenda: as duas primeiras linhas fazem o gancho antes do "ver mais", o texto traz mais contexto que no Instagram, a chamada é para comentar e não há convite para seguir. Sem "tua" no texto. Até três hashtags no fim; link, se houver, no primeiro comentário. Arte refeita em 30 de Novembro, 2026, no padrão da marca e com desenho próprio de cada pauta; das referências, só a ideia do formato (decisão de Ritter em 1 de Dezembro, 2026). Arte pronta em `arte/`; falta só a aprovação do texto.
+Adaptação para o LinkedIn de do Tweet do celular (que saiu do Instagram em 30 de Novembro, 2026; texto no histórico do Git). No LinkedIn, o post é a legenda: as duas primeiras linhas fazem o gancho antes do "ver mais", o texto traz mais contexto que no Instagram, a chamada é para comentar e não há convite para seguir. Sem "tua" no texto. Até três hashtags no fim; link, se houver, no primeiro comentário. Arte refeita em 30 de Novembro, 2026, no padrão da marca e com desenho próprio de cada pauta; das referências, só a ideia do formato (decisão de Ritter em 1 de Dezembro, 2026). Texto e arte aprovados por Ritter em 1 de Dezembro, 2026.
 
 ## Base e dependências
 

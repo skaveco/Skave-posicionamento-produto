@@ -7,7 +7,7 @@ funil: Topo
 pilar: Marca que vende
 dor: O comprador compara preço ou lista de funcionalidades porque não percebe a diferença relevante (documento 04, dores práticas)
 ordem: 1
-status: rascunho
+status: arte pronta
 producao: Claude Design
 template: Infográfico (padrão do Tweet)
 modo_cor: Escuro
@@ -42,7 +42,7 @@ Na última venda que você perdeu "no preço", em que momento ela começou a ir 
 
 ## Notas de produção
 
-Feito a partir do modelo de infográfico (`Modelos de posts/LinkedIn-infografico.md`), aprovado por Ritter em 24 de Novembro, 2026. No LinkedIn, o post é a legenda: as duas primeiras linhas fazem o gancho antes do "ver mais", o texto traz mais contexto que no Instagram, a chamada é para comentar e não há convite para seguir. Sem "tua" no texto. Até três hashtags no fim; link, se houver, no primeiro comentário. Arte pronta em `arte/`; falta só a aprovação do texto.
+Feito a partir do modelo de infográfico (`Modelos de posts/LinkedIn-infografico.md`), aprovado por Ritter em 24 de Novembro, 2026. No LinkedIn, o post é a legenda: as duas primeiras linhas fazem o gancho antes do "ver mais", o texto traz mais contexto que no Instagram, a chamada é para comentar e não há convite para seguir. Sem "tua" no texto. Até três hashtags no fim; link, se houver, no primeiro comentário. Texto e arte aprovados por Ritter em 1 de Dezembro, 2026.
 
 ## Base e dependências
 

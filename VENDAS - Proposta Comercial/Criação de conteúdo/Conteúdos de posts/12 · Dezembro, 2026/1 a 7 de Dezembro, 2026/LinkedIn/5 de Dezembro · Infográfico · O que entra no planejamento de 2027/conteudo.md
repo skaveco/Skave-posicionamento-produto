@@ -7,7 +7,7 @@ funil: Topo
 pilar: Marca que vende
 dor: Site, proposta, redes e apresentação comercial descrevem o produto de maneiras diferentes (documento 04, dores práticas)
 ordem: 1
-status: rascunho
+status: arte pronta
 producao: Claude Design
 template: Infográfico (padrão do Tweet)
 modo_cor: Escuro
@@ -41,7 +41,7 @@ Qual dessas três já está no seu planejamento?
 
 ## Notas de produção
 
-Adaptação para o LinkedIn de [6 de Dezembro · Carrossel · 3 decisões sobre a mensagem do seu SaaS que quase ninguém coloca no](<../../6 de Dezembro · Carrossel · 3 decisões sobre a mensagem do seu SaaS que quase ninguém coloca no/conteudo.md>). No LinkedIn, o post é a legenda: as duas primeiras linhas fazem o gancho antes do "ver mais", o texto traz mais contexto que no Instagram, a chamada é para comentar e não há convite para seguir. Sem "tua" no texto. Até três hashtags no fim; link, se houver, no primeiro comentário. Arte refeita em 30 de Novembro, 2026, no padrão da marca e com desenho próprio de cada pauta; das referências, só a ideia do formato (decisão de Ritter em 1 de Dezembro, 2026). Arte pronta em `arte/`; falta só a aprovação do texto.
+Adaptação para o LinkedIn de [6 de Dezembro · Carrossel · 3 decisões sobre a mensagem do seu SaaS que quase ninguém coloca no](<../../6 de Dezembro · Carrossel · 3 decisões sobre a mensagem do seu SaaS que quase ninguém coloca no/conteudo.md>). No LinkedIn, o post é a legenda: as duas primeiras linhas fazem o gancho antes do "ver mais", o texto traz mais contexto que no Instagram, a chamada é para comentar e não há convite para seguir. Sem "tua" no texto. Até três hashtags no fim; link, se houver, no primeiro comentário. Arte refeita em 30 de Novembro, 2026, no padrão da marca e com desenho próprio de cada pauta; das referências, só a ideia do formato (decisão de Ritter em 1 de Dezembro, 2026). Texto e arte aprovados por Ritter em 1 de Dezembro, 2026.
 
 ## Base e dependências
 
