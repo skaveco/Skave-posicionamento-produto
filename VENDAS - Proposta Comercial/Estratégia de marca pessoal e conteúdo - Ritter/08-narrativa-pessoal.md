@@ -1,6 +1,6 @@
 # Narrativa pessoal de Mateus Ritter
 
-*Material biográfico para seleção editorial, não roteiro de exposição obrigatória. Ritter decide quais passagens pessoais e familiares quer tornar públicas.*
+*Material biográfico para seleção editorial. Em 2 de Dezembro, 2026, Ritter disse que não tem receio de falar de si: a história pessoal e familiar registrada aqui pode entrar nas pautas, sempre com fatos confirmados por ele (nada inventado).*
 
 ## Trajetória registrada no PDF
 

@@ -2,6 +2,12 @@
 
 Registro simples das mudanças nas regras de conteúdo. A mais recente fica em cima. As regras completas estão na skill `skave-ideias-ritter`; os exemplos, em `Modelos de posts/`.
 
+## 2 de Dezembro, 2026 · Posts de visão, rotina e valores
+
+- Pedido de Ritter: falar também da visão, da rotina, dos pensamentos e dos valores dele. De 1 a 2 posts por semana podem ser desse tipo, sem precisar desenvolver uma dor do cliente. Regra nos documentos 09 e 12 e na skill.
+- Ritter não tem receio de falar de si: a história pessoal e familiar do documento 08 pode entrar, sempre com fatos confirmados por ele.
+- 12 pautas iniciais no banco de temas. Faltam dados para duas (o livro do momento e a parceria que fez diferença).
+
 ## 1 de Dezembro, 2026 · Mais 200 ganchos na base
 
 - Entrou no `Ganchos-de-conteúdos.md` o "Bônus 2: 200 ganchos validados" (@caiomktviral, Método Perfil 100K), separado em 10 mecanismos (quebra de crença, curiosidade, prova, erro, confissão, identificação, inimigo comum, urgência, transformação, pergunta), mais 25 ganchos visuais de cena. O PDF original ficou em `Criação de conteúdo/`. A skill passa a usar também esse bônus nos reels, adaptando ao dono de SaaS e evitando o "Não é X. É Y.".

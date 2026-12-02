@@ -4,6 +4,15 @@
 
 Toda pauta deve desenvolver uma dor atendida pelo produto, conforme [04](04-dores-e-desejos.md). Casos, histórias e opiniões são maneiras de explicar essa dor. O conteúdo produzido deve terminar com uma chamada para seguir o perfil e usar o roteiro por takes ou os textos por slides previstos em [11](11-distribuicao-formatos-e-rotina.md).
 
+## Visão, rotina e valores (pautas de 2 de Dezembro, 2026)
+
+Para os 1 a 2 posts semanais sobre Ritter (documento 09). Sugeridas em 2 de Dezembro, 2026; ainda não usadas.
+
+- **Visão:** "Eu não comunico o que eu não faço" (por que recusou falar de delegar vendas); "IA escala o que já está claro" (como usa IA na Skave e o que nunca deixa ela decidir); por que a Skave parou de vender logo e passou a vender posicionamento.
+- **Rotina:** "Minha regra de 8h é 8h" (pontualidade do Exército nas reuniões e entregas); a meta de 15 páginas por dia e o livro do momento (**falta Ritter dizer o livro**); um dia na Skave em 30 segundos (cortes reais, sem fala).
+- **Valores:** "Tudo que é ruim pode piorar" (estar preparado quando um projeto aperta); "Ninguém cresce sozinho" (uma parceria ou pessoa que fez diferença; **falta Ritter dizer quem**); hierarquia e respeito com cliente e com time.
+- **História:** abrir uma empresa sem ninguém na família ter aberto uma (2021, depois da mudança para Palhoça); as sete faculdades com outro ângulo (o que aprendeu fora da sala); o placar das metas de dezembro no meio do mês e no dia 31.
+
 ## Topo: assuntos por pilar
 
 ### Vida de fundador de SaaS
