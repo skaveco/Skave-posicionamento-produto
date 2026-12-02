@@ -4,10 +4,10 @@ Primeira semana de terça a segunda (pedido de Ritter em 30 de Novembro, 2026). 
 
 | Data | Ordem | Formato | Publicação | Funil | Pilar | Status |
 | --- | ---: | --- | --- | --- | --- | --- |
-| 1 de Dezembro | 1º | Carrossel · Lista | [Minhas 5 metas até o fim do ano](<1 de Dezembro · Carrossel · Minhas 5 metas até o fim do ano/conteudo.md>) | Topo | Anti-manada e disciplina | arte pronta |
-| 1 de Dezembro | 2º | Tweet | [Dezembro todo mundo tira o pé](<1 de Dezembro · Tweet · Dezembro todo mundo tira o pé/conteudo.md>) | Topo | Anti-manada e disciplina | arte pronta |
-| 1 de Dezembro | 14h30 (extra) | Carrossel · Dump | [Dump de novembro](<1 de Dezembro · Carrossel · Dump de novembro/conteudo.md>) | Topo | Da farda à Skave | arte pronta |
-| 1 de Dezembro | 3º | Carrossel · Expectativa x realidade | [Hoje eu saio às 18h](<1 de Dezembro · Carrossel · Hoje eu saio às 18h/conteudo.md>) | Topo | Vida de fundador de SaaS | arte pronta |
+| 1 de Dezembro | 1º | Carrossel · Lista | [Minhas 5 metas até o fim do ano](<1 de Dezembro · Carrossel · Minhas 5 metas até o fim do ano/conteudo.md>) | Topo | Anti-manada e disciplina | publicado |
+| 1 de Dezembro | 2º | Tweet | [Dezembro todo mundo tira o pé](<1 de Dezembro · Tweet · Dezembro todo mundo tira o pé/conteudo.md>) | Topo | Anti-manada e disciplina | publicado |
+| 1 de Dezembro | 14h30 (extra) | Carrossel · Dump | [Dump de novembro](<1 de Dezembro · Carrossel · Dump de novembro/conteudo.md>) | Topo | Da farda à Skave | publicado |
+| 1 de Dezembro | 3º | Carrossel · Expectativa x realidade | [Hoje eu saio às 18h](<1 de Dezembro · Carrossel · Hoje eu saio às 18h/conteudo.md>) | Topo | Vida de fundador de SaaS | publicado |
 | 2 de Dezembro | 1º | Estático · Infográfico | [Rebobinando uma venda perdida no preço](<2 de Dezembro · Estático · Rebobinando uma venda perdida no preço/conteudo.md>) | Topo | Marca que vende | arte pronta |
 | 2 de Dezembro | 2º | Reels · Opinião | [Palavra dada é palavra cumprida](<2 de Dezembro · Reels · Palavra dada é palavra cumprida/conteudo.md>) | Topo | Anti-manada e disciplina | aprovado |
 | 2 de Dezembro | 14h30 (extra) | Reels · Recorte de reunião | [Recorte de reunião, identidade visual e estratégia de marca](<2 de Dezembro · Reels · Recorte de reunião, identidade visual e estratégia de marca/conteudo.md>) | Meio | Marca que vende | aprovado |

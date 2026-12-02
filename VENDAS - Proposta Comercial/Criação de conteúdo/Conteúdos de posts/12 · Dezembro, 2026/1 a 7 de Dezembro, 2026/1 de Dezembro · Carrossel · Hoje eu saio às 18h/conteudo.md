@@ -7,7 +7,7 @@ funil: Topo
 pilar: Vida de fundador de SaaS
 dor: Cansaço do fundador por ser a única pessoa que sabe explicar a empresa (documento 04, dores emocionais)
 ordem: 3
-status: arte pronta
+status: publicado
 producao: Instagram (editor nativo)
 template:
 modo_cor:

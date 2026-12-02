@@ -7,7 +7,7 @@ funil: Topo
 pilar: Da farda à Skave
 dor: Post de comunidade (bastidores do mês); sem dor específica
 ordem: extra (14h30)
-status: arte pronta
+status: publicado
 producao: Instagram (editor nativo)
 template:
 modo_cor:
