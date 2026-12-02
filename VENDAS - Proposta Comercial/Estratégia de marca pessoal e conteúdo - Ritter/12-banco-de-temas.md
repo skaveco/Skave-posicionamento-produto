@@ -13,6 +13,16 @@ Para os 1 a 2 posts semanais sobre Ritter (documento 09). Sugeridas em 2 de Deze
 - **Valores:** "Tudo que é ruim pode piorar" (estar preparado quando um projeto aperta); "Ninguém cresce sozinho" (uma parceria ou pessoa que fez diferença; **falta Ritter dizer quem**); hierarquia e respeito com cliente e com time.
 - **História:** abrir uma empresa sem ninguém na família ter aberto uma (2021, depois da mudança para Palhoça); as sete faculdades com outro ângulo (o que aprendeu fora da sala); o placar das metas de dezembro no meio do mês e no dia 31.
 
+## Ideias de série (guardadas em 2 de Dezembro, 2026)
+
+Ritter achou interessante, mas preferiu não começar agora. Ficam aqui para quando quiser:
+
+- **Da farda à Skave** (5 capítulos, Reels falado, um por semana): Exército, sete faculdades, o tímido no palco, Palhoça e a primeira empresa, a virada da Skave para posicionamento.
+- **Placar de dezembro** (stories toda segunda, mais o placar do dia 31): andamento das 5 metas do carrossel de 1/12.
+- **Reescrevi a frase** (carrossel ou Reels, semanal): uma frase genérica de home de SaaS e como Ritter reescreveria.
+- **A pergunta da Escavação** (Reels curto ou Tweet): uma pergunta do diagnóstico por episódio e por que ela importa.
+- **Raio-X de SaaS** (tela dividida, quinzenal): análise de uma home pública, só com página lida e conferida.
+
 ## Topo: assuntos por pilar
 
 ### Vida de fundador de SaaS
