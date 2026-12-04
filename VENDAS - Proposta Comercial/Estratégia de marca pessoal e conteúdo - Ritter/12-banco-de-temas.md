@@ -13,6 +13,14 @@ Para os 1 a 2 posts semanais sobre Ritter (documento 09). Sugeridas em 2 de Deze
 - **Valores:** "Tudo que é ruim pode piorar" (estar preparado quando um projeto aperta); "Ninguém cresce sozinho" (uma parceria ou pessoa que fez diferença; **falta Ritter dizer quem**); hierarquia e respeito com cliente e com time.
 - **História:** abrir uma empresa sem ninguém na família ter aberto uma (2021, depois da mudança para Palhoça); as sete faculdades com outro ângulo (o que aprendeu fora da sala); o placar das metas de dezembro no meio do mês e no dia 31.
 
+## Pautas de teste do Radar 100K (sugeridas em 4 de Dezembro, 2026)
+
+Três reels para validar os [padrões dos virais](../Criação%20de%20conteúdo/Modelos%20de%20posts/Radar-100K-padroes-virais.md). Ritter gostou; datas e desenvolvimento ficam para a conversa da semana seguinte. Publicar na mesma semana para comparar os padrões e os CTAs.
+
+- **"7 coisas pra revisar no teu site antes de 2027"** · Reels · Lista para salvar · gancho de número. Tela: "7 COISAS PRA REVISAR NO TEU SITE ANTES DE 2027", com os 7 itens visíveis; Ritter comenta 2 ou 3. CTA: salvar. Meio · Marca que vende.
+- **"O teu vendedor tá inventando a tua empresa toda reunião"** · Reels · Frase + defesa (Opinião do founder) · afirmação polêmica. Tela: "TEU VENDEDOR INVENTA A TUA EMPRESA TODA REUNIÃO". CTA: pergunta real ("Se eu ligar agora pros teus três vendedores, eles explicam a tua empresa igual?"). Topo · Vida de fundador de SaaS.
+- **"Prometi que nunca mais ia dar desconto pra fechar"** · Reels · História com virada · confissão, gancho no pico. Tela: "PROMETI QUE NUNCA MAIS IA FAZER ISSO". CTA: enviar ao sócio que libera desconto no fim do mês. Topo · Vida de fundador de SaaS. **Depende de história real do Ritter**; sem ela, usar outra confissão verdadeira (o tímido que virou palestrante).
+
 ## Ideias de série (guardadas em 2 de Dezembro, 2026)
 
 Ritter achou interessante, mas preferiu não começar agora. Ficam aqui para quando quiser:
