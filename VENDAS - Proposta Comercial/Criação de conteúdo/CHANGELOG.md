@@ -2,6 +2,13 @@
 
 Registro simples das mudanças nas regras de conteúdo. A mais recente fica em cima. As regras completas estão na skill `skave-ideias-ritter`; os exemplos, em `Modelos de posts/`.
 
+## 4 de Dezembro, 2026 · Padrões dos virais (Radar 100K)
+
+- Entrou na base o estudo "Radar 100K · Padrões dos vídeos virais" (52 virais de Tecnologia, Marketing, Negócios e Empreendedorismo), resumido e adaptado ao dono de SaaS em `Modelos de posts/Radar-100K-padroes-virais.md`. Os originais (PDF e docx) ficaram em `Criação de conteúdo/`.
+- A skill `skave-ideias-ritter` passa a ler o guia antes de cada lote: frase da tela no primeiro segundo (3 a 12 palavras, uma tensão só), uma Lista por semana, nada de notícia pura, uma das quatro estruturas de roteiro e um tipo de gancho por reel (registrados como `**Padrão Radar:**` nas notas de produção) e um CTA por peça escolhido pelo objetivo.
+- Continuam valendo: sem testes nos posts, palavra-chave só com material existente e automação de DM, convite para seguir na legenda e os vícios proibidos (o molde "Quer X? Y" vira afirmação).
+- Nenhum post já escrito foi alterado; vale para as próximas pautas.
+
 ## 2 de Dezembro, 2026 · Posts de visão, rotina e valores
 
 - Pedido de Ritter: falar também da visão, da rotina, dos pensamentos e dos valores dele. De 1 a 2 posts por semana podem ser desse tipo, sem precisar desenvolver uma dor do cliente. Regra nos documentos 09 e 12 e na skill.

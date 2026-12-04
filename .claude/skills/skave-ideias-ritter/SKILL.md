@@ -276,6 +276,16 @@ Sem verificação disponível, transforme o assunto em uma pauta geral ou indiqu
 
 Abra a seleção no chat com uma frase sobre quantidade e composição. Apresente as pautas numeradas, agrupadas por formato quando facilitar a escolha. Identifique **título, formato, pilar, etapa e dor principal**, com referência ao documento que sustenta essa dor e uma frase que mostre por que a situação importa para quem vende software. **Desenvolva o conteúdo completo apenas para as pautas selecionadas e grave-o no `conteudo.md` de cada publicação.** Se o usuário pedir o texto no chat também, apresente-o ali sem dispensar o arquivo.
 
+### Padrões dos virais (Radar 100K, 4 de Dezembro, 2026)
+
+Antes de montar qualquer lote, leia o [guia dos padrões do Radar 100K](../../../VENDAS%20-%20Proposta%20Comercial/Criação%20de%20conteúdo/Modelos%20de%20posts/Radar-100K-padroes-virais.md) (52 virais de negócios e tecnologia) e aplique-o em todas as redes, junto com as demais regras desta skill, que prevalecem em caso de conflito:
+
+- **Frase da tela primeiro:** todo reel nasce da frase escrita na tela no primeiro segundo, de 3 a 12 palavras, com uma tensão só (inimigo, número ou contradição), legível sem som. Nos carrosséis e Tweets, a capa segue a mesma lógica.
+- **Formatos com mais peso:** Lista, frase forte (corte de palestra ou opinião), Opinião, Tutorial com resultado primeiro e História com o pico no gancho. Pelo menos uma Lista por semana, com todos os itens visíveis. Publicidade e notícia pura ficam fora; novidade só com opinião.
+- **Estrutura e gancho:** escolha para cada reel uma das quatro estruturas de roteiro do guia (Frase + defesa, Lista para salvar, Resultado-passos-prova, História com virada) e um dos tipos de gancho, e registre em `## Notas de produção` como `**Padrão Radar:** <estrutura> · <tipo de gancho>`. Mostre o padrão na grade do chat. Mantenha a variedade no lote.
+- **CTA pelo objetivo:** um CTA por peça, escolhido pelo objetivo (envio, pergunta de opinião, salvar, seguir com promessa, parte 2). A peça pode terminar na própria frase forte, com o convite para seguir na legenda. Palavra-chave nos comentários só com material ou oferta existente e automação de DM, e nunca com teste (regra de 30 de Novembro, 2026). Link na bio não é CTA de post.
+- **Moldes com cuidado:** os moldes do guia são ponto de partida. O "Quer X? Y" vira afirmação, porque pergunta retórica é vício proibido; inimigo é prática ou categoria, nunca empresa sem fonte; números e histórias só com fato confirmado por Ritter.
+
 ### Reels
 
 Ritter definiu (16 de Novembro, 2026) que os reels passam a ter **dois tipos**, mesclados no lote:
