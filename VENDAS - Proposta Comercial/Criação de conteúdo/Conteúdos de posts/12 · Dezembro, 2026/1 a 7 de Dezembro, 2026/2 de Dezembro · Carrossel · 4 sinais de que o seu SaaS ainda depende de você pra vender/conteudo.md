@@ -7,7 +7,7 @@ funil: Topo
 pilar: Vida de fundador de SaaS
 dor: Equipe e parceiros dependem do fundador para decidir o que dizer; o comercial precisa explicar o diferencial em cada negociação (documento 04, dores na operação)
 ordem: 3
-status: arte pronta
+status: publicado
 producao: Claude Design
 template: Tweet com foto (slides 1 e 5) + Tweet textual (slides 2 a 4)
 modo_cor: Escuro

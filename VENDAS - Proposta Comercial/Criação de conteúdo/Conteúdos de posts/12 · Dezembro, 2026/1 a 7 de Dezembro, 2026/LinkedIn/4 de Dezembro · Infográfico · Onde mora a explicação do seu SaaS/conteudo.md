@@ -7,7 +7,7 @@ funil: Topo
 pilar: Vida de fundador de SaaS
 dor: Equipe e parceiros dependem do fundador para decidir o que dizer (documento 04, dores na operação)
 ordem: 1
-status: arte pronta
+status: publicado
 producao: Claude Design
 template: Infográfico (padrão do Tweet)
 modo_cor: Claro

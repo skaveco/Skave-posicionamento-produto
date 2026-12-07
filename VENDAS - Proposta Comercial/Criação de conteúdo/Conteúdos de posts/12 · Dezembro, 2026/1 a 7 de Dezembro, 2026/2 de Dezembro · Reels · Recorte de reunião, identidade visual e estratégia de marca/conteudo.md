@@ -8,7 +8,7 @@ funil: Meio
 pilar: Marca que vende
 dor: Receio de investir em marca e receber apenas uma mudança estética (documento 04, dores emocionais)
 ordem: extra (14h30)
-status: aprovado
+status: publicado
 producao: Vídeo editado por Ritter
 template:
 modo_cor:

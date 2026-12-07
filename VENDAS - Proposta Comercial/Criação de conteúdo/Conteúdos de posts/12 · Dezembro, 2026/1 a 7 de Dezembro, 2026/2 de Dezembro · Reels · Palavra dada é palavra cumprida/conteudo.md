@@ -8,7 +8,7 @@ funil: Topo
 pilar: Anti-manada e disciplina
 dor: Receio de investir em marca e receber apenas uma mudança estética; marca que promete o que a operação não sustenta (documento 04, dores emocionais e na operação)
 ordem: 2
-status: aprovado
+status: publicado
 producao:
 template:
 modo_cor:
