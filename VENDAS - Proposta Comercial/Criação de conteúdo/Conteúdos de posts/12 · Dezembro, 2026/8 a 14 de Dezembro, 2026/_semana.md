@@ -20,7 +20,7 @@ Tema da semana: **o que o seu cliente entende quando você explica a sua empresa
 | 12 de Dezembro | 2º | Tweet | [O concorrente que se explica em uma frase](<12 de Dezembro · Tweet · O concorrente que se explica em uma frase/conteudo.md>) | Topo | Vida de fundador de SaaS | em produção |
 | 12 de Dezembro | 3º | Reels · Notas | [Dei nota pros conselhos de empreendedorismo que todo mundo repete](<12 de Dezembro · Reels · Dei nota pros conselhos de empreendedorismo que todo mundo repete/conteudo.md>) | Topo | Anti-manada e disciplina | aprovado |
 | 13 de Dezembro | 1º | Tweet | [Se a sua empresa sumisse amanhã, quem sentiria falta](<13 de Dezembro · Tweet · Se a sua empresa sumisse amanhã, quem sentiria falta/conteudo.md>) | Topo | Marca que vende | em produção |
-| 13 de Dezembro | 2º | Reels · Opinião | [A segunda-feira do seu cliente](<13 de Dezembro · Reels · A segunda-feira do seu cliente/conteudo.md>) | Topo | Vida de fundador de SaaS | rascunho |
+| 13 de Dezembro | 2º | Estático · Infográfico | [A segunda-feira do seu cliente](<13 de Dezembro · Estático · A segunda-feira do seu cliente/conteudo.md>) | Topo | Vida de fundador de SaaS | em produção |
 | 13 de Dezembro | 3º | Carrossel · Texto | [Ninguém pede uma lâmina de barbear. Pede uma Gillette](<13 de Dezembro · Carrossel · Ninguém pede uma lâmina de barbear. Pede uma Gillette/conteudo.md>) | Topo | Marca que vende | em produção |
 | 14 de Dezembro | 1º | Reels · Opinião (valores) | [Tudo que é ruim pode piorar](<14 de Dezembro · Reels · Tudo que é ruim pode piorar/conteudo.md>) | Topo | Anti-manada e disciplina | rascunho |
 | 14 de Dezembro | 2º | Carrossel · Lista | [3 coisas que eu olho antes de dizer se uma marca tá bem posicionada](<14 de Dezembro · Carrossel · 3 coisas que eu olho antes de dizer se uma marca tá bem posicionada/conteudo.md>) | Meio | Marca que vende | em produção |
@@ -34,10 +34,11 @@ Tema da semana: **o que o seu cliente entende quando você explica a sua empresa
 
 ## Pendências
 
-- **Gravações do Ritter:** cortes reais para o Reels de 8/12; confirmar fatos e trazer o exemplo do Reels de 9/12; confirmar a opinião do Reels de 11/12 (nome em inglês); exemplos dos Reels de 13 e 14/12.
+- **Gravações do Ritter:** cortes reais para o Reels de 8/12; confirmar fatos e trazer o exemplo do Reels de 9/12; confirmar a opinião do Reels de 11/12 (nome em inglês); exemplo do Reels de 14/12.
 - **Carrossel de 12/12:** confirmar os três itens.
 - **Fotos:** decisão de Ritter em 7 de Dezembro, 2026: onde a foto do catálogo se repetiria nas últimas quatro semanas, o slide sai sem foto (Tweet textual).
 - **Aprovação de 7 de Dezembro, 2026:** Ritter aprovou a semana; os seis posts que dependem dele seguem em rascunho até ele trazer o material.
+- **Troca de 7 de Dezembro, 2026:** o Reels de 13/12 ("A segunda-feira do seu cliente") virou infográfico no Instagram, o mesmo do LinkedIn de 11/12, e saiu da lista de gravações. Agora são cinco posts esperando material do Ritter.
 
 ## LinkedIn
 

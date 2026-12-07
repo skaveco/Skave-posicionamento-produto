@@ -2,6 +2,11 @@
 
 Registro simples das mudanças nas regras de conteúdo. A mais recente fica em cima. As regras completas estão na skill `skave-ideias-ritter`; os exemplos, em `Modelos de posts/`.
 
+## 7 de Dezembro, 2026 · Infográfico também no Instagram
+
+- Ritter gostou do estilo dos infográficos do LinkedIn e pediu para levar ao Instagram: a partir da semana de 15 de Dezembro, a grade de 21 posts leva dois infográficos por semana, no lugar de dois Tweets (ficam cinco Tweets). Formato `Estático`, template `Infográfico (padrão do Tweet)`, desenho próprio de cada pauta.
+- Nesta semana, o Reels de 13/12 ("A segunda-feira do seu cliente"), que dependia de gravação, virou o infográfico do LinkedIn de 11/12.
+
 ## 7 de Dezembro, 2026 · Sem foto repetida nos carrosséis
 
 - Ritter decidiu: quando a foto do catálogo já foi usada nas últimas quatro semanas, a capa ou o fechamento do carrossel sai sem foto, no Tweet textual. Foto repetida não entra. Aplicado na semana de 8 a 14 de Dezembro.
