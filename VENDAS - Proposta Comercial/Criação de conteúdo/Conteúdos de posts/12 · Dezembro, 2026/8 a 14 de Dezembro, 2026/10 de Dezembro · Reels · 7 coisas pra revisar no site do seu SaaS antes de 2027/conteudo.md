@@ -8,7 +8,7 @@ funil: Meio
 pilar: Marca que vende
 dor: Site, proposta, redes e apresentação comercial descrevem o produto de maneiras diferentes (documento 04, dores práticas)
 ordem: 2
-status: aprovado
+status: rascunho
 producao:
 template:
 modo_cor:
@@ -17,28 +17,37 @@ link_arte:
 ## Texto publicável
 
 ### Take 1
-Antes de virar o ano, revisa essas 7 coisas no site do seu SaaS. A quinta é a que mais passa batido.
+Abre o site do seu SaaS aí do lado. Vamos revisar 7 coisas antes de 2027.
 
 ### Take 2
-Pausa o vídeo e lê a lista inteira. Eu vou comentar três.
+Um. A primeira frase da home diz o que você faz e pra quem.
 
 ### Take 3
-A primeira: se a frase lá de cima da home serve pra qualquer empresa do seu mercado, ela não tá trabalhando pra você. Ela precisa dizer pra quem você é e o que muda pra essa pessoa.
+Dois. Dá pra entender sem rolar a página.
 
 ### Take 4
-A quinta: abre o seu site, a última proposta que você mandou e o seu Instagram. Se cada um apresenta a empresa de um jeito, o cliente conhece três empresas diferentes antes mesmo de falar com você.
+Três. O seu cliente ideal se reconhece na home.
 
 ### Take 5
-E a sétima: botão de teste, botão de reunião, botão de WhatsApp, tudo na mesma tela. Com cinco caminhos, a pessoa não escolhe nenhum. Deixa um só.
+Quatro. O diferencial tá escrito com as palavras do cliente.
 
 ### Take 6
-Salva esse vídeo e revisa com o seu time antes do recesso.
+Cinco. Site, proposta e Instagram falam a mesma coisa.
+
+### Take 7
+Seis. Tem prova real: cliente, depoimento, caso.
+
+### Take 8
+Sete. Um botão só pro próximo passo.
+
+### Take 9
+Se faltou alguma, salva esse vídeo e revisa com o seu time antes do recesso.
 
 ## Opções de gancho
 
 ### Fala
 
-1. **Número e lista** (Radar 100K, molde "[N] [coisas] pra [objetivo]"; bônus, Informativos: "3 coisas que ninguém te explica sobre ___."): "Antes de virar o ano, revisa essas 7 coisas no site do seu SaaS. A quinta é a que mais passa batido." (recomendada)
+1. **Número e lista** (Radar 100K, molde "[N] [coisas] pra [objetivo]"; bônus, Informativos: "3 coisas que ninguém te explica sobre ___."): "Abre o site do seu SaaS aí do lado. Vamos revisar 7 coisas antes de 2027." (recomendada, versão de 7 de Dezembro)
 2. **Urgência** (bônus 2, Bloco 8): "Se você vai mexer no site em janeiro, salva isso agora."
 3. **Erro** (bônus 2, Bloco 4): "Seu site pode estar perdendo cliente por causa de uma dessas 7 coisas."
 
@@ -50,35 +59,29 @@ Salva esse vídeo e revisa com o seu time antes do recesso.
 
 ## Texto na tela
 
-- Vídeo todo: "7 COISAS PRA REVISAR NO SITE DO SEU SAAS ANTES DE 2027", com os 7 itens visíveis (lista em Notas de produção)
+- Vídeo todo: título fixo "7 COISAS PRA REVISAR NO SITE ANTES DE 2027" e o checklist entrando item a item (itens em Notas de produção)
 
 ## Legenda
 
-Dezembro é bom pra isso: o movimento cai e dá tempo de olhar o próprio site com olho de cliente.
-
-1. A primeira frase diz o que você faz e pra quem.
-2. Dá pra entender sem rolar a página.
-3. O cliente que você mais quer se reconhece na home.
-4. O seu diferencial tá escrito com as palavras do cliente.
-5. Site, proposta e Instagram falam a mesma coisa.
-6. Tem prova real: cliente, depoimento ou número que você pode mostrar.
-7. O próximo passo é um só e tá claro.
-
-Começa pela primeira, que é a que mais pesa. Me segue, que eu falo de site do jeito que o seu cliente lê.
+Dezembro é bom pra isso: o movimento cai e dá tempo de olhar o próprio site com olho de cliente. Começa pela primeira, que é a que mais pesa, porque se ela falha o resto da página trabalha dobrado. Me segue, que eu falo de site do jeito que o seu cliente lê.
 
 ## Notas de produção
 
-**Padrão Radar: Lista para salvar · número** (pauta de teste do Radar 100K, do banco de temas). Os 7 itens ficam na tela o vídeo todo, em texto menor, ocupando a tela inteira (o título em cima, em caixa alta):
+**Checklist na edição (pedido de Ritter em 7 de Dezembro, 2026):** a versão anterior, que comentava só três itens, ficou confusa. Agora o vídeo é a própria lista: cada take é um item curto, e a edição monta o checklist na tela enquanto Ritter fala.
 
-1. A primeira frase diz o que você faz e pra quem
-2. Dá pra entender sem rolar a página
-3. O cliente ideal se reconhece na home
-4. O diferencial tá escrito com palavras do cliente
-5. Site, proposta e Instagram falam a mesma coisa
-6. Tem prova real
-7. Um próximo passo só
+- **Tela:** título em caixa alta fixo em cima. A cada take, entra uma caixinha com o item e ela ganha o ✔ quando a frase termina. Os itens já marcados continuam na tela, então a lista vai crescendo até ficar completa no take 8.
+- **Final:** a lista inteira, com os sete ✔, fica parada uns 3 segundos antes do take 9, pra quem quiser pausar ou tirar print.
+- **Itens na tela** (mais curtos que a fala):
+  1. A 1ª frase diz o que você faz e pra quem
+  2. Dá pra entender sem rolar a página
+  3. O cliente ideal se reconhece na home
+  4. Diferencial com as palavras do cliente
+  5. Site, proposta e Instagram falam igual
+  6. Tem prova real
+  7. Um botão só pro próximo passo
+- **Gravação:** selfie, um corte por item (2 a 3 segundos cada), olhando pra câmera como quem confere a lista junto.
 
-Formato viral: Cortes rápidos (um corte a cada 2 ou 3 segundos). Gravação em selfie. CTA principal: salvar. Convite para seguir na legenda.
+Padrão Radar: Lista para salvar · número. CTA principal: salvar. Convite para seguir na legenda.
 
 ## Base e dependências
 
