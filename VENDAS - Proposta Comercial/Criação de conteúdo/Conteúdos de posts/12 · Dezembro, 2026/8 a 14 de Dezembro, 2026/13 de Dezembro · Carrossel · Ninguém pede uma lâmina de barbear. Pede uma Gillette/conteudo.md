@@ -7,7 +7,7 @@ funil: Topo
 pilar: Marca que vende
 dor: O comprador compara preço ou lista de funcionalidades porque não percebe a diferença relevante (documento 04, dores práticas)
 ordem: 3
-status: rascunho
+status: aprovado
 producao:
 template:
 modo_cor:
@@ -32,9 +32,9 @@ Pra isso, você escolhe um problema e um tipo de cliente e repete a mesma mensag
 
 ## Visual
 
-- Slide 1: foto ritter_palestra-valor-percebido_polo-branca_telao-pessoas-nao-compram-produtos.jpg (Tweet com foto; repete foto de 29/11)
+- Slide 1: Tweet textual, sem foto (decisão de 7 de Dezembro, 2026: foto repetida nas últimas quatro semanas sai, e o slide fica sem foto)
 - Slides 2 a 4: Tweet textual, sem elemento visual
-- Slide 5: foto ritter_palestra-valor-percebido_polo-branca_microfone-telao-azul.jpg (Tweet com foto; repete foto de 30/11)
+- Slide 5: Tweet textual, sem foto (decisão de 7 de Dezembro, 2026: foto repetida nas últimas quatro semanas sai, e o slide fica sem foto)
 
 ## Legenda
 
@@ -46,4 +46,4 @@ Carrossel de texto, no modelo Tweet. Modo escuro sugerido. Pauta de negócios e 
 
 ## Base e dependências
 
-Exemplos de marcas que viraram nome de produto no Brasil são de conhecimento comum; o post não afirma números nem decisões dessas empresas. Fotos repetidas dentro de quatro semanas, ver nota do carrossel de 8/12.
+Exemplos de marcas que viraram nome de produto no Brasil são de conhecimento comum; o post não afirma números nem decisões dessas empresas. Slides sem foto onde a foto do catálogo se repetiria (decisão de 7 de Dezembro, 2026).

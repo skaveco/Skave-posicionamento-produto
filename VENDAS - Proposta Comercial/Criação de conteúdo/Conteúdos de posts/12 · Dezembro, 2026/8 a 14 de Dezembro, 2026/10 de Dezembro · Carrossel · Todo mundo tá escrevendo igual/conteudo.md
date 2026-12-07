@@ -7,7 +7,7 @@ funil: Topo
 pilar: Humano na era da IA
 dor: Publicações saem isoladamente, sem critérios de tema, linguagem ou direção visual (documento 04, dores práticas)
 ordem: 3
-status: rascunho
+status: aprovado
 producao:
 template:
 modo_cor:
@@ -32,7 +32,7 @@ Primeiro ponto: decide o que a sua empresa defende e com quem ela fala. Depois u
 
 ## Visual
 
-- Slide 1: foto ritter_palestra-valor-percebido_polo-branca_close-perfil.jpg (Tweet com foto; repete foto de 26/11)
+- Slide 1: Tweet textual, sem foto (decisão de 7 de Dezembro, 2026: foto repetida nas últimas quatro semanas sai, e o slide fica sem foto)
 - Slides 2 a 4: Tweet textual, sem elemento visual
 - Slide 5: foto ritter_estudio-cinza_blazer-verde_maos-unidas-olhando-camera.png (Tweet com foto; estúdio, uso pontual da semana)
 

@@ -7,7 +7,7 @@ funil: Topo
 pilar: Marca que vende
 dor: O comprador compara preço ou lista de funcionalidades porque não percebe a diferença relevante (documento 04, dores práticas)
 ordem: 2
-status: rascunho
+status: aprovado
 producao:
 template:
 modo_cor:
@@ -46,7 +46,7 @@ link_arte:
 
 - Slide 1: foto ritter_palestra-valor-percebido_polo-branca_telao-arquetipos.jpg (Tweet com foto)
 - Slides 2 a 4: Tweet textual, sem elemento visual
-- Slide 5: foto ritter_palestra-bni_camisa-branca_falando-olhando-camera.jpg (Tweet com foto; repete foto de 25/11, ver Base)
+- Slide 5: Tweet textual, sem foto (decisão de 7 de Dezembro, 2026: foto repetida nas últimas quatro semanas sai, e o slide fica sem foto)
 
 ## Legenda
 
@@ -58,4 +58,4 @@ Carrossel de lista (glossário, padrão do Radar 100K: todos os itens visíveis,
 
 ## Base e dependências
 
-Sem fontes externas. As frases são expressões genéricas de mercado, sem atribuição a empresas. **Fotos:** quase todas as fotos de eventos foram usadas nas últimas quatro semanas; a de fechamento repete a de 25/11. Se Ritter mandar fotos novas do Drive (as 22 acima de 10 MB), dá pra trocar.
+Sem fontes externas. As frases são expressões genéricas de mercado, sem atribuição a empresas. **Fotos:** o fechamento fica sem foto, porque a foto prevista se repetiria nas últimas quatro semanas (decisão de 7 de Dezembro, 2026).

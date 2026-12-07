@@ -2,6 +2,11 @@
 
 Registro simples das mudanças nas regras de conteúdo. A mais recente fica em cima. As regras completas estão na skill `skave-ideias-ritter`; os exemplos, em `Modelos de posts/`.
 
+## 7 de Dezembro, 2026 · Sem foto repetida nos carrosséis
+
+- Ritter decidiu: quando a foto do catálogo já foi usada nas últimas quatro semanas, a capa ou o fechamento do carrossel sai sem foto, no Tweet textual. Foto repetida não entra. Aplicado na semana de 8 a 14 de Dezembro.
+- Na mesma semana, a pedido do usuário, a grade ficou mais multidisciplinar: conteúdo para dono de SaaS misturado com negócios, cotidiano, humor e posts pessoais, sem deixar de falar de SaaS.
+
 ## 4 de Dezembro, 2026 · Padrões dos virais (Radar 100K)
 
 - Entrou na base o estudo "Radar 100K · Padrões dos vídeos virais" (52 virais de Tecnologia, Marketing, Negócios e Empreendedorismo), resumido e adaptado ao dono de SaaS em `Modelos de posts/Radar-100K-padroes-virais.md`. Os originais (PDF e docx) ficaram em `Criação de conteúdo/`.

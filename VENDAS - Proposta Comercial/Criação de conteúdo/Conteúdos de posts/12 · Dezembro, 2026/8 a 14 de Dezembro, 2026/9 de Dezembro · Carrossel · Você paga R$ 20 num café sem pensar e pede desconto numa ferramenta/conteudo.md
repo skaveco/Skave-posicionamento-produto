@@ -7,7 +7,7 @@ funil: Topo
 pilar: Marca que vende
 dor: O comprador compara preço ou lista de funcionalidades porque não percebe a diferença relevante (documento 04, dores práticas)
 ordem: 1
-status: rascunho
+status: aprovado
 producao:
 template:
 modo_cor:
@@ -32,9 +32,9 @@ Agora vira a mesa: é assim que o seu cliente olha pro seu SaaS. Se ele não ent
 
 ## Visual
 
-- Slide 1: foto ritter_palestra-valor-percebido_polo-branca_telao-preco-tenis.jpg (Tweet com foto; o telão com dois preços combina com a pauta; repete foto de 27/11)
+- Slide 1: Tweet textual, sem foto (decisão de 7 de Dezembro, 2026: foto repetida nas últimas quatro semanas sai, e o slide fica sem foto)
 - Slides 2 a 4: Tweet textual, sem elemento visual
-- Slide 5: foto ritter_palestra-valor-percebido_polo-branca_braco-erguido.jpg (Tweet com foto; repete foto de 26/11)
+- Slide 5: Tweet textual, sem foto (decisão de 7 de Dezembro, 2026: foto repetida nas últimas quatro semanas sai, e o slide fica sem foto)
 
 ## Legenda
 
@@ -46,4 +46,4 @@ Carrossel de texto, no modelo Tweet. Modo escuro sugerido. Pauta de negócios e 
 
 ## Base e dependências
 
-Sem fontes externas. Os valores (R$ 20 e R$ 200) são ilustrativos. Fotos repetidas dentro de quatro semanas, ver nota do carrossel de 8/12.
+Sem fontes externas. Os valores (R$ 20 e R$ 200) são ilustrativos. Slides sem foto onde a foto do catálogo se repetiria (decisão de 7 de Dezembro, 2026).

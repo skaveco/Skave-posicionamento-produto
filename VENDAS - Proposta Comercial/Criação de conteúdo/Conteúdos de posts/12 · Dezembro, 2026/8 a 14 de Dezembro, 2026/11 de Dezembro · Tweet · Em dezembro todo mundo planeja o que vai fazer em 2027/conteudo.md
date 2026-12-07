@@ -7,7 +7,7 @@ funil: Topo
 pilar: Anti-manada e disciplina
 dor: É difícil explicar o valor do software em poucas palavras (documento 04, dores práticas)
 ordem: 3
-status: rascunho
+status: aprovado
 producao:
 template:
 modo_cor:

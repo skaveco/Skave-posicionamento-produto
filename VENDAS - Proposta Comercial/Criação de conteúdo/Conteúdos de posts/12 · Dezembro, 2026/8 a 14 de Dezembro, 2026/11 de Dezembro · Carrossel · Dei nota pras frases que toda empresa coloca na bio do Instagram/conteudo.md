@@ -7,7 +7,7 @@ funil: Topo
 pilar: Marca que vende
 dor: É difícil explicar o valor do software em poucas palavras (documento 04, dores práticas)
 ordem: 2
-status: rascunho
+status: aprovado
 producao:
 template:
 modo_cor:
@@ -41,9 +41,9 @@ Diz pra quem é, o que muda e já deixa claro se é pra mim.
 
 ## Visual
 
-- Slide 1: foto ritter_palestra-valor-percebido_polo-branca_telao-quem-fala-com-todo-mundo.jpg (Tweet com foto; o telão "Quem fala com todo mundo não fala com ninguém" combina com a pauta; repete foto de 27/11)
+- Slide 1: Tweet textual, sem foto (decisão de 7 de Dezembro, 2026: foto repetida nas últimas quatro semanas sai, e o slide fica sem foto)
 - Slides 2 a 4: Tweet textual, sem elemento visual (a nota em destaque, grande)
-- Slide 5: foto ritter_palestra-valor-percebido_polo-branca_telao-guerra-do-valor.jpg (Tweet com foto; repete foto de 25/11)
+- Slide 5: Tweet textual, sem foto (decisão de 7 de Dezembro, 2026: foto repetida nas últimas quatro semanas sai, e o slide fica sem foto)
 
 ## Legenda
 
@@ -55,4 +55,4 @@ Carrossel de lista no formato viral **Notas**, no modelo Tweet. Modo escuro suge
 
 ## Base e dependências
 
-Sem fontes externas. Fotos repetidas dentro de quatro semanas, ver nota do carrossel de 8/12.
+Sem fontes externas. Slides sem foto onde a foto do catálogo se repetiria (decisão de 7 de Dezembro, 2026).

@@ -7,7 +7,7 @@ funil: Meio
 pilar: Marca que vende
 dor: Site, proposta, redes e apresentação comercial descrevem o produto de maneiras diferentes (documento 04, dores práticas)
 ordem: 2
-status: rascunho
+status: aprovado
 producao:
 template:
 modo_cor:
@@ -35,9 +35,9 @@ Site, proposta, Instagram e o vendedor na reunião. Quando cada um conta uma his
 
 ## Visual
 
-- Slide 1: foto ritter_palestra-valor-percebido_polo-branca_plano-aberto-plateia.jpg (Tweet com foto; repete foto de 28/11)
+- Slide 1: Tweet textual, sem foto (decisão de 7 de Dezembro, 2026: foto repetida nas últimas quatro semanas sai, e o slide fica sem foto)
 - Slides 2 a 4: Tweet textual, sem elemento visual
-- Slide 5: foto ritter_palestra_camisa-branca_microfone-perfil.png (Tweet com foto; repete foto de 28/11)
+- Slide 5: Tweet textual, sem foto (decisão de 7 de Dezembro, 2026: foto repetida nas últimas quatro semanas sai, e o slide fica sem foto)
 
 ## Legenda
 
@@ -49,4 +49,4 @@ Carrossel de lista (bastidor do método), no modelo Tweet. Modo claro sugerido. 
 
 ## Base e dependências
 
-Baseado nos pilares Clareza, Diferenciação real e Consistência do método (documento 07). Fotos repetidas dentro de quatro semanas, ver nota do carrossel de 8/12.
+Baseado nos pilares Clareza, Diferenciação real e Consistência do método (documento 07). Slides sem foto onde a foto do catálogo se repetiria (decisão de 7 de Dezembro, 2026).
