@@ -9,7 +9,7 @@ dor: Publicações saem isoladamente, sem critérios de tema, linguagem ou dire�
 ordem: 3
 status: em produção
 producao: Claude Design
-template: Tweet textual (slides 1 a 4) + Tweet com foto (slide 5)
+template: Carrossel infográfico (padrão do Tweet, desenho por slide, sem foto)
 modo_cor: Claro
 link_arte: https://claude.ai/artifact/SxYsCMmc5oB2Xgw7eb8Vdw#page-s8-14
 ---
@@ -32,9 +32,13 @@ Primeiro ponto: decide o que a sua empresa defende e com quem ela fala. Depois u
 
 ## Visual
 
-- Slide 1: Tweet textual, sem foto (decisão de 7 de Dezembro, 2026: foto repetida nas últimas quatro semanas sai, e o slide fica sem foto)
-- Slides 2 a 4: Tweet textual, sem elemento visual
-- Slide 5: foto ritter_estudio-cinza_blazer-verde_maos-unidas-olhando-camera.png (Tweet com foto; estúdio, uso pontual da semana)
+Carrossel no estilo dos infográficos do LinkedIn (decisão de Ritter em 7 de Dezembro, 2026): sem foto, cada slide com um desenho próprio da pauta, no padrão da marca.
+
+- Slide 1: conversa com a IA ("escreve um post sobre a minha empresa") e a resposta genérica com foguetinhos
+- Slide 2: três posts iguais lado a lado
+- Slide 3: três textos virando um cartão "A média", sem cara
+- Slide 4: dois passos, "você decide" e "a IA escreve a partir disso"
+- Slide 5: post com o nome da empresa tapado e a pergunta "De quem é esse post?"
 
 ## Legenda
 

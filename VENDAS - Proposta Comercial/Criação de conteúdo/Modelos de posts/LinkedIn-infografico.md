@@ -37,4 +37,4 @@ Exemplo de referência: `LinkedIn-infografico/exemplo-escuro.png` e `exemplo-cla
 - Sem número de pesquisa sem fonte lida. Marca real só se a afirmação sobre ela for verificável.
 - Post: duas primeiras linhas com tensão antes do "ver mais", parágrafos curtos explicando o quadro, pergunta para comentar no fim, até três hashtags.
 - Um infográfico por semana como post principal do LinkedIn, mais 2 ou 3 textos adaptados do Instagram.
-- **No Instagram (decisão de 7 de Dezembro, 2026):** dois infográficos por semana, no lugar de dois Tweets, no mesmo padrão visual (`formato: Estático`). A mesma arte pode servir às duas redes quando o tema não repetir um carrossel da semana.
+- **No Instagram (decisão de 7 de Dezembro, 2026):** os carrosséis usam este mesmo design, um desenho por slide, sem foto (`gerar_carrossel_instagram.py`, nesta pasta).

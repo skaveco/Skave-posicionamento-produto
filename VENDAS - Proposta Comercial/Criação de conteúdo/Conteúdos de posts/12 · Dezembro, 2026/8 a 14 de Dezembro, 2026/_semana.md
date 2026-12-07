@@ -36,7 +36,7 @@ Tema da semana: **o que o seu cliente entende quando você explica a sua empresa
 
 - **Gravações do Ritter:** cortes reais para o Reels de 8/12; confirmar fatos e trazer o exemplo do Reels de 9/12; confirmar a opinião do Reels de 11/12 (nome em inglês); exemplo do Reels de 14/12.
 - **Carrossel de 12/12:** confirmar os três itens.
-- **Fotos:** decisão de Ritter em 7 de Dezembro, 2026: onde a foto do catálogo se repetiria nas últimas quatro semanas, o slide sai sem foto (Tweet textual).
+- **Design dos carrosséis:** decisão de Ritter em 7 de Dezembro, 2026: os seis carrosséis foram refeitos no estilo dos infográficos do LinkedIn, sem foto e com um desenho por slide.
 - **Aprovação de 7 de Dezembro, 2026:** Ritter aprovou a semana; os seis posts que dependem dele seguem em rascunho até ele trazer o material.
 - **Troca de 7 de Dezembro, 2026:** o Reels de 13/12 ("A segunda-feira do seu cliente") virou infográfico no Instagram, o mesmo do LinkedIn de 11/12, e saiu da lista de gravações. Agora são cinco posts esperando material do Ritter.
 

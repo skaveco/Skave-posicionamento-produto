@@ -9,7 +9,7 @@ dor: O comprador compara preço ou lista de funcionalidades porque não percebe 
 ordem: 1
 status: em produção
 producao: Claude Design
-template: Tweet textual (slides 1 a 5, sem foto)
+template: Carrossel infográfico (padrão do Tweet, desenho por slide, sem foto)
 modo_cor: Escuro
 link_arte: https://claude.ai/artifact/SxYsCMmc5oB2Xgw7eb8Vdw#page-s8-14
 ---
@@ -32,9 +32,13 @@ Agora vira a mesa: é assim que o seu cliente olha pro seu SaaS. Se ele não ent
 
 ## Visual
 
-- Slide 1: Tweet textual, sem foto (decisão de 7 de Dezembro, 2026: foto repetida nas últimas quatro semanas sai, e o slide fica sem foto)
-- Slides 2 a 4: Tweet textual, sem elemento visual
-- Slide 5: Tweet textual, sem foto (decisão de 7 de Dezembro, 2026: foto repetida nas últimas quatro semanas sai, e o slide fica sem foto)
+Carrossel no estilo dos infográficos do LinkedIn (decisão de Ritter em 7 de Dezembro, 2026): sem foto, cada slide com um desenho próprio da pauta, no padrão da marca.
+
+- Slide 1: dois recibos lado a lado, café (R$ 20, "pago sem pensar") e ferramenta (R$ 200, "tem desconto?")
+- Slide 2: recibo do café com o lugar, o atendimento e os 15 minutos de pausa
+- Slide 3: recibo da ferramenta com o plano Pro, a lista de funcionalidades e o campo "O que muda pra mim" vazio
+- Slide 4: conversa em que o cliente pede desconto
+- Slide 5: o mesmo recibo com o campo "O que muda pra mim" preenchido
 
 ## Legenda
 

@@ -9,7 +9,7 @@ dor: Site, proposta, redes e apresentação comercial descrevem o produto de man
 ordem: 2
 status: em produção
 producao: Claude Design
-template: Tweet textual (slides 1 a 5, sem foto)
+template: Carrossel infográfico (padrão do Tweet, desenho por slide, sem foto)
 modo_cor: Claro
 link_arte: https://claude.ai/artifact/SxYsCMmc5oB2Xgw7eb8Vdw#page-s8-14
 ---
@@ -35,9 +35,13 @@ Site, proposta, Instagram e o vendedor na reunião. Quando cada um conta uma his
 
 ## Visual
 
-- Slide 1: Tweet textual, sem foto (decisão de 7 de Dezembro, 2026: foto repetida nas últimas quatro semanas sai, e o slide fica sem foto)
-- Slides 2 a 4: Tweet textual, sem elemento visual
-- Slide 5: Tweet textual, sem foto (decisão de 7 de Dezembro, 2026: foto repetida nas últimas quatro semanas sai, e o slide fica sem foto)
+Carrossel no estilo dos infográficos do LinkedIn (decisão de Ritter em 7 de Dezembro, 2026): sem foto, cada slide com um desenho próprio da pauta, no padrão da marca.
+
+- Slide 1: checklist com as três coisas
+- Slide 2: site com as perguntas "O que faz?" e "Pra quem?"
+- Slide 3: duas colunas, "O que tá escrito" e "Por que o cliente escolhe"
+- Slide 4: quatro canais (site, proposta, Instagram, vendedor), cada um com uma frase diferente
+- Slide 5: checklist "Antes de trocar o logo"
 
 ## Legenda
 

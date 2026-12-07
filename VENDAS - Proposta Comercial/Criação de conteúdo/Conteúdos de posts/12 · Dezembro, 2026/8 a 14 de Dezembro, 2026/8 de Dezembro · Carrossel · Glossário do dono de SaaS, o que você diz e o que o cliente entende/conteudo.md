@@ -9,14 +9,14 @@ dor: O comprador compara preço ou lista de funcionalidades porque não percebe 
 ordem: 2
 status: em produção
 producao: Claude Design
-template: Tweet com foto (slide 1) + Tweet textual (slides 2 a 5)
+template: Carrossel infográfico (padrão do Tweet, desenho por slide, sem foto)
 modo_cor: Claro
 link_arte: https://claude.ai/artifact/SxYsCMmc5oB2Xgw7eb8Vdw#page-s8-14
 ---
 ## Texto publicável
 
 ### Slide 1
-**Título:** Glossário do dono de SaaS: o que você diz e o que o seu cliente entende 👉
+**Título:** O que você diz e o que o seu cliente entende 👉
 
 ### Slide 2
 **Você diz:** plataforma completa
@@ -27,32 +27,36 @@ link_arte: https://claude.ai/artifact/SxYsCMmc5oB2Xgw7eb8Vdw#page-s8-14
 
 ### Slide 3
 **Você diz:** atendimento humanizado
-**O cliente entende:** tem gente respondendo. Ainda bem, né.
+**O cliente entende:** tem gente respondendo (ainda bem, né?)
 
 **Você diz:** tecnologia de ponta
 **O cliente entende:** tá, e o que muda no meu dia?
 
 ### Slide 4
 **Você diz:** somos diferentes
-**O cliente entende:** todo mundo diz isso. Me mostra em quê.
+**O cliente entende:** todo mundo diz isso, me mostra em quê.
 
 **Você diz:** preço justo
 **O cliente entende:** então deve ter um mais barato.
 
 ### Slide 5
-**Título:** Se a frase serve pra qualquer empresa, o cliente não guarda nenhuma. Salva e confere quantas dessas estão no seu site.
+**Título:** Se sua promessa serve pra qualquer cliente, ele acaba não servindo em nenhuma.
 
 ## Visual
 
-- Slide 1: foto ritter_palestra-valor-percebido_polo-branca_telao-arquetipos.jpg (Tweet com foto)
-- Slides 2 a 4: Tweet textual, sem elemento visual
-- Slide 5: Tweet textual, sem foto (decisão de 7 de Dezembro, 2026: foto repetida nas últimas quatro semanas sai, e o slide fica sem foto)
+Carrossel no estilo dos infográficos do LinkedIn (decisão de Ritter em 7 de Dezembro, 2026): sem foto, cada slide com um desenho próprio da pauta, no padrão da marca.
+
+- Slide 1: página inicial de um site com a frase genérica ("plataforma completa e intuitiva") e o botão "Teste grátis"
+- Slides 2 a 4: cartão "No seu site" com a expressão e, embaixo, um balão de pensamento "O cliente entende"
+- Slide 5: checklist "No seu site" com as seis expressões para conferir
 
 ## Legenda
 
 Essas frases parecem seguras porque ninguém discorda delas, e é por isso mesmo que ninguém lembra delas. Comenta qual dessas tá no seu site hoje, sem vergonha nenhuma. Segue aqui, que essa semana eu falo de marca sem jargão.
 
 ## Notas de produção
+
+Textos dos slides 1, 3, 4 e 5 ajustados por Ritter direto no canvas em 7 de Dezembro, 2026 (o slide 5 ficou sem o "salva e confere"; o checklist do desenho faz esse papel).
 
 Carrossel de lista (glossário, padrão do Radar 100K: todos os itens visíveis, feito pra salvar), no modelo Tweet. Modo claro sugerido. Tom bem-humorado. CTA principal: salvar. Convite para seguir na legenda.
 

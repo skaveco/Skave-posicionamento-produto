@@ -9,7 +9,7 @@ dor: O comprador compara preço ou lista de funcionalidades porque não percebe 
 ordem: 3
 status: em produção
 producao: Claude Design
-template: Tweet textual (slides 1 a 5, sem foto)
+template: Carrossel infográfico (padrão do Tweet, desenho por slide, sem foto)
 modo_cor: Escuro
 link_arte: https://claude.ai/artifact/SxYsCMmc5oB2Xgw7eb8Vdw#page-s8-14
 ---
@@ -32,9 +32,13 @@ Pra isso, você escolhe um problema e um tipo de cliente e repete a mesma mensag
 
 ## Visual
 
-- Slide 1: Tweet textual, sem foto (decisão de 7 de Dezembro, 2026: foto repetida nas últimas quatro semanas sai, e o slide fica sem foto)
-- Slides 2 a 4: Tweet textual, sem elemento visual
-- Slide 5: Tweet textual, sem foto (decisão de 7 de Dezembro, 2026: foto repetida nas últimas quatro semanas sai, e o slide fica sem foto)
+Carrossel no estilo dos infográficos do LinkedIn (decisão de Ritter em 7 de Dezembro, 2026): sem foto, cada slide com um desenho próprio da pauta, no padrão da marca.
+
+- Slide 1: lista do mercado com Gillette, Bombril, Durex e Cotonete
+- Slide 2: tabela marca e nome do produto (Bombril, palha de aço; Durex, fita adesiva; Cotonete, haste flexível; Xerox, fotocópia)
+- Slide 3: o cliente com o problema e o balão "A sua empresa" como primeiro nome que vem na cabeça
+- Slide 4: quatro cartões numerados (um problema, um tipo de cliente, a mesma mensagem, por tempo suficiente)
+- Slide 5: dois cartões, "Lembra" e "Procura" (busca no Google)
 
 ## Legenda
 

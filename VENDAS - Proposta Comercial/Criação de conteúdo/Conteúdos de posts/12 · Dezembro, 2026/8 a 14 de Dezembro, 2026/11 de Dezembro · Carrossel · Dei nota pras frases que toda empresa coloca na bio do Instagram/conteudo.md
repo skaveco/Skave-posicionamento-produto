@@ -9,7 +9,7 @@ dor: É difícil explicar o valor do software em poucas palavras (documento 04, 
 ordem: 2
 status: em produção
 producao: Claude Design
-template: Tweet textual (slides 1 a 5, sem foto)
+template: Carrossel infográfico (padrão do Tweet, desenho por slide, sem foto)
 modo_cor: Escuro
 link_arte: https://claude.ai/artifact/SxYsCMmc5oB2Xgw7eb8Vdw#page-s8-14
 ---
@@ -41,9 +41,11 @@ Diz pra quem é, o que muda e já deixa claro se é pra mim.
 
 ## Visual
 
-- Slide 1: Tweet textual, sem foto (decisão de 7 de Dezembro, 2026: foto repetida nas últimas quatro semanas sai, e o slide fica sem foto)
-- Slides 2 a 4: Tweet textual, sem elemento visual (a nota em destaque, grande)
-- Slide 5: Tweet textual, sem foto (decisão de 7 de Dezembro, 2026: foto repetida nas últimas quatro semanas sai, e o slide fica sem foto)
+Carrossel no estilo dos infográficos do LinkedIn (decisão de Ritter em 7 de Dezembro, 2026): sem foto, cada slide com um desenho próprio da pauta, no padrão da marca.
+
+- Slide 1: perfil do Instagram com a bio genérica
+- Slides 2 a 4: cartões com a nota em destaque num círculo, a frase e o comentário (slide 4 com o perfil da bio boa)
+- Slide 5: cartão "Pra quem" e "O que muda" com o exemplo da bio boa
 
 ## Legenda
 
