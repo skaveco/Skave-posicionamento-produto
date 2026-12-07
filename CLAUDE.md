@@ -45,6 +45,7 @@ Status: `rascunho` → `aprovado` → `em produção` → `arte pronta` → `pub
 - Tweet (antigo TWICH) é só texto e usa sempre o template branco (modo claro), sem perguntar o modo. É curto: de uma a três frases, sem convite para seguir na arte.
 - Carrossel no modelo Tweet (decisão de 23 de Novembro, 2026): capa e último slide no template Tweet com foto, com fotos diferentes do catálogo, e os slides do meio no Tweet textual, sem ícone, ilustração ou diagrama. O modo de cor alterna entre os dias, e o fechamento segue o modo do carrossel. Os templates de carrossel de texto (Capa, Conteúdo, Fechamento) deixam de ser usados.
 - Carrossel no estilo infográfico (decisão de 7 de Dezembro, 2026, prevalece sobre o modelo Tweet com foto): os carrosséis do Instagram têm o mesmo design dos infográficos do LinkedIn, sem foto e com um desenho próprio da pauta em cada slide. Gerador: `Modelos de posts/LinkedIn-infografico/gerar_carrossel_instagram.py`.
+- Variedade de elementos (pedido de 7 de Dezembro, 2026): carrosséis e infográficos têm liberdade para usar tabelas, gráficos simples e ícones do brand kit, variando dentro do post e na semana. Gráfico sem número inventado (só ilustrativo ou com fonte); desenho que repete o texto sai.
 - Fotos vêm do catálogo do ensaio, sem perguntar. Prioridade para as fotos naturais de palestras e eventos; as de estúdio entram de forma pontual, no máximo uma ou duas peças por semana (decisão de 23 de Novembro, 2026). Nunca gerar imagem com o rosto ou o corpo do Ritter.
 
 ## Trabalho a dois

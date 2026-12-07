@@ -7,7 +7,7 @@ funil: Topo
 pilar: Marca que vende
 dor: É difícil explicar o valor do software em poucas palavras (documento 04, dores práticas)
 ordem: 2
-status: em produção
+status: arte pronta
 producao: Claude Design
 template: Estático · Tweet (template branco)
 modo_cor: Claro (template branco)
@@ -16,9 +16,7 @@ link_arte: https://claude.ai/artifact/SxYsCMmc5oB2Xgw7eb8Vdw#page-s8-14
 ## Texto publicável
 
 ### Arte
-Se o seu SaaS precisa de um vídeo de 3 minutos pra dizer o que faz,
-
-o cliente vai entender o preço em 3 segundos.
+Se o seu SaaS precisa de um vídeo de 3 minutos pra dizer o que faz, o cliente vai entender o preço em 3 segundos.
 
 ## Legenda
 

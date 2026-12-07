@@ -7,7 +7,7 @@ funil: Topo
 pilar: Marca que vende
 dor: O comprador compara preço ou lista de funcionalidades porque não percebe a diferença relevante (documento 04, dores práticas)
 ordem: 3
-status: em produção
+status: arte pronta
 producao: Claude Design
 template: Estático · Tweet (template branco)
 modo_cor: Claro (template branco)
@@ -16,7 +16,7 @@ link_arte: https://claude.ai/artifact/SxYsCMmc5oB2Xgw7eb8Vdw#page-s8-14
 ## Texto publicável
 
 ### Arte
-Cliente que fica pelo preço vai embora pelo preço.
+Aprende de uma vez: Cliente que fica por preço vai embora por preço.
 
 Se o único motivo pra ele te escolher é o desconto, o próximo desconto leva ele.
 

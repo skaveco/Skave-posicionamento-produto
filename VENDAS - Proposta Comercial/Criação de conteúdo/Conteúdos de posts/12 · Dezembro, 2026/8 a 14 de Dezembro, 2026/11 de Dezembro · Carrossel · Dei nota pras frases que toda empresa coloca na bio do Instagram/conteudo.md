@@ -7,7 +7,7 @@ funil: Topo
 pilar: Marca que vende
 dor: É difícil explicar o valor do software em poucas palavras (documento 04, dores práticas)
 ordem: 2
-status: em produção
+status: arte pronta
 producao: Claude Design
 template: Carrossel infográfico (padrão do Tweet, desenho por slide, sem foto)
 modo_cor: Escuro
@@ -37,7 +37,7 @@ Tempo de casa ajuda, mas ainda não diz por que te escolher.
 Diz pra quem é, o que muda e já deixa claro se é pra mim.
 
 ### Slide 5
-**Título:** Bio boa responde em uma linha: pra quem você é e o que muda pra essa pessoa.
+**Título:** Bio boa responde em uma linha pra quem você é e o que muda pra essa pessoa 💡.
 
 ## Visual
 
@@ -45,7 +45,7 @@ Carrossel no estilo dos infográficos do LinkedIn (decisão de Ritter em 7 de De
 
 - Slide 1: perfil do Instagram com a bio genérica
 - Slides 2 a 4: cartões com a nota em destaque num círculo, a frase e o comentário (slide 4 com o perfil da bio boa)
-- Slide 5: cartão "Pra quem" e "O que muda" com o exemplo da bio boa
+- Slide 5: só o texto, sem desenho (Ritter tirou o cartão no canvas)
 
 ## Legenda
 

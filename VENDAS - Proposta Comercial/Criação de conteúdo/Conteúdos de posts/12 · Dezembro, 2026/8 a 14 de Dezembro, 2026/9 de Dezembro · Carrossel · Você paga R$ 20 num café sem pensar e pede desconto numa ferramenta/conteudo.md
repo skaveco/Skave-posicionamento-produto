@@ -7,7 +7,7 @@ funil: Topo
 pilar: Marca que vende
 dor: O comprador compara preço ou lista de funcionalidades porque não percebe a diferença relevante (documento 04, dores práticas)
 ordem: 1
-status: em produção
+status: arte pronta
 producao: Claude Design
 template: Carrossel infográfico (padrão do Tweet, desenho por slide, sem foto)
 modo_cor: Escuro
@@ -25,7 +25,7 @@ O café não é barato, e você sabe disso. Só que você sabe exatamente o que 
 Na ferramenta de R$ 200, você não sabe. Vê uma lista de funcionalidades, um "plano Pro" e um botão de teste grátis. Sem imaginar o que muda na sua rotina, a única coisa que dá pra comparar é o preço.
 
 ### Slide 4
-Agora vira a mesa: é assim que o seu cliente olha pro seu SaaS. Se ele não entende o que muda na vida dele, ele faz igualzinho você fez. Pede desconto.
+Agora vira a mesa: é assim que o seu cliente olha pro seu SaaS. Se ele não entende o que muda na vida dele, ele faz igualzinho você fez: pede desconto.
 
 ### Slide 5
 **Título:** Quase ninguém pede desconto no que entende de verdade. Salva pra lembrar disso antes de baixar o seu preço.

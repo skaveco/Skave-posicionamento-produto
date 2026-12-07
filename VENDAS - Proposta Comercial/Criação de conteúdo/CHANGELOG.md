@@ -2,6 +2,11 @@
 
 Registro simples das mudanças nas regras de conteúdo. A mais recente fica em cima. As regras completas estão na skill `skave-ideias-ritter`; os exemplos, em `Modelos de posts/`.
 
+## 7 de Dezembro, 2026 · Mais tabelas, gráficos e ícones no design
+
+- Ao aprovar a arte da semana de 8 a 14, Ritter pediu mais liberdade no design: carrosséis e infográficos passam a variar entre telas, tabelas, gráficos simples e ícones do brand kit, para ficar mais dinâmico. Gráfico continua sem número inventado (só ilustrativo ou com fonte). Desenho que só repete o texto sai.
+- Ajustes de texto que ele fez no canvas foram registrados em `Linguagem-do-Ritter.md`.
+
 ## 7 de Dezembro, 2026 · Carrosséis com o design dos infográficos
 
 - Ritter quer no Instagram o mesmo design dos infográficos do LinkedIn: os carrosséis passam a ter um desenho próprio da pauta em cada slide (site, recibo, conversa, perfil, checklist, tabela), sem foto, no padrão da marca. Substitui o carrossel no modelo Tweet com foto. A grade não muda; os Tweets continuam só texto.

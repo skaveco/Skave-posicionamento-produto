@@ -7,7 +7,7 @@ funil: Topo
 pilar: Marca que vende
 dor: O comprador compara preço ou lista de funcionalidades porque não percebe a diferença relevante (documento 04, dores práticas)
 ordem: 2
-status: em produção
+status: arte pronta
 producao: Claude Design
 template: Carrossel infográfico (padrão do Tweet, desenho por slide, sem foto)
 modo_cor: Claro
@@ -48,7 +48,7 @@ Carrossel no estilo dos infográficos do LinkedIn (decisão de Ritter em 7 de De
 
 - Slide 1: página inicial de um site com a frase genérica ("plataforma completa e intuitiva") e o botão "Teste grátis"
 - Slides 2 a 4: cartão "No seu site" com a expressão e, embaixo, um balão de pensamento "O cliente entende"
-- Slide 5: checklist "No seu site" com as seis expressões para conferir
+- Slide 5: só o texto, sem desenho (Ritter tirou o checklist no canvas)
 
 ## Legenda
 
@@ -56,7 +56,7 @@ Essas frases parecem seguras porque ninguém discorda delas, e é por isso mesmo
 
 ## Notas de produção
 
-Textos dos slides 1, 3, 4 e 5 ajustados por Ritter direto no canvas em 7 de Dezembro, 2026 (o slide 5 ficou sem o "salva e confere"; o checklist do desenho faz esse papel).
+Textos dos slides 1, 3, 4 e 5 ajustados por Ritter direto no canvas em 7 de Dezembro, 2026 (o slide 5 ficou sem o "salva e confere"; e depois o checklist do desenho também saiu).
 
 Carrossel de lista (glossário, padrão do Radar 100K: todos os itens visíveis, feito pra salvar), no modelo Tweet. Modo claro sugerido. Tom bem-humorado. CTA principal: salvar. Convite para seguir na legenda.
 

@@ -8,7 +8,7 @@ funil: Topo
 pilar: Marca que vende
 dor: O cliente troca de fornecedor por preço porque não percebe a diferença relevante (documento 04, dores práticas)
 ordem: 3
-status: rascunho
+status: aprovado
 producao:
 template:
 modo_cor:

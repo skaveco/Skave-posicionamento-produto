@@ -38,3 +38,4 @@ Exemplo de referência: `LinkedIn-infografico/exemplo-escuro.png` e `exemplo-cla
 - Post: duas primeiras linhas com tensão antes do "ver mais", parágrafos curtos explicando o quadro, pergunta para comentar no fim, até três hashtags.
 - Um infográfico por semana como post principal do LinkedIn, mais 2 ou 3 textos adaptados do Instagram.
 - **No Instagram (decisão de 7 de Dezembro, 2026):** os carrosséis usam este mesmo design, um desenho por slide, sem foto (`gerar_carrossel_instagram.py`, nesta pasta).
+- **Variedade (pedido de 7 de Dezembro, 2026):** além das telas (site, recibo, conversa, perfil, checklist), use tabelas, gráficos simples (barras, linha, pizza, escala, funil) e ícones da biblioteca do brand kit, variando ao longo do post e da semana. Gráfico sem número inventado: só ilustrativo ou com fonte verificável.

@@ -7,7 +7,7 @@ funil: Topo
 pilar: Marca que vende
 dor: O comprador compara preço ou lista de funcionalidades porque não percebe a diferença relevante (documento 04, dores práticas)
 ordem: 1
-status: em produção
+status: arte pronta
 producao: Gerador de infográfico (gerar_infografico.py)
 template: Infográfico (padrão do Tweet)
 modo_cor: Escuro

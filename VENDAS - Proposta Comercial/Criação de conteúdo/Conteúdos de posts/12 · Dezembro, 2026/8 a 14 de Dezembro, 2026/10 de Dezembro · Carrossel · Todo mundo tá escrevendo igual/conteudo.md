@@ -7,7 +7,7 @@ funil: Topo
 pilar: Humano na era da IA
 dor: Publicações saem isoladamente, sem critérios de tema, linguagem ou direção visual (documento 04, dores práticas)
 ordem: 3
-status: em produção
+status: arte pronta
 producao: Claude Design
 template: Carrossel infográfico (padrão do Tweet, desenho por slide, sem foto)
 modo_cor: Claro
@@ -16,16 +16,16 @@ link_arte: https://claude.ai/artifact/SxYsCMmc5oB2Xgw7eb8Vdw#page-s8-14
 ## Texto publicável
 
 ### Slide 1
-**Título:** Todo mundo tá escrevendo igual. E o seu cliente já sente quando o texto saiu da IA 👉
+**Título:** Todo mundo tá escrevendo igual e o seu cliente já sente quando o texto saiu de IA
 
 ### Slide 2
-Você conhece o tom: "no mundo de hoje", "vamos juntos nessa", três foguetinhos e uma lista que podia estar em qualquer perfil.
+Você já conhece o tom: "no mundo de hoje", "vamos juntos nessa", três foguetinhos e uma lista que podia estar em qualquer perfil.
 
 ### Slide 3
-A IA escreve rápido e escreve bem. Só que, sem ninguém dizer o que a empresa pensa, ela escreve a média de tudo que já leu. E a média não tem cara.
+A IA escreve rápido e escreve bem. Só que, sem ninguém dizer o que a empresa pensa, ela escreve a média de tudo que já leu. E quer saber? A média não tem cara de nada.
 
 ### Slide 4
-Primeiro ponto: decide o que a sua empresa defende e com quem ela fala. Depois usa a IA pra escrever a partir disso. IA escala o que já está claro.
+O primeiro ponto é decidir o que a sua empresa defende e com quem ela fala. Depois usa a IA pra escrever a partir disso. Lembre do que sempre falo: IA só escala o que já está claro.
 
 ### Slide 5
 **Título:** Se você tira o nome da empresa do post e ninguém sabe de quem é, ele não tá trabalhando pra você.

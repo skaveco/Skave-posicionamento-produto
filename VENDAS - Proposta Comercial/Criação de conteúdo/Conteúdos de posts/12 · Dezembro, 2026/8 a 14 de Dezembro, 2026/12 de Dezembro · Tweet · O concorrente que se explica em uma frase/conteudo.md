@@ -7,7 +7,7 @@ funil: Topo
 pilar: Vida de fundador de SaaS
 dor: O comercial precisa explicar o diferencial em cada negociação (documento 04, dores na operação)
 ordem: 2
-status: em produção
+status: arte pronta
 producao: Claude Design
 template: Estático · Tweet (template branco)
 modo_cor: Claro (template branco)
@@ -16,9 +16,7 @@ link_arte: https://claude.ai/artifact/SxYsCMmc5oB2Xgw7eb8Vdw#page-s8-14
 ## Texto publicável
 
 ### Arte
-O concorrente que se explica em uma frase
-
-leva o cliente que você passou uma hora tentando convencer.
+O concorrente que se explica em uma frase acaba levando o cliente que você passou uma hora tentando convencer.
 
 ## Legenda
 

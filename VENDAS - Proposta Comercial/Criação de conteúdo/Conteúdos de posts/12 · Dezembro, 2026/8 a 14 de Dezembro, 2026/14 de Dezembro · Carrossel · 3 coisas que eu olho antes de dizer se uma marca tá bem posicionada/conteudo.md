@@ -7,7 +7,7 @@ funil: Meio
 pilar: Marca que vende
 dor: Site, proposta, redes e apresentação comercial descrevem o produto de maneiras diferentes (documento 04, dores práticas)
 ordem: 2
-status: em produção
+status: arte pronta
 producao: Claude Design
 template: Carrossel infográfico (padrão do Tweet, desenho por slide, sem foto)
 modo_cor: Claro
@@ -24,20 +24,20 @@ Eu leio a home e a bio como se fosse cliente. Se em poucos segundos eu não sei 
 
 ### Slide 3
 **2. Se o diferencial é de verdade**
-Muita empresa escreve o que acha bonito. Eu procuro o motivo real pelo qual os clientes escolhem ela e vejo se isso tá escrito em algum lugar.
+Muita empresa escreve o que acha bonito. Eu procuro o motivo real pelo qual os clientes escolhem ela e vejo se isso tá escrito em algum lugar de forma clara.
 
 ### Slide 4
 **3. Se todo lugar fala a mesma coisa**
 Site, proposta, Instagram e o vendedor na reunião. Quando cada um conta uma história, o cliente fica sem saber qual é a verdadeira.
 
 ### Slide 5
-**Título:** Se uma dessas três falha, trocar o logo não resolve. Salva pra olhar a sua marca com esses três olhos.
+**Título:** Se uma dessas três falha, trocar o logo não resolve nada. Salva pra olhar a sua marca com esses três olhos.
 
 ## Visual
 
 Carrossel no estilo dos infográficos do LinkedIn (decisão de Ritter em 7 de Dezembro, 2026): sem foto, cada slide com um desenho próprio da pauta, no padrão da marca.
 
-- Slide 1: checklist com as três coisas
+- Slide 1: só o texto, sem desenho (Ritter tirou o checklist no canvas)
 - Slide 2: site com as perguntas "O que faz?" e "Pra quem?"
 - Slide 3: duas colunas, "O que tá escrito" e "Por que o cliente escolhe"
 - Slide 4: quatro canais (site, proposta, Instagram, vendedor), cada um com uma frase diferente
