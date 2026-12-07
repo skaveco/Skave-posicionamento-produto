@@ -18,3 +18,9 @@
 | Recortes dos depoimentos (3/12): Ricardo, Leonardo, Nubia, Gustavo | `/_blob/8bfe31f331e6111ede1b879d46b97697`, `/_blob/ee0b76a3e64f03a6e6787b66f0138909`, `/_blob/f3954dd20df9bec7ae05c4b59a9aa5d5`, `/_blob/4e7168c862fa031e0c57cd62877dd10a` (não usados nas artes: viraram cartões de texto) |
 
 Reaproveitadas do canvas de Novembro: restaurante sorrindo de lado (`/_blob/24a6ae5e26d01e1f3b14b3c46917172f`), estúdio escuro mão no queixo (`/_blob/5153c3933f53e7c375189d75aa7a3d95`) e estúdio claro mãos enquadrando (`/_blob/698b3af39ed0329e3c0dda98bf504210`).
+
+## 8 a 14 de Dezembro, 2026
+
+- Página `8 a 14 de Dezembro, 2026`, id `s8-14`, no mesmo canvas ([Publicações — Novembro, 2026](https://claude.ai/artifact/SxYsCMmc5oB2Xgw7eb8Vdw)), criada em 7 de Dezembro, 2026: 7 Tweets e 6 carrosséis (37 artboards). O carrossel de 12/12 ficou de fora (rascunho).
+- Fotos: `ritter_palestra-valor-percebido_polo-branca_telao-arquetipos.jpg` enviada em 7 de Dezembro, 2026 → `/_blob/898f602fd178bb32645f8f4754ac7f85` (capa de 8/12); `ritter_estudio-cinza_blazer-verde_maos-unidas-olhando-camera.png` reaproveitada → `/_blob/a2c7a6cbcb82c2d2b6c9592d617b640f` (último slide de 10/12).
+- Infográficos do LinkedIn (9, 10 e 11/12) gerados com `Modelos de posts/LinkedIn-infografico/gerar_infografico.py` (`site`, `recibos`, `segunda`; rodar com o argumento `dez8`), PNG em `arte/arte.png` de cada post.

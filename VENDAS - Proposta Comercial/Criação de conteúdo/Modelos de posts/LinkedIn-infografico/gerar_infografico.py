@@ -105,3 +105,65 @@ def canais(mode):
 .q{{font-size:31px;line-height:1.25;font-weight:500}}'''
     return page(mode,'O cliente conheceu quatro empresas. Todas eram você.',f'<div class="g">{html}</div>','Se cada canal diz uma coisa, o cliente conhece uma empresa diferente em cada um.',css)
 open('own-canais.html','w').write(canais('light'))
+
+# 9/12 · página de site e o que o cliente entende
+def site(mode):
+    c=PAL[mode]
+    rows=[('Plataforma completa','Faz tudo. Então pra que serve?'),('Solução intuitiva','Igual às outras cinco que eu vi.'),('Atendimento humanizado','Tem gente respondendo. Ainda bem.'),('Somos diferentes','Todo mundo diz isso. Em quê?')]
+    html=''.join(f'<div class="r"><div class="ph">{a}</div><div class="bl">{b}</div></div>' for a,b in rows)
+    css=f'''.br{{background:{c['card']};border:2px solid {c['line']};border-radius:24px;overflow:hidden}}
+.top{{display:flex;align-items:center;gap:8px;padding:18px 24px;border-bottom:2px solid {c['line']}}}
+.top i{{width:14px;height:14px;border-radius:50%;background:{c['line']}}}
+.top span{{margin-left:12px;flex:1;height:26px;border-radius:13px;background:{c['soft']};font-size:16px;color:{c['sup']};padding-left:16px;line-height:26px}}
+.bd{{padding:30px 32px 34px;display:flex;flex-direction:column;gap:22px}}
+.lb{{display:flex;justify-content:space-between;font-size:20px;font-weight:600;color:{c['sup']}}}
+.r{{display:flex;align-items:center;gap:26px}}
+.ph{{flex:1;font-size:32px;font-weight:600;line-height:1.2}}
+.bl{{flex:none;width:330px;box-sizing:border-box;background:{c['soft']};border-radius:28px;padding:16px 22px;font-size:23px;line-height:1.3;position:relative}}
+.bl:before{{content:"";position:absolute;left:-20px;top:50%;width:14px;height:14px;margin-top:-7px;border-radius:50%;background:{c['soft']}}}
+.bl:after{{content:"";position:absolute;left:-34px;top:50%;width:8px;height:8px;margin-top:-4px;border-radius:50%;background:{c['soft']}}}'''
+    body=f'<div class="br"><div class="top"><i></i><i></i><i></i><span>suaempresa.com.br</span></div><div class="bd"><div class="lb"><span>O site diz</span><span style="width:330px">O cliente entende</span></div>{html}</div></div>'
+    return page(mode,'O que o seu site diz e o que o cliente entende',body,'Se a frase serve pra qualquer empresa, o cliente não guarda nenhuma.',css)
+# 10/12 · dois recibos
+def recibos(mode):
+    c=PAL[mode]
+    css=f'''.two{{display:flex;gap:28px;align-items:flex-start}}
+.rc{{flex:1;background:{c['card']};border:2px solid {c['line']};border-radius:20px 20px 0 0;padding:30px 30px 40px;display:flex;flex-direction:column;gap:18px;position:relative;
+-webkit-mask:radial-gradient(circle 12px at 12px 100%,transparent 11px,#000 12px) 0 0/24px 100% repeat-x}}
+.hd2{{font-size:20px;font-weight:600;color:{c['sup']};text-align:center;letter-spacing:.06em}}
+.ti{{font-size:30px;font-weight:600;text-align:center;padding-bottom:16px;border-bottom:2px dashed {c['line']}}}
+.ln{{display:flex;justify-content:space-between;font-size:25px;gap:10px}}
+.ln b{{font-weight:600}}
+.ck{{color:{c['sup']}}}
+.tt{{display:flex;justify-content:space-between;font-size:30px;font-weight:600;padding-top:16px;border-top:2px dashed {c['line']}}}
+.q{{font-size:22px;font-weight:600;color:{c['sup']}}}
+.empty{{height:120px;border:2px dashed {c['sup']};border-radius:14px}}'''
+    cafe='<div class="rc"><div class="hd2">RECIBO</div><div class="ti">Café</div><div class="ln">Um lugar bom pra sentar<b class="ck">✓</b></div><div class="ln">Atendimento que te chama pelo nome<b class="ck">✓</b></div><div class="ln">15 minutos de pausa no meio do dia<b class="ck">✓</b></div><div class="tt"><span>Total</span><span>R$ 20</span></div></div>'
+    ferr='<div class="rc"><div class="hd2">RECIBO</div><div class="ti">Ferramenta</div><div class="ln">Plano Pro<b>R$ 200</b></div><div class="q">O que muda pra mim</div><div class="empty"></div><div class="tt"><span>Total</span><span>R$ 200</span></div></div>'
+    return page(mode,'O café de R$&nbsp;20 e a ferramenta de R$&nbsp;200',f'<div class="two">{cafe}{ferr}</div>','Quase ninguém pede desconto no que entende de verdade.',css)
+# 11/12 · duas segundas-feiras
+def segunda(mode):
+    c=PAL[mode]; red='#D2694F'
+    antes=[('8h','Conferir o extrato banco por banco'),('9h30','Atualizar a planilha de quem pagou'),('11h','Cobrar cliente no WhatsApp'),('14h','Refazer boleto vencido'),('16h','Conferir tudo de novo')]
+    depois=[('9h','Já sei quem não pagou',True),('','',False),('11h','Reunião com cliente novo',True),('','',False),('','',False)]
+    a=''.join(f'<div class="sl x"><span class="h">{h}</span><span class="t">{t}</span></div>' for h,t in antes)
+    d=''.join((f'<div class="sl ok"><span class="h">{h}</span><span class="t">{t}</span></div>' if v else '<div class="sl fr">livre</div>') for h,t,v in depois)
+    css=f'''.two{{display:flex;gap:24px}}
+.cl{{flex:1;background:{c['card']};border:2px solid {c['line']};border-radius:22px;padding:26px 24px;display:flex;flex-direction:column;gap:12px}}
+.ch{{display:flex;justify-content:space-between;align-items:baseline;padding-bottom:12px;border-bottom:2px solid {c['line']}}}
+.ch b{{font-size:28px;font-weight:600}}
+.ch span{{font-size:20px;font-weight:600;color:{c['sup']}}}
+.sl{{height:92px;box-sizing:border-box;border-radius:14px;padding:12px 16px;display:flex;flex-direction:column;justify-content:center;gap:4px}}
+.h{{font-size:18px;font-weight:600;color:{c['sup']}}}
+.t{{font-size:23px;line-height:1.2;font-weight:500}}
+.x{{background:{c['soft']}}}
+.x .t{{text-decoration:line-through;text-decoration-color:{red};text-decoration-thickness:3px}}
+.ok{{background:{c['txt']};color:{c['bg']}}}
+.ok .h{{color:{c['bg']};opacity:.7}}
+.fr{{border:2px dashed {c['line']};color:{c['sup']};font-size:20px;align-items:center}}'''
+    body=f'<div class="two"><div class="cl"><div class="ch"><b>Segunda</b><span>Antes de contratar</span></div>{a}</div><div class="cl"><div class="ch"><b>Segunda</b><span>Depois</span></div>{d}</div></div>'
+    return page(mode,'A segunda-feira do seu cliente',body,'Quando a apresentação mostra a segunda-feira do cliente, a conversa sai do preço.',css)
+if __name__=='__main__':
+    import sys
+    if 'dez8' in sys.argv:
+        for n,h in [('own-site',site('dark')),('own-recibos',recibos('light')),('own-segunda',segunda('dark'))]: open(n+'.html','w').write(h)

@@ -7,11 +7,11 @@ funil: Topo
 pilar: Humano na era da IA
 dor: Publicações saem isoladamente, sem critérios de tema, linguagem ou direção visual (documento 04, dores práticas)
 ordem: 3
-status: aprovado
-producao:
-template:
-modo_cor:
-link_arte:
+status: em produção
+producao: Claude Design
+template: Tweet textual (slides 1 a 4) + Tweet com foto (slide 5)
+modo_cor: Claro
+link_arte: https://claude.ai/artifact/SxYsCMmc5oB2Xgw7eb8Vdw#page-s8-14
 ---
 ## Texto publicável
 
