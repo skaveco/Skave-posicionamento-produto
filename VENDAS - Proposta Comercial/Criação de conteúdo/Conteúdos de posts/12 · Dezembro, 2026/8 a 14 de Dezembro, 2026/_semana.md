@@ -18,7 +18,7 @@ Tema da semana: **o que o seu cliente entende quando você explica a sua empresa
 | 11 de Dezembro | 3º | Tweet | [Em dezembro todo mundo planeja o que vai fazer em 2027](<11 de Dezembro · Tweet · Em dezembro todo mundo planeja o que vai fazer em 2027/conteudo.md>) | Topo | Anti-manada e disciplina | em produção |
 | 12 de Dezembro | 1º | Carrossel · Lista | [3 coisas que eu parei de fazer na Skave em 2026](<12 de Dezembro · Carrossel · 3 coisas que eu parei de fazer na Skave em 2026/conteudo.md>) | Topo | Anti-manada e disciplina | rascunho |
 | 12 de Dezembro | 2º | Tweet | [O concorrente que se explica em uma frase](<12 de Dezembro · Tweet · O concorrente que se explica em uma frase/conteudo.md>) | Topo | Vida de fundador de SaaS | em produção |
-| 12 de Dezembro | 3º | Reels · Notas | [Dei nota pros conselhos de empreendedorismo que todo mundo repete](<12 de Dezembro · Reels · Dei nota pros conselhos de empreendedorismo que todo mundo repete/conteudo.md>) | Topo | Anti-manada e disciplina | aprovado |
+| 12 de Dezembro | 3º | Reels · Opinião | [A padaria do seu bairro sabe mais de fidelização](<12 de Dezembro · Reels · A padaria do seu bairro sabe mais de fidelização/conteudo.md>) | Topo | Marca que vende | rascunho |
 | 13 de Dezembro | 1º | Tweet | [Se a sua empresa sumisse amanhã, quem sentiria falta](<13 de Dezembro · Tweet · Se a sua empresa sumisse amanhã, quem sentiria falta/conteudo.md>) | Topo | Marca que vende | em produção |
 | 13 de Dezembro | 2º | Estático · Infográfico | [A segunda-feira do seu cliente](<13 de Dezembro · Estático · A segunda-feira do seu cliente/conteudo.md>) | Topo | Vida de fundador de SaaS | em produção |
 | 13 de Dezembro | 3º | Carrossel · Texto | [Ninguém pede uma lâmina de barbear. Pede uma Gillette](<13 de Dezembro · Carrossel · Ninguém pede uma lâmina de barbear. Pede uma Gillette/conteudo.md>) | Topo | Marca que vende | em produção |
@@ -29,16 +29,16 @@ Tema da semana: **o que o seu cliente entende quando você explica a sua empresa
 ## Recorte da semana
 
 - **SaaS:** glossário (8), vídeo de 3 minutos (9), IA (10), 7 coisas no site (10), nome em inglês (11), concorrente em uma frase (12), segunda-feira do cliente (13), revisão de fornecedores (14).
-- **Negócios e cotidiano:** expectativa x realidade (8), cliente do preço (8), café e ferramenta (9), texto de IA (10), bio do Instagram (11), parar de fazer (11), conselhos de empreendedorismo (12), empresa que some (13), Gillette (13), 3 coisas que eu olho (14).
+- **Negócios e cotidiano:** expectativa x realidade (8), cliente do preço (8), café e ferramenta (9), texto de IA (10), bio do Instagram (11), parar de fazer (11), padaria e fidelização (12), empresa que some (13), Gillette (13), 3 coisas que eu olho (14).
 - **Pessoal:** família e primeira empresa (9), o que parei de fazer na Skave (12), tudo que é ruim pode piorar (14). O placar das metas de dezembro vai para os stories.
 
 ## Pendências
 
-- **Gravações do Ritter:** cortes reais para o Reels de 8/12; confirmar fatos e trazer o exemplo do Reels de 9/12; confirmar a opinião do Reels de 11/12 (nome em inglês); exemplo do Reels de 14/12.
+- **Gravações do Ritter:** cortes reais para o Reels de 8/12; confirmar fatos e trazer o exemplo do Reels de 9/12; confirmar a opinião do Reels de 11/12 (nome em inglês); exemplo do Reels de 14/12; gravar o Reels de 12/12 (padaria), que entrou no lugar dos conselhos de empreendedorismo em 7 de Dezembro, 2026.
 - **Carrossel de 12/12:** confirmar os três itens.
 - **Design dos carrosséis:** decisão de Ritter em 7 de Dezembro, 2026: os seis carrosséis foram refeitos no estilo dos infográficos do LinkedIn, sem foto e com um desenho por slide.
 - **Aprovação de 7 de Dezembro, 2026:** Ritter aprovou a semana; os seis posts que dependem dele seguem em rascunho até ele trazer o material.
-- **Troca de 7 de Dezembro, 2026:** o Reels de 13/12 ("A segunda-feira do seu cliente") virou infográfico no Instagram, o mesmo do LinkedIn de 11/12, e saiu da lista de gravações. Agora são cinco posts esperando material do Ritter.
+- **Troca de 7 de Dezembro, 2026:** o Reels de 13/12 ("A segunda-feira do seu cliente") virou infográfico no Instagram, o mesmo do LinkedIn de 11/12, e saiu da lista de gravações. Com a troca do Reels de 12/12, voltam a ser seis posts esperando material do Ritter.
 
 ## LinkedIn
 
