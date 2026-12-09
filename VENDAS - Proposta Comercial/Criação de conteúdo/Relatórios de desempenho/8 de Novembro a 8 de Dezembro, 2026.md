@@ -2,7 +2,7 @@
 
 Análise do [export do Edits de 30 dias](<Insights Instagram · 8 de Novembro a 8 de Dezembro, 2026.pdf>), cruzada com o [relatório de 13 a 29 de Novembro](<13 a 29 de Novembro, 2026.md>) e a [rota de ajuste de 4 de Dezembro](<Diagnóstico 4 de Dezembro, 2026 · rota de ajuste.md>).
 
-**Status: proposta.** Nenhuma regra muda até Ritter aprovar.
+**Status: proposta, com uma parte aprovada.** Em 9 de Dezembro, 2026, Ritter aprovou testar a grade de 10 posts por semana e os horários de 12h e 18h30, de 15 de Dezembro a 4 de Janeiro (ver CHANGELOG). O resto continua como proposta.
 
 **Limites do export:** traz só totais da conta e o perfil dos seguidores. Não traz números por post, views de não seguidores, follows e unfollows nem visitas ao perfil. As seis miniaturas do PDF são os Reels mais recentes (2 a 8/12), não um ranking.
 

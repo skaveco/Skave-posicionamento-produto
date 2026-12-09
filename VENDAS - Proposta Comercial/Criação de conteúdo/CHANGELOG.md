@@ -2,6 +2,14 @@
 
 Registro simples das mudanças nas regras de conteúdo. A mais recente fica em cima. As regras completas estão na skill `skave-ideias-ritter`; os exemplos, em `Modelos de posts/`.
 
+## 9 de Dezembro, 2026 · Teste de frequência e horários
+
+- Depois do [relatório de 8/11 a 8/12](<Relatórios de desempenho/8 de Novembro a 8 de Dezembro, 2026.md>), Ritter aprovou testar uma grade menor: **10 posts por semana** (5 Reels, 4 carrosséis, 1 Tweet), em vez de 21. Um post por dia em quatro datas e dois em três, de preferência com a quinta entre elas.
+- **Horários:** dias de um post às 18h30; dias de dois às 12h e às 18h30. Sai o post das 8h, fora dos picos de seguidores online.
+- **Período:** de 15 de Dezembro, 2026 a 4 de Janeiro, 2027, com revisão em 5 de Janeiro. A semana de 8 a 14 de Dezembro segue como está.
+- **Como medir:** visualizadores ÷ seguidores, compartilhamentos por Reel, alcance por post e saldo de seguidores, comparados com o relatório de 8/11 a 8/12.
+- Atualizados o documento 11 e a skill `skave-ideias-ritter`.
+
 ## 7 de Dezembro, 2026 · Mais tabelas, gráficos e ícones no design
 
 - Ao aprovar a arte da semana de 8 a 14, Ritter pediu mais liberdade no design: carrosséis e infográficos passam a variar entre telas, tabelas, gráficos simples e ícones do brand kit, para ficar mais dinâmico. Gráfico continua sem número inventado (só ilustrativo ou com fonte). Desenho que só repete o texto sai.
