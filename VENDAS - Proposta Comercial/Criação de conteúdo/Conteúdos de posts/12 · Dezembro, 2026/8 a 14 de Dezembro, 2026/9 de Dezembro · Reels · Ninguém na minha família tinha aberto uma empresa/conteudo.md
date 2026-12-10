@@ -8,7 +8,7 @@ funil: Topo
 pilar: Da farda à Skave
 dor: Nenhuma: post de visão, rotina e valores (exceção do documento 09)
 ordem: 3
-status: rascunho
+status: publicado
 producao:
 template:
 modo_cor:

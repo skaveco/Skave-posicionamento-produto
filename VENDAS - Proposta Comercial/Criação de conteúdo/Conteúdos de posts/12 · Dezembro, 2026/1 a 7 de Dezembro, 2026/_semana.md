@@ -24,9 +24,9 @@ Primeira semana de terça a segunda (pedido de Ritter em 30 de Novembro, 2026). 
 | 6 de Dezembro | 1º | Tweet | [Mas qual a diferença pro concorrente?](<6 de Dezembro · Tweet · Mas qual a diferença pro concorrente/conteudo.md>) | Topo | Vida de fundador de SaaS | publicado |
 | 6 de Dezembro | 2º | Reels · Roteiro | [Como saber se posicionamento deu retorno](<6 de Dezembro · Reels · Como saber se posicionamento deu retorno/conteudo.md>) | Fundo | Marca que vende | publicado |
 | 6 de Dezembro | 3º | Carrossel · Lista | [3 decisões sobre a mensagem do seu SaaS que quase ninguém coloca no planejamento de 2027](<6 de Dezembro · Carrossel · 3 decisões sobre a mensagem do seu SaaS que quase ninguém coloca no/conteudo.md>) | Topo | Marca que vende | publicado |
-| 7 de Dezembro | 1º | Reels · Opinião | [Marca é coisa de empresa grande?](<7 de Dezembro · Reels · Marca é coisa de empresa grande/conteudo.md>) | Topo | Marca que vende | aprovado |
-| 7 de Dezembro | 2º | Carrossel · Texto | [O seu SaaS cresceu e a marca ficou no tamanho do primeiro cliente](<7 de Dezembro · Carrossel · O seu SaaS cresceu e a marca ficou no tamanho do primeiro cliente/conteudo.md>) | Topo | Marca que vende | arte pronta |
-| 7 de Dezembro | 3º | Tweet | [Se um cliente grande entrasse no teu site hoje](<7 de Dezembro · Tweet · Se um cliente grande entrasse no teu site hoje/conteudo.md>) | Topo | Marca que vende | arte pronta |
+| 7 de Dezembro | 1º | Reels · Opinião | [Marca é coisa de empresa grande?](<7 de Dezembro · Reels · Marca é coisa de empresa grande/conteudo.md>) | Topo | Marca que vende | publicado |
+| 7 de Dezembro | 2º | Carrossel · Texto | [O seu SaaS cresceu e a marca ficou no tamanho do primeiro cliente](<7 de Dezembro · Carrossel · O seu SaaS cresceu e a marca ficou no tamanho do primeiro cliente/conteudo.md>) | Topo | Marca que vende | publicado |
+| 7 de Dezembro | 3º | Tweet | [Se um cliente grande entrasse no teu site hoje](<7 de Dezembro · Tweet · Se um cliente grande entrasse no teu site hoje/conteudo.md>) | Topo | Marca que vende | publicado |
 
 **Troca de 30 de Novembro, 2026:** o infográfico "Rebobinando uma venda perdida no preço" entrou no Instagram em 2/12; o Tweet da IA foi de 2/12 para 4/12; o Tweet do celular saiu do Instagram e ficou só no LinkedIn (4/12). O texto dele está no histórico do Git.
 

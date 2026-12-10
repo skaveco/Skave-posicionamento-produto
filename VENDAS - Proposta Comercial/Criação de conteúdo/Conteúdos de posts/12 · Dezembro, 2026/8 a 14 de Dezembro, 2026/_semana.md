@@ -4,12 +4,12 @@ Tema da semana: **o que o seu cliente entende quando você explica a sua empresa
 
 | Data | Ordem | Formato | Publicação | Funil | Pilar | Status |
 | --- | ---: | --- | --- | --- | --- | --- |
-| 8 de Dezembro | 1º | Reels · Expectativa x realidade | [Abri minha empresa pra ter liberdade](<8 de Dezembro · Reels · Abri minha empresa pra ter liberdade/conteudo.md>) | Topo | Vida de fundador de SaaS | rascunho |
-| 8 de Dezembro | 2º | Carrossel · Lista | [Glossário do dono de SaaS, o que você diz e o que o cliente entende](<8 de Dezembro · Carrossel · Glossário do dono de SaaS, o que você diz e o que o cliente entende/conteudo.md>) | Topo | Marca que vende | arte pronta |
-| 8 de Dezembro | 3º | Tweet | [Cliente que fica pelo preço vai embora pelo preço](<8 de Dezembro · Tweet · Cliente que fica pelo preço vai embora pelo preço/conteudo.md>) | Topo | Marca que vende | arte pronta |
-| 9 de Dezembro | 1º | Carrossel · Texto | [Você paga R$ 20 num café sem pensar e pede desconto numa ferramenta](<9 de Dezembro · Carrossel · Você paga R$ 20 num café sem pensar e pede desconto numa ferramenta/conteudo.md>) | Topo | Marca que vende | arte pronta |
-| 9 de Dezembro | 2º | Tweet | [Se o seu SaaS precisa de um vídeo de 3 minutos pra dizer o que faz](<9 de Dezembro · Tweet · Se o seu SaaS precisa de um vídeo de 3 minutos pra dizer o que faz/conteudo.md>) | Topo | Marca que vende | arte pronta |
-| 9 de Dezembro | 3º | Reels · Opinião (história) | [Ninguém na minha família tinha aberto uma empresa](<9 de Dezembro · Reels · Ninguém na minha família tinha aberto uma empresa/conteudo.md>) | Topo | Da farda à Skave | rascunho |
+| 8 de Dezembro | 1º | Reels · Expectativa x realidade | [Abri minha empresa pra ter liberdade](<8 de Dezembro · Reels · Abri minha empresa pra ter liberdade/conteudo.md>) | Topo | Vida de fundador de SaaS | publicado |
+| 8 de Dezembro | 2º | Carrossel · Lista | [Glossário do dono de SaaS, o que você diz e o que o cliente entende](<8 de Dezembro · Carrossel · Glossário do dono de SaaS, o que você diz e o que o cliente entende/conteudo.md>) | Topo | Marca que vende | publicado |
+| 8 de Dezembro | 3º | Tweet | [Cliente que fica pelo preço vai embora pelo preço](<8 de Dezembro · Tweet · Cliente que fica pelo preço vai embora pelo preço/conteudo.md>) | Topo | Marca que vende | publicado |
+| 9 de Dezembro | 1º | Carrossel · Texto | [Você paga R$ 20 num café sem pensar e pede desconto numa ferramenta](<9 de Dezembro · Carrossel · Você paga R$ 20 num café sem pensar e pede desconto numa ferramenta/conteudo.md>) | Topo | Marca que vende | publicado |
+| 9 de Dezembro | 2º | Tweet | [Se o seu SaaS precisa de um vídeo de 3 minutos pra dizer o que faz](<9 de Dezembro · Tweet · Se o seu SaaS precisa de um vídeo de 3 minutos pra dizer o que faz/conteudo.md>) | Topo | Marca que vende | publicado |
+| 9 de Dezembro | 3º | Reels · Opinião (história) | [Ninguém na minha família tinha aberto uma empresa](<9 de Dezembro · Reels · Ninguém na minha família tinha aberto uma empresa/conteudo.md>) | Topo | Da farda à Skave | publicado |
 | 10 de Dezembro | 1º | Tweet | [Cada vez mais gente pergunta pra IA qual o melhor software](<10 de Dezembro · Tweet · Cada vez mais gente pergunta pra IA qual o melhor software/conteudo.md>) | Topo | Humano na era da IA | arte pronta |
 | 10 de Dezembro | 2º | Reels · Lista | [7 coisas pra revisar no site do seu SaaS antes de 2027](<10 de Dezembro · Reels · 7 coisas pra revisar no site do seu SaaS antes de 2027/conteudo.md>) | Meio | Marca que vende | rascunho |
 | 10 de Dezembro | 3º | Carrossel · Texto | [Todo mundo tá escrevendo igual](<10 de Dezembro · Carrossel · Todo mundo tá escrevendo igual/conteudo.md>) | Topo | Humano na era da IA | arte pronta |
@@ -47,6 +47,6 @@ Posts adaptados das pautas do Instagram, na pasta `LinkedIn/` desta semana. Fica
 
 | Data | Formato | Publicação | Status |
 | --- | --- | --- | --- |
-| 9 de Dezembro | Infográfico | [O que a empresa diz e o que o cliente entende](<LinkedIn/9 de Dezembro · Infográfico · O que a empresa diz e o que o cliente entende/conteudo.md>) | arte pronta |
+| 9 de Dezembro | Infográfico | [O que a empresa diz e o que o cliente entende](<LinkedIn/9 de Dezembro · Infográfico · O que a empresa diz e o que o cliente entende/conteudo.md>) | publicado |
 | 10 de Dezembro | Infográfico | [O café de R$ 20 e a ferramenta de R$ 200](<LinkedIn/10 de Dezembro · Infográfico · O café de R$ 20 e a ferramenta de R$ 200/conteudo.md>) | arte pronta |
 | 11 de Dezembro | Infográfico | [A segunda-feira do seu cliente](<LinkedIn/11 de Dezembro · Infográfico · A segunda-feira do seu cliente/conteudo.md>) | arte pronta |
