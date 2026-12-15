@@ -1,5 +1,8 @@
 # Carrosséis do Instagram no estilo dos infográficos do LinkedIn (decisão de 7 de Dezembro, 2026).
 # Cada slide: perfil, texto aprovado e um desenho próprio da pauta. Exemplos: semana de 8 a 14 de Dezembro, 2026.
+# Layout (pedido de Ritter em 15 de Dezembro, 2026): perfil e texto alinhados no topo (margens de 120 px em cima e 108 px nas laterais e embaixo)
+# e o desenho ocupando toda a área que sobra até a margem de baixo. Monte cada slide com PAGE(texto, STAGE(desenhos)),
+# com cards de flex: 1 e fontes maiores (36 a 44 px), em vez de cards pequenos centralizados. Exemplo: 15 de Dezembro, 2026.
 # Rode numa pasta de trabalho: gera dc/ (artboards do canvas) e pv/ (prévias em HTML).
 import html, os, re, json, sys
 OUT=os.getcwd()
@@ -51,7 +54,7 @@ def ROWS(*items,gap=20): return f'<div style="display: flex; gap: {gap}px; align
 def COL(*items,gap=24): return f'<div style="display: flex; flex-direction: column; gap: {gap}px">{"".join(items)}</div>'
 
 def slide_html(content, mode, title, for_dc=True):
-    inner=f'<div style="position: relative; width: 1080px; height: 1350px; overflow: hidden; background: {{{{bg}}}}; {FONT}; color: {{{{txt}}}}; display: flex; align-items: center; justify-content: center"><div style="width: 864px; display: flex; flex-direction: column; gap: 48px">{prof()}{content}</div></div>'
+    inner=f'<div style="position: relative; width: 1080px; height: 1350px; overflow: hidden; background: {{{{bg}}}}; {FONT}; color: {{{{txt}}}}; box-sizing: border-box; padding: 120px 108px 108px; display: flex"><div style="width: 864px; display: flex; flex-direction: column; gap: 44px">{prof()}{content}</div></div>'
     head='<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&amp;family=Courier+Prime:wght@400;700&amp;display=swap" rel="stylesheet">'
     if for_dc:
         inner=inner.replace('AVATAR',AVB)
@@ -90,6 +93,10 @@ class Component extends DCLogic {{
     assert '{{' not in h, re.findall(r'\{\{\w+\}\}',h)[:3]
     return f'<!doctype html><html><head><meta charset="utf-8">{head}<style>body{{margin:0}}</style></head><body>{h}</body></html>'
 
+def STAGE(*items,gap=28,just='space-between'): return f'<div style="flex: 1; min-height: 0; display: flex; flex-direction: column; gap: {gap}px; justify-content: {just}">{"".join(items)}</div>'
+def PAGE(*items,gap=44): return f'<div style="flex: 1; min-height: 0; display: flex; flex-direction: column; gap: {gap}px">{"".join(items)}</div>'
+def PHOTO(src,credit,pos='center'):
+    return f'<div style="flex: 1; min-height: 0; display: flex; flex-direction: column; gap: 12px"><div style="flex: 1; min-height: 0; border-radius: 24px; overflow: hidden; border: 2px solid {{{{line}}}}"><img src="{src}" alt="" style="width: 100%; height: 100%; object-fit: cover; object-position: {pos}; display: block"></div><span style="font-size: 18px; color: {{{{sup}}}}">{e(credit)}</span></div>'
 C={}
 # 8/12 glossário — claro
 def pair(d,x): return COL(CARD(LB('No seu site')+f'<b style="font-size: 40px; font-weight: 600; line-height: 1.2; color: {{{{txt}}}}">“{e(d)}”</b>','26px 30px',10), THOUGHT('O cliente entende',x),gap=30)

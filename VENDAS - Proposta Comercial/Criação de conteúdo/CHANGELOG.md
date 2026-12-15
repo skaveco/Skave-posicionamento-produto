@@ -2,6 +2,11 @@
 
 Registro simples das mudanças nas regras de conteúdo. A mais recente fica em cima. As regras completas estão na skill `skave-ideias-ritter`; os exemplos, em `Modelos de posts/`.
 
+## 15 de Dezembro, 2026 · Desenho ocupando o slide e fotos reais dos casos
+
+- **Layout dos carrosséis infográficos:** perfil e texto ficam alinhados no topo, e o desenho (cards, tabelas, fluxos) ocupa toda a área que sobra até a margem de baixo, com fontes maiores, em vez de cards pequenos centralizados com espaço vazio embaixo. Margens de 120 px em cima e 108 px nas laterais e embaixo. Aplicado no gerador `Modelos de posts/LinkedIn-infografico/gerar_carrossel_instagram.py` (helpers `PAGE`, `STAGE` e `PHOTO`), com o exemplo do carrossel de 15/12.
+- **Fotos reais dos casos:** quando a pauta é um caso de marca, um ou dois slides podem trazer uma foto real do caso (avião, produto, evento), só com licença livre (Wikimedia Commons) e crédito na legenda da foto, ou enviada pelo Ritter. Nunca foto gerada no lugar de foto real.
+
 ## 9 de Dezembro, 2026 · Teste de frequência e horários
 
 - Depois do [relatório de 8/11 a 8/12](<Relatórios de desempenho/8 de Novembro a 8 de Dezembro, 2026.md>), Ritter aprovou testar uma grade menor: **10 posts por semana** (5 Reels, 4 carrosséis, 1 Tweet), em vez de 21. Um post por dia em quatro datas e dois em três, de preferência com a quinta entre elas.

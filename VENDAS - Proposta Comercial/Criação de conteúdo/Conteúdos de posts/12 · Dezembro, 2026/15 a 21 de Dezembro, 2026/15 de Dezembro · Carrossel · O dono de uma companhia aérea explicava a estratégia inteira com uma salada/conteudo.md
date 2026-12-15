@@ -35,7 +35,7 @@ No seu SaaS, funcionalidade nova, segmento novo, parceria e até o post de amanh
 
 Carrossel no estilo dos infográficos do LinkedIn: sem foto, um desenho próprio por slide.
 
-- Slide 1: cartão de embarque com o destino "Tarifa baixa"
+- Slide 1: cartão de embarque com o destino "Tarifa baixa" (ou foto real de um avião da Southwest, quando houver, com crédito)
 - Slide 2: balão do marketing sugerindo a salada e um cardápio de bordo
 - Slide 3: fluxograma "A salada ajuda a gente a ser a companhia de tarifa baixa?" com "Sim: entra" e "Não: fica de fora", e o cardápio com a salada riscada
 - Slide 4: tabela com quatro decisões do SaaS e a coluna "Passa pela frase?" em aberto
