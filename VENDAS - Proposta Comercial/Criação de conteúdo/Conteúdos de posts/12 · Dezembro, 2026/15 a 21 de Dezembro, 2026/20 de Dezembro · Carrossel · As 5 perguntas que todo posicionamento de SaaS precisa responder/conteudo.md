@@ -7,10 +7,10 @@ funil: Meio
 pilar: Marca que vende
 dor: O comprador compara preço ou lista de funcionalidades porque não percebe a diferença relevante (documento 04, dores práticas)
 ordem: 1
-status: rascunho
-producao:
-template:
-modo_cor:
+status: em produção
+producao: Gerador de carrossel infográfico
+template: Carrossel infográfico
+modo_cor: claro
 link_arte:
 ---
 

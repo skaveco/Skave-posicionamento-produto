@@ -7,10 +7,10 @@ funil: Meio
 pilar: Marca que vende
 dor: Site, proposta, redes e apresentação comercial descrevem o produto de maneiras diferentes (documento 04, dores práticas)
 ordem: 1
-status: rascunho
-producao:
-template:
-modo_cor:
+status: em produção
+producao: Gerador de carrossel infográfico
+template: Carrossel infográfico
+modo_cor: escuro
 link_arte:
 ---
 

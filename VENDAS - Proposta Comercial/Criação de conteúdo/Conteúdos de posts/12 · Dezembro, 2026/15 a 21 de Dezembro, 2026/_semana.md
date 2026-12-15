@@ -6,20 +6,20 @@ Linha da semana: **casos reais e ferramentas que o dono de SaaS aplica na mesma 
 
 | Data | Horário | Formato | Publicação | Funil | Pilar | Status |
 | --- | --- | --- | --- | --- | --- | --- |
-| 15 de Dezembro | 18h30 | Carrossel · Texto | [O dono de uma companhia aérea explicava a estratégia inteira com uma salada](<15 de Dezembro · Carrossel · O dono de uma companhia aérea explicava a estratégia inteira com uma salada/conteudo.md>) | Topo | Marca que vende | em produção |
-| 16 de Dezembro | 18h30 | Reels · Falado | [Um milkshake explica por que o seu cliente compra o seu SaaS](<16 de Dezembro · Reels · Um milkshake explica por que o seu cliente compra o seu SaaS/conteudo.md>) | Topo | Marca que vende | rascunho |
-| 17 de Dezembro | 12h | Carrossel · Lista | [A pergunta que a Superhuman fez pros usuários pra descobrir pra quem vender](<17 de Dezembro · Carrossel · A pergunta que a Superhuman fez pros usuários pra descobrir pra quem vender/conteudo.md>) | Meio | Marca que vende | rascunho |
-| 17 de Dezembro | 18h30 | Reels · React | [Como o Steve Jobs apresentou o iPhone serve pro seu SaaS](<17 de Dezembro · Reels · Como o Steve Jobs apresentou o iPhone serve pro seu SaaS/conteudo.md>) | Topo | Marca que vende | rascunho |
-| 18 de Dezembro | 12h | Tweet | [O concorrente que mais tira cliente do seu SaaS se chama planilha](<18 de Dezembro · Tweet · O concorrente que mais tira cliente do seu SaaS se chama planilha/conteudo.md>) | Topo | Marca que vende | rascunho |
-| 18 de Dezembro | 18h30 | Carrossel · Texto | [A Salesforce fez um protesto contra o próprio mercado](<18 de Dezembro · Carrossel · A Salesforce fez um protesto contra o próprio mercado/conteudo.md>) | Topo | Marca que vende | rascunho |
-| 19 de Dezembro | 18h30 | Reels · Falado | [Depoimento que vende sai de 3 perguntas](<19 de Dezembro · Reels · Depoimento que vende sai de 3 perguntas/conteudo.md>) | Meio | Marca que vende | rascunho |
-| 20 de Dezembro | 18h30 | Carrossel · Lista | [As 5 perguntas que todo posicionamento de SaaS precisa responder](<20 de Dezembro · Carrossel · As 5 perguntas que todo posicionamento de SaaS precisa responder/conteudo.md>) | Meio | Marca que vende | rascunho |
-| 21 de Dezembro | 18h30 | Reels · Falado | [A Slack nasceu como ferramenta interna de um jogo que não deu certo](<21 de Dezembro · Reels · A Slack nasceu como ferramenta interna de um jogo que não deu certo/conteudo.md>) | Topo | Vida de fundador de SaaS | rascunho |
+| 15 de Dezembro | 18h30 | Carrossel · Texto | [O dono de uma companhia aérea explicava a estratégia inteira com uma salada](<15 de Dezembro · Carrossel · O dono de uma companhia aérea explicava a estratégia inteira com uma salada/conteudo.md>) | Topo | Marca que vende | arte pronta |
+| 16 de Dezembro | 18h30 | Reels · Falado | [Um milkshake explica por que o seu cliente compra o seu SaaS](<16 de Dezembro · Reels · Um milkshake explica por que o seu cliente compra o seu SaaS/conteudo.md>) | Topo | Marca que vende | aprovado |
+| 17 de Dezembro | 12h | Carrossel · Lista | [A pergunta que a Superhuman fez pros usuários pra descobrir pra quem vender](<17 de Dezembro · Carrossel · A pergunta que a Superhuman fez pros usuários pra descobrir pra quem vender/conteudo.md>) | Meio | Marca que vende | em produção |
+| 17 de Dezembro | 18h30 | Reels · React | [Como o Steve Jobs apresentou o iPhone serve pro seu SaaS](<17 de Dezembro · Reels · Como o Steve Jobs apresentou o iPhone serve pro seu SaaS/conteudo.md>) | Topo | Marca que vende | aprovado |
+| 18 de Dezembro | 12h | Tweet | [O concorrente que mais tira cliente do seu SaaS se chama planilha](<18 de Dezembro · Tweet · O concorrente que mais tira cliente do seu SaaS se chama planilha/conteudo.md>) | Topo | Marca que vende | em produção |
+| 18 de Dezembro | 18h30 | Carrossel · Texto | [A Salesforce fez um protesto contra o próprio mercado](<18 de Dezembro · Carrossel · A Salesforce fez um protesto contra o próprio mercado/conteudo.md>) | Topo | Marca que vende | em produção |
+| 19 de Dezembro | 18h30 | Reels · Falado | [Depoimento que vende sai de 3 perguntas](<19 de Dezembro · Reels · Depoimento que vende sai de 3 perguntas/conteudo.md>) | Meio | Marca que vende | aprovado |
+| 20 de Dezembro | 18h30 | Carrossel · Lista | [As 5 perguntas que todo posicionamento de SaaS precisa responder](<20 de Dezembro · Carrossel · As 5 perguntas que todo posicionamento de SaaS precisa responder/conteudo.md>) | Meio | Marca que vende | em produção |
+| 21 de Dezembro | 18h30 | Reels · Falado | [A Slack nasceu como ferramenta interna de um jogo que não deu certo](<21 de Dezembro · Reels · A Slack nasceu como ferramenta interna de um jogo que não deu certo/conteudo.md>) | Topo | Vida de fundador de SaaS | aprovado |
 
 ## Pendências
 
 - **Fontes a conferir:** os casos (Southwest, milkshake, Superhuman, iPhone, Salesforce e Slack) foram escritos de memória porque o ambiente da sessão não abre as fontes. Cada `conteudo.md` traz a fonte para conferir antes de aprovar.
-- **Carrossel de 15/12:** arte gerada em modo escuro, na pasta `arte/`, esperando a aprovação do texto e da arte para publicar às 18h30.
+- **Carrossel de 15/12:** aprovado com capa de foto real da Southwest. Textos da semana aprovados por Ritter em 15 de Dezembro, 2026, depois da reescrita mais fluida. Arte dos carrosséis de 17, 18, 20 e do Tweet de 18 gerada no novo layout e esperando aprovação.
 - **Reels de 17/12 (iPhone):** baixar o trecho da apresentação de 2007 para a tela dividida.
 - **Carrossel de 20/12:** conferir os nomes das 5 perguntas no *Obviously Awesome*.
 - **Pauta guardada:** o roxo do Nubank ficou no banco de temas (`12-banco-de-temas.md`) para outra semana.

@@ -7,7 +7,7 @@ funil: Topo
 pilar: Marca que vende
 dor: As decisões de comunicação e de produto dependem do fundador, porque a empresa não tem um critério claro (documento 04)
 ordem: 1
-status: em produção
+status: arte pronta
 producao: Gerador de carrossel infográfico
 template: Carrossel infográfico
 modo_cor: escuro
@@ -35,7 +35,7 @@ No seu SaaS a funcionalidade nova, o segmento novo, a parceria e até o post de 
 
 Carrossel no estilo dos infográficos do LinkedIn: sem foto, um desenho próprio por slide.
 
-- Slide 1: foto real de um Boeing 737 da Southwest entre nuvens (`fotos/southwest-737-N454WN.jpg`), sem crédito na arte (o crédito vai na legenda)
+- Slide 1: foto real de um Boeing 737 da Southwest entre nuvens (`fotos/southwest-737-N454WN.jpg`), sem crédito
 - Slide 2: balão do marketing sugerindo a salada e um cardápio de bordo
 - Slide 3: fluxograma "A salada ajuda a gente a ser a companhia de tarifa baixa?" com "Sim: entra" e "Não: fica de fora", e o cardápio com a salada riscada
 - Slide 4: tabela com quatro decisões do SaaS e a coluna "Passa pela frase?" em aberto
@@ -45,15 +45,13 @@ Carrossel no estilo dos infográficos do LinkedIn: sem foto, um desenho próprio
 
 Essa história tá no livro *Ideias que colam*, do Chip e do Dan Heath, e o que eu acho genial é que a frase da Southwest não foi feita pra ficar bonita na parede, ela foi feita pra ser usada numa decisão qualquer de terça-feira. Se a sua empresa ainda não tem essa frase é por ela que o posicionamento começa. Me segue que essa semana eu trago mais histórias de marca pra aplicar no seu SaaS.
 
-Foto da capa: Acroterion, Wikimedia Commons (CC BY-SA 4.0)
-
 ## Notas de produção
 
 Carrossel de texto, modo escuro (14/12 foi claro). Post extra de hoje, 18h30, fora da grade de 10. CTA principal: salvar. Convite para seguir na legenda. A salada é um exemplo que o Kelleher usava pra explicar a estratégia, por isso o texto diz "explicava com um exemplo" e não conta como um fato que aconteceu num voo.
 
 ## Base e dependências
 
-Foto da capa: "Southwest Boeing 737-700 N454WN BWI MD1", de Acroterion, Wikimedia Commons, licença CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Southwest_Boeing_737-700_N454WN_BWI_MD1.jpg). O crédito fica no fim da legenda, a pedido do Ritter (15 de Dezembro, 2026), sem texto em cima da foto.
+Foto da capa: "Southwest Boeing 737-700 N454WN BWI MD1", de Acroterion, Wikimedia Commons, licença CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Southwest_Boeing_737-700_N454WN_BWI_MD1.jpg). Ritter pediu para não publicar o crédito (15 de Dezembro, 2026). A licença CC BY-SA pede atribuição, então o registro da fonte fica aqui.
 
 
 *Ideias que colam* (*Made to Stick*), Chip e Dan Heath, capítulo 1 (o exemplo da salada de frango e a frase "THE low-fare airline").
