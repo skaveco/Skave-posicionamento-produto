@@ -41,7 +41,7 @@ Eu abro os dois lado a lado e se o site promete uma coisa e a proposta destaca o
 
 Carrossel no estilo dos infográficos do LinkedIn: sem foto, um desenho próprio por slide.
 
-- Slide 1: proposta em PDF com quatro marcações numeradas em círculo
+- Slide 1: só o texto, centralizado (pedido do Ritter em 15 de Dezembro, 2026: capas só com texto)
 - Slide 2: primeira página da proposta com "Fundada em 2015..." riscado e, ao lado, um balão com a frase do cliente
 - Slide 3: linha do tempo da proposta com as páginas "Preço" e "O que muda pra você", e uma seta trocando a ordem
 - Slide 4: site e proposta lado a lado, com frases diferentes em destaque

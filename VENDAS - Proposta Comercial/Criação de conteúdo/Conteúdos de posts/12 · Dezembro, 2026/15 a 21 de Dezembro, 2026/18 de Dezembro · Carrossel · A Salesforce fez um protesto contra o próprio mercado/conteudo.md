@@ -35,7 +35,7 @@ Quando você escolhe contra o que a sua empresa está fica muito mais claro o qu
 
 Carrossel no estilo dos infográficos do LinkedIn: sem foto, um desenho próprio por slide.
 
-- Slide 1: placa de protesto com "software" riscado
+- Slide 1: só o texto, centralizado (pedido do Ritter em 15 de Dezembro, 2026: capas só com texto)
 - Slide 2: tabela "Software tradicional × Salesforce" (instalação, tempo pra funcionar, onde roda), sem números
 - Slide 3: três placas de protesto lado a lado
 - Slide 4: três cartões com inimigos possíveis do seu SaaS (planilha, implantação de meses, contrato que prende)

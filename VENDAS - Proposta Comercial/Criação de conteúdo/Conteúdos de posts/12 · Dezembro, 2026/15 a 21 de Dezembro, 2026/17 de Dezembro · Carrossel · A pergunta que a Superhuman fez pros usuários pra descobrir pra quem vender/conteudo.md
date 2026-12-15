@@ -44,7 +44,7 @@ Tentar agradar quem não sentiria falta é o jeito mais rápido de virar um prod
 
 Carrossel no estilo dos infográficos do LinkedIn: sem foto, um desenho próprio por slide.
 
-- Slide 1: cartão de pesquisa com a pergunta e três opções de resposta
+- Slide 1: só o texto, centralizado (pedido do Ritter em 15 de Dezembro, 2026: capas só com texto)
 - Slide 2: as três opções como botões, sem números
 - Slide 3: três grupos de pessoas, o "muito decepcionado" destacado, e um balão com as palavras do cliente indo para a página do site
 - Slide 4: lista com as quatro etapas, as duas últimas marcadas

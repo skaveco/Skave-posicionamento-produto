@@ -44,7 +44,7 @@ A categoria é o atalho que faz o cliente entender o resto, e se ela tá errada 
 
 Carrossel no estilo dos infográficos do LinkedIn: sem foto, um desenho próprio por slide. Exemplo fictício usado nos desenhos: um SaaS de agenda para clínicas.
 
-- Slide 1: só o texto
+- Slide 1: só o texto, centralizado (pedido do Ritter em 15 de Dezembro, 2026: capas só com texto)
 - Slide 2: duas fichas numeradas; na 1, três ícones de alternativas (planilha, outro sistema, pessoa), e na 2 uma tabela "Alternativa × O que você tem"
 - Slide 3: seta de "diferença" para "ganho" (ex.: "lembrete automático" → "menos paciente faltando") e um alvo com o grupo pequeno no centro (ex.: "clínicas com mais de 3 profissionais")
 - Slide 4: prateleira com três etiquetas de categoria ("Software de gestão", "Agenda online", "CRM"), uma marcada
