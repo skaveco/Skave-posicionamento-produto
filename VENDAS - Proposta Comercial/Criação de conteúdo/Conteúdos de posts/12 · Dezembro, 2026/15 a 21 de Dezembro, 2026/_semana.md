@@ -7,7 +7,7 @@ Linha da semana: **casos reais e ferramentas que o dono de SaaS aplica na mesma 
 | Data | Horário | Formato | Publicação | Funil | Pilar | Status |
 | --- | --- | --- | --- | --- | --- | --- |
 | 15 de Dezembro | 18h30 | Carrossel · Texto | [O dono de uma companhia aérea explicava a estratégia inteira com uma salada](<15 de Dezembro · Carrossel · O dono de uma companhia aérea explicava a estratégia inteira com uma salada/conteudo.md>) | Topo | Marca que vende | arte pronta |
-| 16 de Dezembro | 18h30 | Reels · Falado | [Um milkshake explica por que o seu cliente compra o seu SaaS](<16 de Dezembro · Reels · Um milkshake explica por que o seu cliente compra o seu SaaS/conteudo.md>) | Topo | Marca que vende | aprovado |
+| 16 de Dezembro | 18h30 | Reels · Falado | [Um milkshake explica por que o seu cliente compra o seu SaaS](<16 de Dezembro · Reels · Um milkshake explica por que o seu cliente compra o seu SaaS/conteudo.md>) | Topo | Marca que vende | rascunho |
 | 17 de Dezembro | 12h | Carrossel · Lista | [A pergunta que a Superhuman fez pros usuários pra descobrir pra quem vender](<17 de Dezembro · Carrossel · A pergunta que a Superhuman fez pros usuários pra descobrir pra quem vender/conteudo.md>) | Meio | Marca que vende | em produção |
 | 17 de Dezembro | 18h30 | Reels · React | [Como o Steve Jobs apresentou o iPhone serve pro seu SaaS](<17 de Dezembro · Reels · Como o Steve Jobs apresentou o iPhone serve pro seu SaaS/conteudo.md>) | Topo | Marca que vende | aprovado |
 | 18 de Dezembro | 12h | Tweet | [O concorrente que mais tira cliente do seu SaaS se chama planilha](<18 de Dezembro · Tweet · O concorrente que mais tira cliente do seu SaaS se chama planilha/conteudo.md>) | Topo | Marca que vende | em produção |
