@@ -37,8 +37,8 @@ Carrossel no estilo dos infográficos do LinkedIn: sem foto, um desenho próprio
 
 - Slide 1: modelo Capa do brand kit (selo BRANDING, avatar, "Posicione-se ou será posicionado", título de 80 px, nome e seta), sem o emoji 👉 (pedido do Ritter em 15 de Dezembro, 2026)
 - Slide 2: tabela "Software tradicional × Salesforce" (instalação, tempo pra funcionar, onde roda), sem números
-- Slide 3: três placas de protesto lado a lado
-- Slide 4: três cartões com inimigos possíveis do seu SaaS (planilha, implantação de meses, contrato que prende)
+- Slide 3: uma placa de protesto com "SOFTWARE" riscado
+- Slide 4: texto em destaque e a lista dos inimigos possíveis (planilha, implantação de meses, contrato que prende), sem caixas
 - Slide 5: placa em branco "Contra ______"
 
 ## Legenda

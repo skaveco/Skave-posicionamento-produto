@@ -2,6 +2,10 @@
 
 Registro simples das mudanças nas regras de conteúdo. A mais recente fica em cima. As regras completas estão na skill `skave-ideias-ritter`; os exemplos, em `Modelos de posts/`.
 
+## 15 de Dezembro, 2026 · Regras de UI nos carrosséis
+
+- Ritter achou os slides de 17 a 22/12 apertados e com o desenho esticado: "nem todo card precisa preencher aquele espaço". A regra de encher o slide até a margem de baixo saiu. Agora vale escala tipográfica fixa, grade de 8 px, conteúdo no centro ótico, elementos no tamanho do conteúdo e composições variadas dentro do carrossel (só texto, texto com elemento, elemento em destaque). Os slides 2 a 5 dos carrosséis de 17, 18, 20 e 22/12 foram refeitos assim (`exemplo_17-22-12_ui.py`), nas pastas e no canvas.
+
 ## 15 de Dezembro, 2026 · Calendário mostra gravação e formato
 
 - A pedido de Ritter, o calendário deixa de mostrar a dor e passa a mostrar a sugestão de gravação e formato de cada post. No card aparece o resumo (por exemplo, "Falado · Tela dividida"); no detalhe, o texto completo. O script `sync_calendario.py` tira isso do `**Formato viral:**` das `## Notas de produção` e da seção `## Vídeo de fundo` nos Reels, e da primeira frase das notas nos outros formatos. Por isso, todo Reels precisa trazer nas notas o `**Formato viral:**` com o jeito de gravar (selfie, tela dividida, cortes, cenário). A dor continua no `conteudo.md`.

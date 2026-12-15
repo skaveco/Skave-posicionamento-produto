@@ -45,9 +45,9 @@ Tentar agradar quem não sentiria falta é o jeito mais rápido de virar um prod
 Carrossel no estilo dos infográficos do LinkedIn: sem foto, um desenho próprio por slide.
 
 - Slide 1: modelo Capa do brand kit (selo BRANDING, avatar, "Posicione-se ou será posicionado", título de 80 px, nome e seta), sem o emoji 👉 (pedido do Ritter em 15 de Dezembro, 2026)
-- Slide 2: as três opções como botões, sem números
-- Slide 3: três grupos de pessoas, o "muito decepcionado" destacado, e um balão com as palavras do cliente indo para a página do site
-- Slide 4: lista com as quatro etapas, as duas últimas marcadas
+- Slide 2: só tipografia, a pergunta em destaque e as três respostas como a lista da pesquisa
+- Slide 3: três grupos de pessoas, o "muito decepcionado" destacado
+- Slide 4: tabela "Resposta × O que fazer"
 - Slide 5: checklist das quatro etapas para salvar
 
 ## Legenda
