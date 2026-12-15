@@ -90,7 +90,7 @@ link_arte:
 
 ### Sincronize o calendário
 
-O [Calendário de conteúdos](https://claude.ai/artifact/T3DQXBTVPCYaDKvso5y7xJ) mostra os posts por dia e status. Ele não lê as pastas: os dados ficam no banco do artifact (coleção `posts`) e são atualizados por esta skill e pelas skills de produção. Os `conteudo.md` continuam sendo a fonte oficial; o calendário é só visualização.
+O [Calendário de conteúdos](https://claude.ai/artifact/T3DQXBTVPCYaDKvso5y7xJ) mostra os posts por dia e status. No lugar da dor, ele mostra a sugestão de gravação e formato (pedido de Ritter em 15 de Dezembro, 2026), que o script tira do `**Formato viral:**` das `## Notas de produção` e da seção `## Vídeo de fundo` nos Reels, e da primeira frase das notas nos outros formatos: escreva ali, em todo Reels, como gravar (selfie, tela dividida, cortes, cenário, objeto na mão). Ele não lê as pastas: os dados ficam no banco do artifact (coleção `posts`) e são atualizados por esta skill e pelas skills de produção. Os `conteudo.md` continuam sendo a fonte oficial; o calendário é só visualização.
 
 **Sempre que criar, editar, mudar o status ou apagar uma publicação, sincronize no fim da etapa** (uma vez por lote, não a cada arquivo):
 

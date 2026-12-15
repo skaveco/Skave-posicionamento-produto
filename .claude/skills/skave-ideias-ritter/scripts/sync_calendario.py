@@ -20,7 +20,7 @@ import unicodedata
 MESES = {m: i for i, m in enumerate(
     ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho",
      "agosto", "setembro", "outubro", "novembro", "dezembro"], 1)}
-CAMPOS = ["titulo", "data", "rede", "formato", "funil", "pilar", "dor", "status",
+CAMPOS = ["titulo", "data", "rede", "formato", "tipo_reels", "funil", "pilar", "dor", "status",
           "producao", "template", "modo_cor", "link_arte", "ordem"]
 
 
@@ -32,7 +32,7 @@ def slug(s, n=48):
     s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().lower()
     s = re.sub(r"[^a-z0-9]+", "-", s).strip("-")
     if len(s) > n:
-        s = s[:n + 1].rsplit("-", 1)[0]
+        s = s[:n + 1].rsplit("-", maxsplit=1)[0]
     return s or "post"
 
 
@@ -44,6 +44,42 @@ def data_iso(texto):
     if not mes:
         raise ValueError(f"mês desconhecido: {m.group(2)!r}")
     return f"{int(m.group(3)):04d}-{mes:02d}-{int(m.group(1)):02d}"
+
+
+def _limpo(t):
+    t = re.sub(r"\*\*|\*|`", "", t)
+    return re.sub(r"\s+", " ", t).strip()
+
+
+def gravacao(corpo, meta):
+    """Sugestão de gravação e formato, mostrada no calendário no lugar da dor."""
+    notas = re.search(r"^## Notas de produção\s*\n(.*?)(?=^## |\Z)", corpo, re.S | re.M)
+    notas = notas.group(1) if notas else ""
+    fundo = re.search(r"^## Vídeo de fundo\s*\n(.*?)(?=^## |\Z)", corpo, re.S | re.M)
+    fundo = _limpo(fundo.group(1)) if fundo else ""
+    formato = nfc(meta.get("formato", ""))
+    tipo = nfc(meta.get("tipo_reels", ""))
+    partes, curto = [], ""
+    m = re.search(r"\*\*Formato viral:?\s*(.*?)\*\*:?\s*(.*?)(?=CTA principal|\n\n|\Z)", notas, re.S)
+    if m:
+        viral = _limpo((m.group(1) + " " + m.group(2)).strip(" .:"))
+        viral = viral[0].upper() + viral[1:] if viral else ""
+        if viral:
+            partes.append(viral.rstrip(".") + ".")
+            curto = re.split(r"[,(]| com | e ", viral, maxsplit=1)[0].strip()
+    elif notas.strip():
+        primeiro = _limpo(re.split(r"\n\s*\n", notas.strip(), maxsplit=1)[0])
+        primeiro = re.split(r"CTA principal", primeiro, maxsplit=1)[0].strip()
+        if primeiro:
+            partes.append(primeiro.rstrip(".") + ".")
+            curto = re.sub(r"^Formato:\s*", "", re.split(r"[.,(]", primeiro, maxsplit=1)[0]).strip()
+    if fundo:
+        partes.append("Vídeo de fundo: " + fundo)
+    if formato == "Reels" and tipo:
+        curto = f"{tipo} · {curto}" if curto and curto.lower() != tipo.lower() else tipo
+    if len(curto) > 60:
+        curto = curto[:57].rsplit(" ", maxsplit=1)[0] + "…"
+    return " ".join(partes), curto
 
 
 def ler(md, raiz):
@@ -66,6 +102,7 @@ def ler(md, raiz):
     doc["legenda"] = legenda.group(1).strip() if legenda else ""
     tela = re.search(r"^## Texto na tela\s*\n(.*?)(?=^## |\Z)", corpo, re.S | re.M)
     doc["texto_tela"] = "\n".join(l.strip() for l in tela.group(1).splitlines() if l.strip().startswith("- ")) if tela else ""
+    doc["gravacao"], doc["formato_curto"] = gravacao(corpo, meta)
     pasta = md.parent
     arte = pasta / "arte"
     doc["artes"] = len(list(arte.glob("*.png"))) + len(list(arte.glob("*.pdf"))) if arte.is_dir() else 0

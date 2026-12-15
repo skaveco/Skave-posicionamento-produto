@@ -2,6 +2,10 @@
 
 Registro simples das mudanças nas regras de conteúdo. A mais recente fica em cima. As regras completas estão na skill `skave-ideias-ritter`; os exemplos, em `Modelos de posts/`.
 
+## 15 de Dezembro, 2026 · Calendário mostra gravação e formato
+
+- A pedido de Ritter, o calendário deixa de mostrar a dor e passa a mostrar a sugestão de gravação e formato de cada post. No card aparece o resumo (por exemplo, "Falado · Tela dividida"); no detalhe, o texto completo. O script `sync_calendario.py` tira isso do `**Formato viral:**` das `## Notas de produção` e da seção `## Vídeo de fundo` nos Reels, e da primeira frase das notas nos outros formatos. Por isso, todo Reels precisa trazer nas notas o `**Formato viral:**` com o jeito de gravar (selfie, tela dividida, cortes, cenário). A dor continua no `conteudo.md`.
+
 ## 15 de Dezembro, 2026 · Texto mais fluido
 
 - Ritter pediu menos pontos e vírgulas em todas as copys: o texto tem que soar como se ele mesmo estivesse digitando, com as orações ligadas por "e", "mas", "porque" e "então". Os 11 posts de 15 a 22 de Dezembro foram reescritos assim, e o padrão está em `Linguagem-do-Ritter.md`.
