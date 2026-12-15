@@ -7,7 +7,7 @@ funil: Topo
 pilar: Marca que vende
 dor: É difícil explicar o valor do software em poucas palavras (documento 04, dores práticas)
 ordem: 2
-status: arte pronta
+status: publicado
 producao: Claude Design
 template: Carrossel infográfico (padrão do Tweet, desenho por slide, sem foto)
 modo_cor: Escuro

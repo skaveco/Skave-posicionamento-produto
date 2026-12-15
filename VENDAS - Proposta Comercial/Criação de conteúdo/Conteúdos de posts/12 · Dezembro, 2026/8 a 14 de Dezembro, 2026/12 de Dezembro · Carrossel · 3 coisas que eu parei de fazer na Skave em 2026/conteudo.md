@@ -7,7 +7,7 @@ funil: Topo
 pilar: Anti-manada e disciplina
 dor: Nenhuma: post de visão, rotina e valores (exceção do documento 09)
 ordem: 1
-status: rascunho
+status: publicado
 producao:
 template:
 modo_cor:

@@ -1,0 +1,56 @@
+---
+titulo: A Salesforce fez um protesto contra o próprio mercado
+data: 18 de Dezembro, 2026
+rede: Instagram
+formato: Carrossel
+funil: Topo
+pilar: Marca que vende
+dor: O comprador compara preço ou lista de funcionalidades porque não percebe a diferença relevante (documento 04, dores práticas)
+ordem: 2
+status: rascunho
+producao:
+template:
+modo_cor:
+link_arte:
+---
+
+## Texto publicável
+
+### Slide 1
+**Título:** A Salesforce fez um protesto contra o próprio mercado. E foi assim que todo mundo entendeu o que ela vendia 👉
+
+### Slide 2
+Quando a Salesforce começou, em 1999, software de empresa era instalado nos computadores do cliente, demorava meses pra funcionar e custava caro pra manter. A Salesforce vendia pela internet.
+
+### Slide 3
+Em vez de explicar isso numa lista de vantagens, eles escolheram contra o que estavam: um logo com a palavra "software" riscada e a frase "No Software". Chegaram a fazer um protesto com cartazes na porta do evento de um concorrente.
+
+### Slide 4
+Escolher contra o que a sua empresa está deixa claro o que ela é. No seu SaaS, pode ser a planilha, o sistema que leva meses pra implantar ou o contrato que prende o cliente.
+
+### Slide 5
+**Título:** Contra o que o seu SaaS está? Escreve em uma frase. Salva pra lembrar.
+
+## Visual
+
+Carrossel no estilo dos infográficos do LinkedIn: sem foto, um desenho próprio por slide.
+
+- Slide 1: placa de protesto com "software" riscado
+- Slide 2: tabela "Software tradicional × Salesforce" (instalação, tempo pra funcionar, onde roda), sem números
+- Slide 3: três placas de protesto lado a lado
+- Slide 4: três cartões com inimigos possíveis do seu SaaS (planilha, implantação de meses, contrato que prende)
+- Slide 5: placa em branco "Contra ______"
+
+## Legenda
+
+O Marc Benioff conta essa história no livro *Behind the Cloud*. O protesto era meio teatro, e funcionou porque deixou claro em segundos o que a Salesforce era. Quando você diz contra o que está, o cliente que tem raiva daquilo se reconhece na hora. Me segue, que essa semana tem mais histórias de marca pra aplicar no seu SaaS.
+
+## Notas de produção
+
+Carrossel de texto, modo escuro. CTA principal: salvar. Convite para seguir na legenda.
+
+## Base e dependências
+
+*Behind the Cloud*, Marc Benioff (campanha "No Software" e o protesto no evento da Siebel).
+
+**Fonte a conferir.** O ambiente onde estas pautas foram escritas não abre a fonte original, então o caso foi escrito de memória. Antes de aprovar, conferir na fonte indicada os detalhes do caso. Se algum não bater, ajustar o texto ou trocar a pauta.

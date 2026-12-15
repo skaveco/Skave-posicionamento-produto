@@ -1,0 +1,65 @@
+---
+titulo: A pergunta que a Superhuman fez pros usuários pra descobrir pra quem vender
+data: 17 de Dezembro, 2026
+rede: Instagram
+formato: Carrossel
+funil: Meio
+pilar: Marca que vende
+dor: O SaaS tenta falar com todo mundo e não sabe qual cliente valoriza mais o produto (documento 04)
+ordem: 1
+status: rascunho
+producao:
+template:
+modo_cor:
+link_arte:
+---
+
+## Texto publicável
+
+### Slide 1
+**Título:** A pergunta que a Superhuman fez pros usuários pra descobrir pra quem vender 👉
+
+### Slide 2
+**A pergunta:** "Como você se sentiria se não pudesse mais usar o produto?"
+As respostas eram três: muito decepcionado, um pouco decepcionado ou nada decepcionado.
+
+### Slide 3
+**1. Separa quem respondeu "muito decepcionado".**
+Esse é o grupo que mais valoriza o seu SaaS. Olha o cargo, o tamanho da empresa e o momento em que eles estão.
+
+**2. Pergunta pra eles qual é o maior ganho.**
+As palavras que eles usarem são as que vão pro seu site.
+
+### Slide 4
+**3. Olha pro "um pouco decepcionado".**
+Pergunta o que falta pra eles. O que for parecido com o ganho do primeiro grupo vale construir.
+
+**4. Ignora o "nada decepcionado".**
+Tentar agradar quem não sentiria falta é o jeito mais rápido de virar um produto genérico.
+
+### Slide 5
+**Título:** Faz essa pergunta pros seus clientes essa semana. Salva pra não esquecer as quatro etapas.
+
+## Visual
+
+Carrossel no estilo dos infográficos do LinkedIn: sem foto, um desenho próprio por slide.
+
+- Slide 1: cartão de pesquisa com a pergunta e três opções de resposta
+- Slide 2: as três opções como botões, sem números
+- Slide 3: três grupos de pessoas, o "muito decepcionado" destacado, e um balão com as palavras do cliente indo para a página do site
+- Slide 4: lista com as quatro etapas, as duas últimas marcadas
+- Slide 5: checklist das quatro etapas para salvar
+
+## Legenda
+
+Quem conta esse método é o Rahul Vohra, fundador da Superhuman, um aplicativo de e-mail. A pergunta é do Sean Ellis, que usa como régua: se uns 40% dos usuários respondem "muito decepcionado", o produto encontrou o seu público. O que eu mais gosto é que ela responde pra quem vender e com que palavras ao mesmo tempo. Me segue, que eu trago mais ferramentas assim pro seu SaaS.
+
+## Notas de produção
+
+Carrossel de lista, modo claro. CTA principal: salvar. Convite para seguir na legenda. A régua dos 40% aparece só na legenda, com o nome de quem criou.
+
+## Base e dependências
+
+Artigo do Rahul Vohra na First Round Review ("How Superhuman Built an Engine to Find Product/Market Fit") e a régua de 40% do Sean Ellis.
+
+**Fonte a conferir.** O ambiente onde estas pautas foram escritas não abre a fonte original, então o caso foi escrito de memória. Antes de aprovar, conferir na fonte indicada os detalhes do caso. Se algum não bater, ajustar o texto ou trocar a pauta.

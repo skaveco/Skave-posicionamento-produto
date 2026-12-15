@@ -1,0 +1,60 @@
+---
+titulo: Como eu leio a proposta comercial de um SaaS em 10 minutos
+data: 22 de Dezembro, 2026
+rede: Instagram
+formato: Carrossel
+funil: Meio
+pilar: Marca que vende
+dor: Site, proposta, redes e apresentação comercial descrevem o produto de maneiras diferentes (documento 04, dores práticas)
+ordem: 1
+status: rascunho
+producao:
+template:
+modo_cor:
+link_arte:
+---
+
+## Texto publicável
+
+### Slide 1
+**Título:** Como eu leio a proposta comercial de um SaaS em 10 minutos, e as 4 marcações que quase sempre aparecem 👉
+
+### Slide 2
+**1. A primeira página fala de quem?**
+Se ela começa com "a nossa empresa foi fundada em...", o cliente já desligou. A primeira página é dele, com o problema dele.
+
+**2. O problema tá escrito com as palavras do cliente?**
+Eu procuro a frase que o cliente disse na reunião. Se a proposta usa outras palavras, ele não se reconhece.
+
+### Slide 3
+**3. O preço aparece antes ou depois do valor?**
+Quando o preço vem antes de o cliente entender o que muda pra ele, ele passa o resto da proposta procurando desconto.
+
+### Slide 4
+**4. A proposta diz o mesmo que o seu site?**
+Eu abro os dois lado a lado. Se o site promete uma coisa e a proposta destaca outra, o cliente fica sem saber qual é a verdadeira.
+
+### Slide 5
+**Título:** Pega a última proposta que você mandou e faz essas quatro marcações hoje. Salva pra usar na próxima.
+
+## Visual
+
+Carrossel no estilo dos infográficos do LinkedIn: sem foto, um desenho próprio por slide.
+
+- Slide 1: proposta em PDF com quatro marcações numeradas em círculo
+- Slide 2: primeira página da proposta com "Fundada em 2015..." riscado e, ao lado, um balão com a frase do cliente
+- Slide 3: linha do tempo da proposta com as páginas "Preço" e "O que muda pra você", e uma seta trocando a ordem
+- Slide 4: site e proposta lado a lado, com frases diferentes em destaque
+- Slide 5: checklist das quatro marcações
+
+## Legenda
+
+A proposta é o único material que o cliente lê com calma, muitas vezes junto com o sócio, e é justamente o que menos recebe atenção. Me segue, que eu mostro mais do que eu olho quando analiso a comunicação de um SaaS.
+
+## Notas de produção
+
+Carrossel de lista, modo escuro (alternância por dia). Bastidor do método. CTA principal: salvar. Convite para seguir na legenda.
+
+## Base e dependências
+
+**Depende de Ritter:** confirmar que essas quatro marcações são o que ele olha numa proposta, e trocar ou acrescentar o que faltar. Os itens partem dos pilares Clareza e Consistência do método (documento 07). Sem números.

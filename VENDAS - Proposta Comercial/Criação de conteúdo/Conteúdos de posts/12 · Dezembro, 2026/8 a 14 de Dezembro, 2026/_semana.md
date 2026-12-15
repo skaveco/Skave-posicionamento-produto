@@ -10,21 +10,21 @@ Tema da semana: **o que o seu cliente entende quando você explica a sua empresa
 | 9 de Dezembro | 1º | Carrossel · Texto | [Você paga R$ 20 num café sem pensar e pede desconto numa ferramenta](<9 de Dezembro · Carrossel · Você paga R$ 20 num café sem pensar e pede desconto numa ferramenta/conteudo.md>) | Topo | Marca que vende | publicado |
 | 9 de Dezembro | 2º | Tweet | [Se o seu SaaS precisa de um vídeo de 3 minutos pra dizer o que faz](<9 de Dezembro · Tweet · Se o seu SaaS precisa de um vídeo de 3 minutos pra dizer o que faz/conteudo.md>) | Topo | Marca que vende | publicado |
 | 9 de Dezembro | 3º | Reels · Opinião (história) | [Ninguém na minha família tinha aberto uma empresa](<9 de Dezembro · Reels · Ninguém na minha família tinha aberto uma empresa/conteudo.md>) | Topo | Da farda à Skave | publicado |
-| 10 de Dezembro | 1º | Tweet | [Cada vez mais gente pergunta pra IA qual o melhor software](<10 de Dezembro · Tweet · Cada vez mais gente pergunta pra IA qual o melhor software/conteudo.md>) | Topo | Humano na era da IA | arte pronta |
-| 10 de Dezembro | 2º | Reels · Lista | [7 coisas pra revisar no site do seu SaaS antes de 2027](<10 de Dezembro · Reels · 7 coisas pra revisar no site do seu SaaS antes de 2027/conteudo.md>) | Meio | Marca que vende | rascunho |
-| 10 de Dezembro | 3º | Carrossel · Texto | [Todo mundo tá escrevendo igual](<10 de Dezembro · Carrossel · Todo mundo tá escrevendo igual/conteudo.md>) | Topo | Humano na era da IA | arte pronta |
-| 11 de Dezembro | 1º | Reels · Opinião | [Nome em inglês não deixa o seu SaaS maior](<11 de Dezembro · Reels · Nome em inglês não deixa o seu SaaS maior/conteudo.md>) | Topo | Marca que vende | rascunho |
-| 11 de Dezembro | 2º | Carrossel · Notas | [Dei nota pras frases que toda empresa coloca na bio do Instagram](<11 de Dezembro · Carrossel · Dei nota pras frases que toda empresa coloca na bio do Instagram/conteudo.md>) | Topo | Marca que vende | arte pronta |
-| 11 de Dezembro | 3º | Tweet | [Em dezembro todo mundo planeja o que vai fazer em 2027](<11 de Dezembro · Tweet · Em dezembro todo mundo planeja o que vai fazer em 2027/conteudo.md>) | Topo | Anti-manada e disciplina | arte pronta |
-| 12 de Dezembro | 1º | Carrossel · Lista | [3 coisas que eu parei de fazer na Skave em 2026](<12 de Dezembro · Carrossel · 3 coisas que eu parei de fazer na Skave em 2026/conteudo.md>) | Topo | Anti-manada e disciplina | rascunho |
-| 12 de Dezembro | 2º | Tweet | [O concorrente que se explica em uma frase](<12 de Dezembro · Tweet · O concorrente que se explica em uma frase/conteudo.md>) | Topo | Vida de fundador de SaaS | arte pronta |
-| 12 de Dezembro | 3º | Reels · Opinião | [A padaria do seu bairro sabe mais de fidelização](<12 de Dezembro · Reels · A padaria do seu bairro sabe mais de fidelização/conteudo.md>) | Topo | Marca que vende | aprovado |
-| 13 de Dezembro | 1º | Tweet | [Se a sua empresa sumisse amanhã, quem sentiria falta](<13 de Dezembro · Tweet · Se a sua empresa sumisse amanhã, quem sentiria falta/conteudo.md>) | Topo | Marca que vende | arte pronta |
-| 13 de Dezembro | 2º | Estático · Infográfico | [A segunda-feira do seu cliente](<13 de Dezembro · Estático · A segunda-feira do seu cliente/conteudo.md>) | Topo | Vida de fundador de SaaS | arte pronta |
-| 13 de Dezembro | 3º | Carrossel · Texto | [Ninguém pede uma lâmina de barbear. Pede uma Gillette](<13 de Dezembro · Carrossel · Ninguém pede uma lâmina de barbear. Pede uma Gillette/conteudo.md>) | Topo | Marca que vende | arte pronta |
-| 14 de Dezembro | 1º | Reels · Opinião (valores) | [Tudo que é ruim pode piorar](<14 de Dezembro · Reels · Tudo que é ruim pode piorar/conteudo.md>) | Topo | Anti-manada e disciplina | rascunho |
-| 14 de Dezembro | 2º | Carrossel · Lista | [3 coisas que eu olho antes de dizer se uma marca tá bem posicionada](<14 de Dezembro · Carrossel · 3 coisas que eu olho antes de dizer se uma marca tá bem posicionada/conteudo.md>) | Meio | Marca que vende | arte pronta |
-| 14 de Dezembro | 3º | Tweet | [No fim do ano o seu cliente revisa os fornecedores](<14 de Dezembro · Tweet · No fim do ano o seu cliente revisa os fornecedores/conteudo.md>) | Topo | Marca que vende | arte pronta |
+| 10 de Dezembro | 1º | Tweet | [Cada vez mais gente pergunta pra IA qual o melhor software](<10 de Dezembro · Tweet · Cada vez mais gente pergunta pra IA qual o melhor software/conteudo.md>) | Topo | Humano na era da IA | publicado |
+| 10 de Dezembro | 2º | Reels · Lista | [7 coisas pra revisar no site do seu SaaS antes de 2027](<10 de Dezembro · Reels · 7 coisas pra revisar no site do seu SaaS antes de 2027/conteudo.md>) | Meio | Marca que vende | publicado |
+| 10 de Dezembro | 3º | Carrossel · Texto | [Todo mundo tá escrevendo igual](<10 de Dezembro · Carrossel · Todo mundo tá escrevendo igual/conteudo.md>) | Topo | Humano na era da IA | publicado |
+| 11 de Dezembro | 1º | Reels · Opinião | [Nome em inglês não deixa o seu SaaS maior](<11 de Dezembro · Reels · Nome em inglês não deixa o seu SaaS maior/conteudo.md>) | Topo | Marca que vende | publicado |
+| 11 de Dezembro | 2º | Carrossel · Notas | [Dei nota pras frases que toda empresa coloca na bio do Instagram](<11 de Dezembro · Carrossel · Dei nota pras frases que toda empresa coloca na bio do Instagram/conteudo.md>) | Topo | Marca que vende | publicado |
+| 11 de Dezembro | 3º | Tweet | [Em dezembro todo mundo planeja o que vai fazer em 2027](<11 de Dezembro · Tweet · Em dezembro todo mundo planeja o que vai fazer em 2027/conteudo.md>) | Topo | Anti-manada e disciplina | publicado |
+| 12 de Dezembro | 1º | Carrossel · Lista | [3 coisas que eu parei de fazer na Skave em 2026](<12 de Dezembro · Carrossel · 3 coisas que eu parei de fazer na Skave em 2026/conteudo.md>) | Topo | Anti-manada e disciplina | publicado |
+| 12 de Dezembro | 2º | Tweet | [O concorrente que se explica em uma frase](<12 de Dezembro · Tweet · O concorrente que se explica em uma frase/conteudo.md>) | Topo | Vida de fundador de SaaS | publicado |
+| 12 de Dezembro | 3º | Reels · Opinião | [A padaria do seu bairro sabe mais de fidelização](<12 de Dezembro · Reels · A padaria do seu bairro sabe mais de fidelização/conteudo.md>) | Topo | Marca que vende | publicado |
+| 13 de Dezembro | 1º | Tweet | [Se a sua empresa sumisse amanhã, quem sentiria falta](<13 de Dezembro · Tweet · Se a sua empresa sumisse amanhã, quem sentiria falta/conteudo.md>) | Topo | Marca que vende | publicado |
+| 13 de Dezembro | 2º | Estático · Infográfico | [A segunda-feira do seu cliente](<13 de Dezembro · Estático · A segunda-feira do seu cliente/conteudo.md>) | Topo | Vida de fundador de SaaS | publicado |
+| 13 de Dezembro | 3º | Carrossel · Texto | [Ninguém pede uma lâmina de barbear. Pede uma Gillette](<13 de Dezembro · Carrossel · Ninguém pede uma lâmina de barbear. Pede uma Gillette/conteudo.md>) | Topo | Marca que vende | publicado |
+| 14 de Dezembro | 1º | Reels · Opinião (valores) | [Tudo que é ruim pode piorar](<14 de Dezembro · Reels · Tudo que é ruim pode piorar/conteudo.md>) | Topo | Anti-manada e disciplina | publicado |
+| 14 de Dezembro | 2º | Carrossel · Lista | [3 coisas que eu olho antes de dizer se uma marca tá bem posicionada](<14 de Dezembro · Carrossel · 3 coisas que eu olho antes de dizer se uma marca tá bem posicionada/conteudo.md>) | Meio | Marca que vende | publicado |
+| 14 de Dezembro | 3º | Tweet | [No fim do ano o seu cliente revisa os fornecedores](<14 de Dezembro · Tweet · No fim do ano o seu cliente revisa os fornecedores/conteudo.md>) | Topo | Marca que vende | publicado |
 
 ## Recorte da semana
 
@@ -48,5 +48,5 @@ Posts adaptados das pautas do Instagram, na pasta `LinkedIn/` desta semana. Fica
 | Data | Formato | Publicação | Status |
 | --- | --- | --- | --- |
 | 9 de Dezembro | Infográfico | [O que a empresa diz e o que o cliente entende](<LinkedIn/9 de Dezembro · Infográfico · O que a empresa diz e o que o cliente entende/conteudo.md>) | publicado |
-| 10 de Dezembro | Infográfico | [O café de R$ 20 e a ferramenta de R$ 200](<LinkedIn/10 de Dezembro · Infográfico · O café de R$ 20 e a ferramenta de R$ 200/conteudo.md>) | arte pronta |
-| 11 de Dezembro | Infográfico | [A segunda-feira do seu cliente](<LinkedIn/11 de Dezembro · Infográfico · A segunda-feira do seu cliente/conteudo.md>) | arte pronta |
+| 10 de Dezembro | Infográfico | [O café de R$ 20 e a ferramenta de R$ 200](<LinkedIn/10 de Dezembro · Infográfico · O café de R$ 20 e a ferramenta de R$ 200/conteudo.md>) | publicado |
+| 11 de Dezembro | Infográfico | [A segunda-feira do seu cliente](<LinkedIn/11 de Dezembro · Infográfico · A segunda-feira do seu cliente/conteudo.md>) | publicado |
