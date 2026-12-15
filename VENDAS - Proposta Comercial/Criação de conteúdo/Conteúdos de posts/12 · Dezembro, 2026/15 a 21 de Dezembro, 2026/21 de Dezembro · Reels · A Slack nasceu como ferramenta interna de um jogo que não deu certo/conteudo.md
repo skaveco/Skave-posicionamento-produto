@@ -8,7 +8,7 @@ funil: Topo
 pilar: Vida de fundador de SaaS
 dor: O fundador olha para o que acha importante no produto e não para o que o cliente mais valoriza (documento 04)
 ordem: 1
-status: aprovado
+status: rascunho
 producao:
 template:
 modo_cor:
@@ -21,18 +21,24 @@ link_arte:
 A Slack nasceu de um jogo que deu errado.
 
 ### Take 2
-O Stewart Butterfield e o time dele passaram anos fazendo um jogo online chamado Glitch, mas o jogo não pegou e em 2012 eles fecharam.
+Um time passou anos fazendo um jogo online chamado Glitch, e o jogo não pegou.
 
 ### Take 3
-Só que pra trabalhar no jogo eles tinham criado uma ferramenta interna de conversa e o time não conseguia mais viver sem ela.
+Só que pra trabalhar no jogo eles tinham criado um chat interno.
 
 ### Take 4
-Eles olharam pra isso e perceberam que o mais valioso da empresa era justamente o que eles tratavam como detalhe, e em 2014 lançaram a Slack.
+E o time não conseguia mais trabalhar sem esse chat.
 
 ### Take 5
-No seu SaaS pode estar acontecendo a mesma coisa, então pergunta pros seus clientes qual parte eles mais usam e de qual eles mais sentiriam falta. A resposta pode te surpreender.
+Aí eles fecharam o jogo e transformaram o chat no produto, e assim nasceu a Slack.
 
 ### Take 6
+No seu SaaS pode ter um detalhe assim, que o seu cliente valoriza bem mais do que você imagina.
+
+### Take 7
+Pergunta pros seus clientes de qual parte eles mais sentiriam falta.
+
+### Take 8
 Manda esse vídeo pro seu sócio e faz essa pergunta ainda essa semana.
 
 ## Opções de gancho
@@ -41,17 +47,35 @@ Manda esse vídeo pro seu sócio e faz essa pergunta ainda essa semana.
 
 1. **Curiosidade:** "A Slack nasceu de um jogo que deu errado." (recomendada)
 2. **Identificação:** "E se a parte mais valiosa do seu SaaS for a que você trata como detalhe?"
-3. **História:** "Em 2012 um time fechou o jogo que levou anos pra fazer e ficou com uma ferramenta de chat na mão."
 
 ### Na tela, primeiros 7 s
 
 1. "A SLACK NASCEU DE UM JOGO QUE DEU ERRADO" (recomendada)
 2. "O DETALHE QUE VIROU A EMPRESA"
-3. "O SEU CLIENTE VALORIZA O QUE VOCÊ IGNORA"
 
 ## Texto na tela
 
 - Takes 1 a 2: "A SLACK NASCEU DE UM JOGO QUE DEU ERRADO"
+- Take 7: "DE QUAL PARTE VOCÊ MAIS SENTIRIA FALTA?"
+
+## Tela dividida
+
+Takes 1 a 5 com a tela dividida: a parte de cima mostra a história e o Ritter fica embaixo, em selfie. Takes 6 a 8 com o Ritter na tela inteira.
+
+| Take | Parte de cima |
+| --- | --- |
+| 1 | Cartão "Glitch → Slack" |
+| 2 | Trecho do trailer do Glitch (até 5 s, com crédito na tela), se o Ritter mandar; senão, cartão "Glitch · jogo online" |
+| 3 e 4 | Desenho de uma janela de chat interno, com as mensagens do time aparecendo |
+| 5 | Cartão "O jogo fechou · o chat virou a Slack" |
+
+Os cartões e o desenho do chat são feitos na edição, nas cores e fontes da marca, sem usar o logo da Slack.
+
+## Como gravar
+
+- Grave tudo em selfie, na vertical, enquadrando do peito pra cima: nos takes 1 a 5 você aparece só na metade de baixo, então deixa um espaço livre acima da cabeça.
+- Uma frase por take, numa respirada só. Se travar, grava de novo só aquele take.
+- Pode falar com as suas palavras, mantendo a ordem: o jogo, o chat, o time viciado no chat, a Slack, o seu SaaS, a pergunta.
 
 ## Legenda
 
@@ -59,7 +83,7 @@ Fundador tende a olhar pro que deu mais trabalho de construir, mas o cliente olh
 
 ## Notas de produção
 
-**Padrão Radar:** história com virada · gancho de curiosidade. **Formato viral:** storytelling em selfie, cortes a cada 3 a 5 segundos. CTA principal: envio (manda pro sócio). Convite para seguir na legenda.
+**Padrão Radar:** história com virada · gancho de curiosidade. **Formato viral:** tela dividida (pedido do Ritter em 15 de Dezembro, 2026), com a história ilustrada em cima e o Ritter embaixo em selfie nos takes 1 a 5, e o Ritter na tela inteira nos takes 6 a 8. Uma frase por take, cortes a cada 3 a 5 segundos. Edição feita na sessão do Claude a partir da gravação do Ritter. CTA principal: envio (manda pro sócio). Convite para seguir na legenda.
 
 ## Base e dependências
 

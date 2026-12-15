@@ -14,7 +14,7 @@ Linha da semana: **casos reais e ferramentas que o dono de SaaS aplica na mesma 
 | 18 de Dezembro | 18h30 | Carrossel · Texto | [A Salesforce fez um protesto contra o próprio mercado](<18 de Dezembro · Carrossel · A Salesforce fez um protesto contra o próprio mercado/conteudo.md>) | Topo | Marca que vende | em produção |
 | 19 de Dezembro | 18h30 | Reels · Falado | [Depoimento que vende sai de 3 perguntas](<19 de Dezembro · Reels · Depoimento que vende sai de 3 perguntas/conteudo.md>) | Meio | Marca que vende | aprovado |
 | 20 de Dezembro | 18h30 | Carrossel · Lista | [As 5 perguntas que todo posicionamento de SaaS precisa responder](<20 de Dezembro · Carrossel · As 5 perguntas que todo posicionamento de SaaS precisa responder/conteudo.md>) | Meio | Marca que vende | em produção |
-| 21 de Dezembro | 18h30 | Reels · Falado | [A Slack nasceu como ferramenta interna de um jogo que não deu certo](<21 de Dezembro · Reels · A Slack nasceu como ferramenta interna de um jogo que não deu certo/conteudo.md>) | Topo | Vida de fundador de SaaS | aprovado |
+| 21 de Dezembro | 18h30 | Reels · Falado (tela dividida) | [A Slack nasceu como ferramenta interna de um jogo que não deu certo](<21 de Dezembro · Reels · A Slack nasceu como ferramenta interna de um jogo que não deu certo/conteudo.md>) | Topo | Vida de fundador de SaaS | rascunho |
 
 ## Pendências
 
