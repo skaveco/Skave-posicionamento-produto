@@ -8,10 +8,10 @@ pilar: Marca que vende
 dor: Site, proposta, redes e apresentação comercial descrevem o produto de maneiras diferentes (documento 04, dores práticas)
 ordem: 1
 status: em produção
-producao: Gerador de carrossel infográfico
+producao: Claude Design
 template: Carrossel infográfico
 modo_cor: escuro
-link_arte:
+link_arte: https://claude.ai/artifact/SxYsCMmc5oB2Xgw7eb8Vdw#page-s22-28
 ---
 
 ## Texto publicável

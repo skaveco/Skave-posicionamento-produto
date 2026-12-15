@@ -92,6 +92,8 @@ Para cada slide ou estático, leia o template correspondente do brand kit e grav
 
 Siga as instruções do tipo Design que o Artifact devolve ao criar ou ler o canvas: `canvas.json` primeiro, depois um artboard por vez. Não renderize, não tire screenshot e não abra o canvas para conferir sem que o usuário peça.
 
+**Arte feita pelos geradores em Python** (carrossel infográfico, capa e Tweet): os geradores gravam `dc/` com os artboards; suba esses arquivos para a página da semana no canvas do mês (`publish_files`, modo `patch`, com o `canvas.json` atualizado), troque as fotos locais pelo `/_blob/` enviado ao canvas e grave `link_arte`. Ritter procura os cards no canvas, então a arte nunca fica só em PNG na pasta (15 de Dezembro, 2026).
+
 ## 5. Entregue para aprovação
 
 Entregue o link do canvas, apontando a página da semana, com o número de peças, os templates e o modo usados. Grave o link em `link_arte` no `conteudo.md` e atualize a linha da publicação em `_semana.md`. O status continua `em produção` até a aprovação da arte. Em seguida, sincronize o [Calendário de conteúdos](https://claude.ai/artifact/T3DQXBTVPCYaDKvso5y7xJ) conforme a seção [Sincronize o calendário](../skave-ideias-ritter/SKILL.md#sincronize-o-calendário) da skill editorial. Informe pendências reais, como foto faltando ou texto que estourou o espaço. Ajustes visuais pedidos pelo usuário são feitos nos mesmos artboards, sem duplicá-los; o usuário também pode editar direto no canvas, e nesse caso leia os arquivos de novo antes de mexer.

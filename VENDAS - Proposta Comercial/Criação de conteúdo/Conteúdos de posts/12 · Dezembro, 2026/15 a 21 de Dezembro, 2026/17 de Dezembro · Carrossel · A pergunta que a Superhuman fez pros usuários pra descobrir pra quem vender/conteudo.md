@@ -8,10 +8,10 @@ pilar: Marca que vende
 dor: O SaaS tenta falar com todo mundo e não sabe qual cliente valoriza mais o produto (documento 04)
 ordem: 1
 status: em produção
-producao: Gerador de carrossel infográfico
+producao: Claude Design
 template: Carrossel infográfico
 modo_cor: claro
-link_arte:
+link_arte: https://claude.ai/artifact/SxYsCMmc5oB2Xgw7eb8Vdw#page-s15-21
 ---
 
 ## Texto publicável

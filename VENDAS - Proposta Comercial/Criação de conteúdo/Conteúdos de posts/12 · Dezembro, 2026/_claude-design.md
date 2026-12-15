@@ -25,3 +25,9 @@ Reaproveitadas do canvas de Novembro: restaurante sorrindo de lado (`/_blob/24a6
 - Fotos: `ritter_palestra-valor-percebido_polo-branca_telao-arquetipos.jpg` enviada em 7 de Dezembro, 2026 → `/_blob/898f602fd178bb32645f8f4754ac7f85` (capa de 8/12); `ritter_estudio-cinza_blazer-verde_maos-unidas-olhando-camera.png` reaproveitada → `/_blob/a2c7a6cbcb82c2d2b6c9592d617b640f` (último slide de 10/12).
 - Infográficos do LinkedIn (9, 10 e 11/12) gerados com `Modelos de posts/LinkedIn-infografico/gerar_infografico.py` (`site`, `recibos`, `segunda`; rodar com o argumento `dez8`), PNG em `arte/arte.png` de cada post.
 - 7 de Dezembro, 2026: os seis carrosséis da semana foram refeitos no estilo dos infográficos (sem foto, desenho por slide), com `gerar_carrossel_instagram.py`. As fotos do telão e do blazer verde deixaram de ser usadas. Os ajustes de texto que Ritter fez no canvas no carrossel de 8/12 foram mantidos; os de peso de fonte do carrossel de 9/12 foram substituídos pelo novo layout.
+
+## 15 a 22 de Dezembro, 2026
+
+- Páginas `15 a 21 de Dezembro, 2026` (id `s15-21`) e `22 a 28 de Dezembro, 2026` (id `s22-28`), no mesmo canvas ([Publicações — Novembro, 2026](https://claude.ai/artifact/SxYsCMmc5oB2Xgw7eb8Vdw)), criadas em 15 de Dezembro, 2026: carrosséis de 15 (Southwest), 17 (Superhuman), 18 (Salesforce), 20 (5 perguntas) e 22/12 (proposta) e o Tweet de 18/12, 26 artboards. As artes tinham sido geradas só em PNG; os artboards foram subidos depois que Ritter não achou os cards no canvas.
+- Foto da capa de 15/12 (Southwest 737, Acroterion, Wikimedia Commons, CC BY-SA 4.0): `/_blob/5be2252e6cba8cf85545ab23ca4aaa65`.
+- Geradores: `Modelos de posts/LinkedIn-infografico/exemplo_15-12_southwest.py` e `exemplo_17-22-12.py` (gravam `dc/` com os artboards e `pv/` com as prévias).

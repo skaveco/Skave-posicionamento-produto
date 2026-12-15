@@ -8,10 +8,10 @@ pilar: Marca que vende
 dor: O comprador compara preço ou lista de funcionalidades porque não percebe a diferença relevante (documento 04, dores práticas)
 ordem: 1
 status: em produção
-producao: Template Tweet
+producao: Claude Design
 template: Tweet
 modo_cor: claro
-link_arte:
+link_arte: https://claude.ai/artifact/SxYsCMmc5oB2Xgw7eb8Vdw#page-s15-21
 ---
 
 ## Texto publicável

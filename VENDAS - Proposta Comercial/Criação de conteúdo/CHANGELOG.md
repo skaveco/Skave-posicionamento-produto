@@ -5,6 +5,7 @@ Registro simples das mudanças nas regras de conteúdo. A mais recente fica em c
 ## 15 de Dezembro, 2026 · Calendário mostra gravação e formato
 
 - A pedido de Ritter, o calendário deixa de mostrar a dor e passa a mostrar a sugestão de gravação e formato de cada post. No card aparece o resumo (por exemplo, "Falado · Tela dividida"); no detalhe, o texto completo. O script `sync_calendario.py` tira isso do `**Formato viral:**` das `## Notas de produção` e da seção `## Vídeo de fundo` nos Reels, e da primeira frase das notas nos outros formatos. Por isso, todo Reels precisa trazer nas notas o `**Formato viral:**` com o jeito de gravar (selfie, tela dividida, cortes, cenário). A dor continua no `conteudo.md`.
+- Toda arte gerada pelos geradores de carrossel também sobe para o canvas do mês, numa página da semana, com o link em `link_arte`. Os PNGs de 15 a 22 de Dezembro tinham ficado só nas pastas e Ritter não achou os cards no canvas.
 
 ## 15 de Dezembro, 2026 · Texto mais fluido
 

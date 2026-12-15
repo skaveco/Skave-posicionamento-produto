@@ -8,10 +8,10 @@ pilar: Marca que vende
 dor: As decisões de comunicação e de produto dependem do fundador, porque a empresa não tem um critério claro (documento 04)
 ordem: 1
 status: arte pronta
-producao: Gerador de carrossel infográfico
+producao: Claude Design
 template: Carrossel infográfico
 modo_cor: escuro
-link_arte:
+link_arte: https://claude.ai/artifact/SxYsCMmc5oB2Xgw7eb8Vdw#page-s15-21
 ---
 
 ## Texto publicável

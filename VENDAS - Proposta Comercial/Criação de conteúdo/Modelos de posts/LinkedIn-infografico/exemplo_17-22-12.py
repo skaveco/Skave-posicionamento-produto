@@ -72,7 +72,7 @@ C[(22,'proposta','dark')]=[
  PAGE(ITEM('4. A proposta diz o mesmo que o seu site?','Eu abro os dois lado a lado e se o site promete uma coisa e a proposta destaca outra o cliente fica sem saber qual é a verdadeira.',44,36), STAGE(ROWS(DOC([BIG('“Agenda sem buraco”',34)],'Site'),ARROW('≠',64),DOC([BIG('“Prontuário completo”',34)],'Proposta'),gap=16).replace('align-items: stretch','align-items: stretch; flex: 1; min-height: 0'))),
  PAGE(H('Pega a última proposta que você mandou, faz essas quatro marcações ainda hoje e salva pra usar na próxima.',48), STAGE(CHECK(['A primeira página fala do cliente','O problema tá nas palavras dele','O valor vem antes do preço','A proposta diz o mesmo que o site'],'As quatro marcações',38).replace('display: flex; flex-direction: column','display: flex; flex: 1; justify-content: space-around; flex-direction: column',1))),
 ]
-def capa_html(title,mode):
+def capa_html(title,mode,raw=False):
     # Capa do brand kit (Figma / Claude Design), sem o emoji 👉, nas cores do carrossel (15 de Dezembro, 2026)
     body=f'''<div style="position: relative; width: 1080px; height: 1350px; overflow: hidden; background: {{{{bg}}}}; {FONT}; color: {{{{txt}}}}">
   <div style="position: absolute; left: 108px; right: 108px; top: 82px; height: 92px; display: flex; align-items: center; justify-content: space-between">
@@ -91,6 +91,7 @@ def capa_html(title,mode):
    <div style="width: 88px; height: 88px; box-sizing: border-box; border-radius: 50%; border: 2px solid {{{{line}}}}; display: flex; align-items: center; justify-content: center"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="{{{{txt}}}}" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></div>
   </div>
 </div>'''
+    if raw: return body
     h=body.replace('AVATAR','avatar.jpg')
     for k,v in PAL[mode].items(): h=h.replace('{{'+k+'}}',v)
     return '<!doctype html><html><head><meta charset="utf-8"><link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&amp;family=Courier+Prime:wght@400;700&amp;display=swap" rel="stylesheet"><style>body{margin:0}</style></head><body>'+h+'</body></html>'
@@ -101,3 +102,15 @@ for (day,kw,mode),slides in C.items():
         fn=f'd{day}-carrossel-{kw}-{i:02d}'
         h=capa_html(CAPA[day],mode) if i==1 else slide_html(c,mode,fn,False)
         open(f'{OUT}/pv/{fn}.html','w').write(h)
+
+def dcwrap(body,mode,title):
+    t=slide_html('@@',mode,title,True)
+    a=t.index('<div style="position: relative'); b=t.index('</x-dc>')
+    return t[:a]+body.replace('AVATAR',AVB)+'\n'+t[b:]
+os.makedirs(f'{OUT}/dc',exist_ok=True)
+for (day,kw,mode),slides in C.items():
+    for i,c in enumerate(slides,1):
+        fn=f'd{day}-carrossel-{kw}-{i:02d}'
+        title=f'{day} de Dezembro · Carrossel · {kw} · {i}/{len(slides)}'
+        h=dcwrap(capa_html(CAPA[day],mode,True),mode,title) if i==1 else slide_html(c,mode,title,True)
+        open(f'{OUT}/dc/{fn}.dc.html','w').write(h)
