@@ -21,24 +21,24 @@ link_arte:
 
 ### Slide 2
 **A pergunta:** "Como você se sentiria se não pudesse mais usar o produto?"
-As respostas eram três: muito decepcionado, um pouco decepcionado ou nada decepcionado.
+E a pessoa tinha três respostas pra escolher: muito decepcionado, um pouco decepcionado ou nada decepcionado.
 
 ### Slide 3
-**1. Separa quem respondeu "muito decepcionado".**
-Esse é o grupo que mais valoriza o seu SaaS. Olha o cargo, o tamanho da empresa e o momento em que eles estão.
+**1. Separa quem respondeu "muito decepcionado"**
+Esse é o grupo que mais valoriza o seu SaaS, então olha o cargo, o tamanho da empresa e o momento que eles estão vivendo.
 
-**2. Pergunta pra eles qual é o maior ganho.**
-As palavras que eles usarem são as que vão pro seu site.
+**2. Pergunta pra eles qual é o maior ganho**
+As palavras que eles usarem são as mesmas que vão pro seu site.
 
 ### Slide 4
-**3. Olha pro "um pouco decepcionado".**
-Pergunta o que falta pra eles. O que for parecido com o ganho do primeiro grupo vale construir.
+**3. Olha pro "um pouco decepcionado"**
+Pergunta o que falta pra eles e constrói o que for parecido com o ganho do primeiro grupo.
 
-**4. Ignora o "nada decepcionado".**
+**4. Ignora o "nada decepcionado"**
 Tentar agradar quem não sentiria falta é o jeito mais rápido de virar um produto genérico.
 
 ### Slide 5
-**Título:** Faz essa pergunta pros seus clientes essa semana. Salva pra não esquecer as quatro etapas.
+**Título:** Faz essa pergunta pros seus clientes ainda essa semana e salva pra não esquecer as quatro etapas.
 
 ## Visual
 
@@ -52,7 +52,7 @@ Carrossel no estilo dos infográficos do LinkedIn: sem foto, um desenho próprio
 
 ## Legenda
 
-Quem conta esse método é o Rahul Vohra, fundador da Superhuman, um aplicativo de e-mail. A pergunta é do Sean Ellis, que usa como régua: se uns 40% dos usuários respondem "muito decepcionado", o produto encontrou o seu público. O que eu mais gosto é que ela responde pra quem vender e com que palavras ao mesmo tempo. Me segue, que eu trago mais ferramentas assim pro seu SaaS.
+Quem conta esse método é o Rahul Vohra, fundador da Superhuman, que é um aplicativo de e-mail. A pergunta é do Sean Ellis e ele usa como régua: se uns 40% dos usuários respondem "muito decepcionado" o produto encontrou o seu público. O que eu mais gosto é que ela responde pra quem vender e com que palavras ao mesmo tempo. Me segue que eu trago mais ferramentas assim pro seu SaaS.
 
 ## Notas de produção
 

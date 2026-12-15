@@ -17,11 +17,11 @@ link_arte:
 ## Texto publicável
 
 ### Arte
-O concorrente que mais tira cliente do seu SaaS se chama planilha. Ele é de graça e o seu cliente já sabe usar.
+O concorrente que mais tira cliente do seu SaaS se chama planilha, ela é de graça e o seu cliente já sabe usar.
 
 ## Legenda
 
-Pergunta pra qualquer dono de SaaS quem é o concorrente e ele lista três empresas. Quase ninguém lembra que o cliente pode simplesmente continuar fazendo do jeito que faz hoje. Se a sua comunicação não explica por que vale a pena sair da planilha, você tá brigando com o concorrente errado. Me segue, que essa semana eu trago mais formas de olhar pro seu SaaS do jeito que o cliente olha.
+Pergunta pra qualquer dono de SaaS quem é o concorrente dele e ele lista três empresas, mas quase ninguém lembra que o cliente pode simplesmente continuar fazendo do jeito que já faz hoje. Se a sua comunicação não explica por que vale a pena sair da planilha você tá brigando com o concorrente errado. Me segue que essa semana eu trago mais formas de olhar pro seu SaaS do jeito que o cliente olha.
 
 ## Notas de produção
 

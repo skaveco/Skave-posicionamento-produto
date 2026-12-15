@@ -18,22 +18,22 @@ link_arte:
 ## Texto publicável
 
 ### Take 1
-Se o depoimento do seu cliente diz "ótimo atendimento, recomendo", ele não tá vendendo nada pra você.
+Se o depoimento do seu cliente diz "ótimo atendimento, recomendo" ele não tá vendendo nada pra você.
 
 ### Take 2
-Depoimento que vende conta uma mudança. E pra conseguir isso você só precisa fazer três perguntas pro cliente.
+Depoimento que vende conta uma mudança e pra conseguir isso você só precisa fazer três perguntas pro seu cliente.
 
 ### Take 3
 A primeira: o que você usava antes da gente? Pode ser uma planilha, outro sistema ou aquele jeitinho que a empresa dava.
 
 ### Take 4
-A segunda: o que mais te travava naquela época? Aqui o cliente conta a dor com as palavras dele, e essas palavras valem ouro pro seu marketing.
+A segunda: o que mais te travava naquela época? Aqui o cliente conta a dor com as palavras dele e essas palavras valem ouro pro seu marketing.
 
 ### Take 5
-A terceira: o que mudou no seu dia depois que você começou a usar? Pede uma situação concreta, tipo "agora eu fecho o mês em um dia".
+E a terceira: o que mudou no seu dia depois que você começou a usar? Pede uma situação concreta, tipo "agora eu fecho o mês em um dia".
 
 ### Take 6
-Com as três respostas você tem um antes, uma dor e um depois. Manda esse vídeo pra quem cuida dos clientes aí na sua empresa.
+Com as três respostas você tem o antes, a dor e o depois. Manda esse vídeo pra quem cuida dos clientes aí na sua empresa.
 
 ## Opções de gancho
 
@@ -55,7 +55,7 @@ Com as três respostas você tem um antes, uma dor e um depois. Manda esse víde
 
 ## Legenda
 
-O cliente feliz quase nunca sabe o que falar quando você pede um depoimento, então ele elogia o atendimento e pronto. Com as três perguntas, ele conta a história, e você ganha a frase que nenhum redator conseguiria inventar. Me segue, que eu mostro mais jeitos de transformar cliente satisfeito em argumento de venda.
+O cliente feliz quase nunca sabe o que falar quando você pede um depoimento, então ele elogia o atendimento e pronto. Com essas três perguntas ele conta a história e você ganha uma frase que nenhum redator conseguiria inventar. Me segue que eu mostro mais jeitos de transformar cliente satisfeito em argumento de venda.
 
 ## Notas de produção
 

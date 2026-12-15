@@ -21,19 +21,19 @@ link_arte:
 A Slack nasceu de um jogo que deu errado.
 
 ### Take 2
-O Stewart Butterfield e o time dele passaram anos fazendo um jogo online chamado Glitch. O jogo não pegou, e em 2012 eles fecharam.
+O Stewart Butterfield e o time dele passaram anos fazendo um jogo online chamado Glitch, mas o jogo não pegou e em 2012 eles fecharam.
 
 ### Take 3
-Só que, pra trabalhar no jogo, eles tinham feito uma ferramenta interna de conversa, e o time não conseguia mais viver sem ela.
+Só que pra trabalhar no jogo eles tinham criado uma ferramenta interna de conversa e o time não conseguia mais viver sem ela.
 
 ### Take 4
-Eles olharam pra isso e perceberam que o mais valioso da empresa era o que eles tratavam como detalhe. Em 2014 lançaram a Slack.
+Eles olharam pra isso e perceberam que o mais valioso da empresa era justamente o que eles tratavam como detalhe, e em 2014 lançaram a Slack.
 
 ### Take 5
-No seu SaaS pode estar acontecendo a mesma coisa. Pergunta pros seus clientes qual parte eles mais usam e qual eles mais sentiriam falta. A resposta pode te surpreender.
+No seu SaaS pode estar acontecendo a mesma coisa, então pergunta pros seus clientes qual parte eles mais usam e de qual eles mais sentiriam falta. A resposta pode te surpreender.
 
 ### Take 6
-Manda esse vídeo pro seu sócio e faz essa pergunta essa semana.
+Manda esse vídeo pro seu sócio e faz essa pergunta ainda essa semana.
 
 ## Opções de gancho
 
@@ -55,7 +55,7 @@ Manda esse vídeo pro seu sócio e faz essa pergunta essa semana.
 
 ## Legenda
 
-Fundador tende a olhar pro que deu mais trabalho de construir. O cliente olha pro que resolve o dia dele, e nem sempre é a mesma coisa. A pergunta do vídeo é simples e quase ninguém faz. Me segue, que eu trago mais histórias assim pra você olhar pro seu SaaS do jeito que o cliente olha.
+Fundador tende a olhar pro que deu mais trabalho de construir, mas o cliente olha pro que resolve o dia dele e nem sempre é a mesma coisa. A pergunta do vídeo é simples e quase ninguém faz. Me segue que eu trago mais histórias assim pra você olhar pro seu SaaS do jeito que o cliente olha.
 
 ## Notas de produção
 

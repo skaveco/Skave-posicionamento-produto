@@ -17,28 +17,28 @@ link_arte:
 ## Texto publicável
 
 ### Slide 1
-**Título:** As 5 perguntas que todo posicionamento de SaaS precisa responder, na ordem certa 👉
+**Título:** As 5 perguntas que todo posicionamento de SaaS precisa responder (e na ordem certa) 👉
 
 ### Slide 2
 **1. Se o seu SaaS não existisse, o que o cliente usaria?**
-Planilha, outro sistema, um estagiário. Esse é o seu concorrente de verdade.
+Planilha, outro sistema ou até um estagiário, e esse é o seu concorrente de verdade.
 
 **2. O que você tem que essas alternativas não têm?**
-Só vale o que o cliente consegue perceber, não o que tá no seu roadmap.
+Só conta o que o cliente consegue perceber hoje, o que tá no seu roadmap fica de fora.
 
 ### Slide 3
 **3. O que isso muda pro cliente?**
 Cada diferença precisa virar um ganho que ele sente no dia a dia.
 
 **4. Quem mais se importa com esse ganho?**
-Esse é o seu cliente ideal. Quase sempre é um grupo bem menor do que você gostaria.
+Esse é o seu cliente ideal e quase sempre é um grupo bem menor do que você gostaria.
 
 ### Slide 4
 **5. Em que prateleira o cliente procura você?**
-A categoria é o atalho que faz o cliente entender o resto. Se ela tá errada, ele compara você com quem não devia.
+A categoria é o atalho que faz o cliente entender o resto, e se ela tá errada ele compara você com quem não devia.
 
 ### Slide 5
-**Título:** Responde as cinco por escrito antes de mexer no site, no logo ou no anúncio. Salva pra fazer com o seu sócio.
+**Título:** Responde as cinco por escrito antes de mexer no site, no logo ou no anúncio e salva pra fazer junto com o seu sócio.
 
 ## Visual
 
@@ -52,7 +52,7 @@ Carrossel no estilo dos infográficos do LinkedIn: sem foto, um desenho próprio
 
 ## Legenda
 
-Essas cinco perguntas são do livro *Obviously Awesome*, da April Dunford, que é das melhores leituras sobre posicionamento de produto. Repara que a categoria fica por último: quase todo mundo começa por ela e acaba se comparando com quem não devia. Me segue, que eu vou trazendo o que funciona de verdade pra posicionar um SaaS.
+Essas cinco perguntas são do livro *Obviously Awesome*, da April Dunford, que pra mim é uma das melhores leituras sobre posicionamento de produto. Repara que a categoria fica por último, porque quase todo mundo começa por ela e acaba se comparando com quem não devia. Me segue que eu vou trazendo o que funciona de verdade pra posicionar um SaaS.
 
 ## Notas de produção
 

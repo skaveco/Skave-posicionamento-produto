@@ -17,25 +17,25 @@ link_arte:
 ## Texto publicável
 
 ### Slide 1
-**Título:** O dono de uma companhia aérea explicava a estratégia inteira com uma salada. E ela serve pro seu SaaS também 👉
+**Título:** A estratégia inteira de uma companhia aérea cabia numa pergunta sobre salada de frango 👉
 
 ### Slide 2
-A Southwest decidiu ser a companhia aérea de tarifa baixa. O Herb Kelleher, que comandava a empresa, explicava isso com um exemplo: alguém do marketing aparece dizendo que os passageiros iam gostar de uma salada de frango no voo.
+A Southwest decidiu que ia ser a companhia aérea de tarifa baixa e o Herb Kelleher, que comandava a empresa, explicava isso com um exemplo bem simples: imagina alguém do marketing chegando com a ideia de servir salada de frango no voo porque os passageiros iam adorar.
 
 ### Slide 3
-A resposta dele era uma pergunta: a salada ajuda a gente a ser a companhia de tarifa baixa? Se não ajuda, a salada não entra. E qualquer pessoa da empresa conseguia fazer essa pergunta sem precisar chamar o chefe.
+A resposta dele era uma pergunta: essa salada ajuda a gente a ser a companhia de tarifa baixa? Se não ajuda ela não entra, e qualquer pessoa da empresa conseguia fazer essa pergunta sem precisar chamar o chefe.
 
 ### Slide 4
-No seu SaaS, funcionalidade nova, segmento novo, parceria e até o post de amanhã podem passar pela mesma pergunta. Sem essa frase, cada decisão vira reunião, e quase sempre quem decide é você.
+No seu SaaS a funcionalidade nova, o segmento novo, a parceria e até o post de amanhã podem passar pela mesma pergunta. Sem essa frase cada decisão vira uma reunião e quase sempre quem acaba decidindo é você.
 
 ### Slide 5
-**Título:** Escreve a frase da sua empresa e usa na próxima decisão. Salva pra lembrar.
+**Título:** Escreve a frase da sua empresa e usa ela já na próxima decisão. Salva pra lembrar.
 
 ## Visual
 
 Carrossel no estilo dos infográficos do LinkedIn: sem foto, um desenho próprio por slide.
 
-- Slide 1: foto real de um Boeing 737 da Southwest entre nuvens (`fotos/southwest-737-N454WN.jpg`), com o crédito abaixo
+- Slide 1: foto real de um Boeing 737 da Southwest entre nuvens (`fotos/southwest-737-N454WN.jpg`), sem crédito na arte (o crédito vai na legenda)
 - Slide 2: balão do marketing sugerindo a salada e um cardápio de bordo
 - Slide 3: fluxograma "A salada ajuda a gente a ser a companhia de tarifa baixa?" com "Sim: entra" e "Não: fica de fora", e o cardápio com a salada riscada
 - Slide 4: tabela com quatro decisões do SaaS e a coluna "Passa pela frase?" em aberto
@@ -43,7 +43,9 @@ Carrossel no estilo dos infográficos do LinkedIn: sem foto, um desenho próprio
 
 ## Legenda
 
-Essa história tá no livro *Ideias que colam*, dos irmãos Chip e Dan Heath. O que eu acho genial é que a frase da Southwest não foi feita pra ficar bonita na parede: ela foi feita pra ser usada numa decisão de terça-feira. Se a sua empresa ainda não tem essa frase, é por ela que o posicionamento começa. Me segue, que essa semana eu trago mais histórias de marcas que dá pra aplicar no seu SaaS.
+Essa história tá no livro *Ideias que colam*, do Chip e do Dan Heath, e o que eu acho genial é que a frase da Southwest não foi feita pra ficar bonita na parede, ela foi feita pra ser usada numa decisão qualquer de terça-feira. Se a sua empresa ainda não tem essa frase é por ela que o posicionamento começa. Me segue que essa semana eu trago mais histórias de marca pra aplicar no seu SaaS.
+
+Foto da capa: Acroterion, Wikimedia Commons (CC BY-SA 4.0)
 
 ## Notas de produção
 
@@ -51,7 +53,7 @@ Carrossel de texto, modo escuro (14/12 foi claro). Post extra de hoje, 18h30, fo
 
 ## Base e dependências
 
-Foto da capa: "Southwest Boeing 737-700 N454WN BWI MD1", de Acroterion, Wikimedia Commons, licença CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Southwest_Boeing_737-700_N454WN_BWI_MD1.jpg). O crédito aparece no slide.
+Foto da capa: "Southwest Boeing 737-700 N454WN BWI MD1", de Acroterion, Wikimedia Commons, licença CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Southwest_Boeing_737-700_N454WN_BWI_MD1.jpg). O crédito fica no fim da legenda, a pedido do Ritter (15 de Dezembro, 2026), sem texto em cima da foto.
 
 
 *Ideias que colam* (*Made to Stick*), Chip e Dan Heath, capítulo 1 (o exemplo da salada de frango e a frase "THE low-fare airline").

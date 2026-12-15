@@ -39,15 +39,15 @@ Ritter no escritório, falando ao telefone ou anotando num caderno.
 
 ## Legenda
 
-O cliente que cancelou sabe uma coisa que o cliente feliz não sabe: o momento em que a sua promessa deixou de fazer sentido pra ele.
+O cliente que cancelou sabe uma coisa que o cliente feliz não sabe, que é o momento em que a sua promessa deixou de fazer sentido pra ele.
 
 1. O que você esperava quando contratou a gente? A resposta mostra o que a sua comunicação prometeu, mesmo sem querer.
 2. Em que momento você percebeu que não era bem isso? Aqui aparece onde a promessa e o produto se desencontraram.
 3. O que você usa hoje no lugar? Essa mostra o seu concorrente de verdade, que muitas vezes é uma planilha.
 
-Faz a ligação pra ouvir, sem tentar reverter o cancelamento. Anota as palavras exatas, porque é nelas que tá o ajuste da sua mensagem.
+Faz a ligação só pra ouvir, sem tentar reverter o cancelamento, e anota as palavras exatas porque é nelas que tá o ajuste da sua mensagem.
 
-Me segue, que eu trago mais perguntas assim pra você usar com os seus clientes.
+Me segue que eu trago mais perguntas assim pra você usar com os seus clientes.
 
 ## Notas de produção
 

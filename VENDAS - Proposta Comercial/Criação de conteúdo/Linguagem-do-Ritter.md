@@ -2,7 +2,7 @@
 
 Registro vivo do jeito de Mateus Ritter falar e escrever. A skill [skave-ideias-ritter](../../.claude/skills/skave-ideias-ritter/SKILL.md) lê este arquivo antes de cada geração ou revisão e o atualiza sempre que Ritter corrige uma frase no chat ou edita um `conteudo.md` diretamente.
 
-**Último registro:** 10 de Dezembro, 2026
+**Último registro:** 15 de Dezembro, 2026
 
 Registre padrões, não só frases soltas. O objetivo é que o texto soe como o Ritter, e não como uma copy genérica com expressões dele espalhadas.
 
@@ -60,6 +60,7 @@ Registre padrões, não só frases soltas. O objetivo é que o texto soe como o 
 | 10 de Dezembro, 2026 | Legenda do LinkedIn de 9 de Dezembro (O que a empresa diz e o que o cliente entende) | "\"Plataforma completa.\" O cliente lê e entende: faz tudo, então ainda não sei pra que serve." | "Quando você diz: \"Plataforma completa\" o cliente lê e entende que você faz tudo, então ainda não sei pra que serve." | Abre pela cena, falando com a pessoa ("quando você diz"), em vez de soltar a citação sozinha. Prefere a frase corrida ao fragmento cortado por dois-pontos. |
 | 10 de Dezembro, 2026 | Mesma legenda | "Quase todo site de software…"; "…o cliente não guarda nenhuma." | "Quase todo site de SaaS…"; "…o cliente geralmente não se encaixa em nenhuma." | Diz "SaaS" em vez de "software" quando fala do público. Suaviza o absoluto ("geralmente") e olha pelo lado do cliente se reconhecer na frase, não de lembrar dela. |
 | 10 de Dezembro, 2026 | Mesma legenda | "O problema é que, quando a frase…"; "E, sem um motivo claro pra escolher, ele compara…"; pergunta final em parágrafo próprio | "O problema é que quando a frase…"; "E sem um motivo claro pra escolher ele compara…"; pergunta colada no fim do último parágrafo | Menos vírgula, no ritmo de quem fala. A pergunta de fechamento continua o raciocínio, no mesmo parágrafo. |
+| 15 de Dezembro, 2026 | Pedido no chat, textos da semana de 15 a 22 de Dezembro | Frases curtas separadas por ponto e vírgulas a cada oração ("A Southwest decidiu ser a companhia aérea de tarifa baixa. O Herb Kelleher… explicava isso com um exemplo: alguém do marketing aparece…"; "No seu SaaS, funcionalidade nova, segmento novo… Sem essa frase, cada decisão vira reunião, e quase sempre quem decide é você.") | "A Southwest decidiu que ia ser a companhia aérea de tarifa baixa e o Herb Kelleher… explicava isso com um exemplo bem simples: imagina alguém do marketing chegando…"; "Sem essa frase cada decisão vira uma reunião e quase sempre quem acaba decidindo é você." | Texto fluido, como se ele mesmo estivesse digitando: menos ponto final picotando a ideia e menos vírgula. Junta as orações com "e", "mas", "porque", "então", "só que", tira a vírgula depois de oração curta no começo ("Se não ajuda ela não entra") e põe as palavras de conversa que ligam a frase ("bem simples", "já", "acaba", "ainda hoje"). Vale para slides, falas, Tweets e legendas. |
 
 ## O que ele não fala
 

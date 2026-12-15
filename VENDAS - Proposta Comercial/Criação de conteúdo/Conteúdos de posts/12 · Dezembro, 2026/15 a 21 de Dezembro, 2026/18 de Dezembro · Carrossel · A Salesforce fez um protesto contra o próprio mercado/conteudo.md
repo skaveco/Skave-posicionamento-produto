@@ -17,19 +17,19 @@ link_arte:
 ## Texto publicável
 
 ### Slide 1
-**Título:** A Salesforce fez um protesto contra o próprio mercado. E foi assim que todo mundo entendeu o que ela vendia 👉
+**Título:** A Salesforce fez um protesto contra o próprio mercado e foi assim que todo mundo entendeu o que ela vendia 👉
 
 ### Slide 2
-Quando a Salesforce começou, em 1999, software de empresa era instalado nos computadores do cliente, demorava meses pra funcionar e custava caro pra manter. A Salesforce vendia pela internet.
+Quando a Salesforce começou, lá em 1999, software de empresa era instalado nos computadores do cliente, demorava meses pra funcionar e custava caro pra manter, e a Salesforce vendia tudo pela internet.
 
 ### Slide 3
-Em vez de explicar isso numa lista de vantagens, eles escolheram contra o que estavam: um logo com a palavra "software" riscada e a frase "No Software". Chegaram a fazer um protesto com cartazes na porta do evento de um concorrente.
+Só que em vez de explicar isso numa lista de vantagens eles escolheram contra o que estavam: um logo com a palavra "software" riscada e a frase "No Software". Eles chegaram a fazer um protesto com cartaz na porta do evento de um concorrente.
 
 ### Slide 4
-Escolher contra o que a sua empresa está deixa claro o que ela é. No seu SaaS, pode ser a planilha, o sistema que leva meses pra implantar ou o contrato que prende o cliente.
+Quando você escolhe contra o que a sua empresa está fica muito mais claro o que ela é. No seu SaaS pode ser a planilha, o sistema que leva meses pra implantar ou o contrato que prende o cliente.
 
 ### Slide 5
-**Título:** Contra o que o seu SaaS está? Escreve em uma frase. Salva pra lembrar.
+**Título:** Contra o que o seu SaaS está? Escreve isso em uma frase e salva pra lembrar.
 
 ## Visual
 
@@ -43,7 +43,7 @@ Carrossel no estilo dos infográficos do LinkedIn: sem foto, um desenho próprio
 
 ## Legenda
 
-O Marc Benioff conta essa história no livro *Behind the Cloud*. O protesto era meio teatro, e funcionou porque deixou claro em segundos o que a Salesforce era. Quando você diz contra o que está, o cliente que tem raiva daquilo se reconhece na hora. Me segue, que essa semana tem mais histórias de marca pra aplicar no seu SaaS.
+O Marc Benioff conta essa história no livro *Behind the Cloud*. O protesto era meio teatro e funcionou porque deixou claro em segundos o que a Salesforce era. Quando você diz contra o que está o cliente que tem raiva daquilo se reconhece na hora. Me segue que essa semana tem mais histórias de marca pra aplicar no seu SaaS.
 
 ## Notas de produção
 

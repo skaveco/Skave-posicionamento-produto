@@ -24,13 +24,13 @@ Em 2007 o Steve Jobs apresentou um aparelho que ninguém nunca tinha visto usand
 (Tela dividida, trecho da apresentação) Ele disse que ia lançar três produtos: um iPod, um telefone e um comunicador de internet.
 
 ### Take 3
-Repetiu os três algumas vezes, a plateia foi entendendo, e aí ele revelou que os três eram um aparelho só, chamado iPhone.
+Repetiu os três algumas vezes até a plateia entender e só aí revelou que os três eram um aparelho só, chamado iPhone.
 
 ### Take 4
-Repara no que ele fez. Ele explicou uma coisa nova usando o que a plateia já conhecia, sem falar de tela, de processador ou de lista de recursos.
+Repara no que ele fez: explicou uma coisa nova usando o que a plateia já conhecia e nem precisou falar de tela, de processador ou de lista de recursos.
 
 ### Take 5
-Faz isso com o seu SaaS. Pega o que o seu cliente já usa hoje, a planilha, o WhatsApp, o caderno, e explica o seu produto a partir disso.
+Faz isso com o seu SaaS e pega o que o seu cliente já usa hoje, seja a planilha, o WhatsApp ou o caderno, pra explicar o seu produto a partir disso.
 
 ### Take 6
 Manda esse vídeo pro seu sócio e testa essa lógica na apresentação da empresa.
@@ -55,7 +55,7 @@ Manda esse vídeo pro seu sócio e testa essa lógica na apresentação da empre
 
 ## Legenda
 
-Quando o produto é novo, o cliente não tem onde encaixar ele na cabeça. O Jobs resolveu isso usando três coisas que a plateia já tinha no bolso. Pro seu SaaS vale a mesma lógica: começa pelo que o cliente já usa e mostra o que muda. Me segue, que essa semana eu trago mais casos assim pra aplicar no seu SaaS.
+Quando o produto é novo o cliente não tem onde encaixar ele na cabeça, e o Jobs resolveu isso usando três coisas que a plateia já tinha no bolso. Pro seu SaaS vale a mesma lógica: começa pelo que o cliente já usa e mostra o que muda. Me segue que essa semana eu trago mais casos assim pra aplicar no seu SaaS.
 
 ## Notas de produção
 

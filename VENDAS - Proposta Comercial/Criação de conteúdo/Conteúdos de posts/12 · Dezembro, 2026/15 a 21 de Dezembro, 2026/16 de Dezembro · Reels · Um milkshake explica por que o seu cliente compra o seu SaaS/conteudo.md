@@ -21,19 +21,19 @@ link_arte:
 Uma rede de fast food queria vender mais milkshake e descobriu que o concorrente dela era a banana.
 
 ### Take 2
-Eles mudaram sabor, tamanho e preço e nada mudou nas vendas. Aí chamaram o Clayton Christensen, um professor de Harvard, e o time dele foi pra loja olhar quem comprava.
+Eles já tinham mudado sabor, tamanho e preço e as vendas nem se mexiam, até que chamaram o Clayton Christensen, um professor de Harvard, e o time dele foi pra loja ver quem comprava.
 
 ### Take 3
-Boa parte comprava de manhã cedo, sozinho, e levava pro carro. Era gente com um caminho longo e chato até o trabalho, que queria algo pra ocupar a mão e segurar a fome até o almoço.
+E boa parte comprava de manhã cedo, sozinho, e levava pro carro. Era gente com um caminho longo e chato até o trabalho que queria alguma coisa pra ocupar a mão e segurar a fome até o almoço.
 
 ### Take 4
-O milkshake concorria com a banana, com o donut, com o pão. Quem compra contrata o produto pra fazer um trabalho, e o trabalho ali era deixar a viagem menos chata.
+Então o milkshake concorria com a banana, com o donut e com o pão, porque quem compra contrata o produto pra fazer um trabalho e o trabalho ali era deixar a viagem menos chata.
 
 ### Take 5
-Agora pensa no seu SaaS. Qual é o trabalho que o seu cliente contrata ele pra fazer? Quase nunca é o que tá escrito na lista de funcionalidades.
+Agora pensa no seu SaaS: qual é o trabalho que o seu cliente contrata ele pra fazer? Quase nunca é o que tá escrito na lista de funcionalidades.
 
 ### Take 6
-Manda esse vídeo pro seu sócio e faz essa pergunta pra ele hoje.
+Manda esse vídeo pro seu sócio e faz essa pergunta pra ele ainda hoje.
 
 ## Opções de gancho
 
@@ -55,7 +55,7 @@ Manda esse vídeo pro seu sócio e faz essa pergunta pra ele hoje.
 
 ## Legenda
 
-Essa história é do Clayton Christensen e é a base de uma ideia chamada jobs to be done: o cliente contrata o produto pra resolver alguma coisa da vida dele. Quando você descobre esse trabalho, você para de brigar por funcionalidade e começa a falar do que o cliente quer resolver. Me segue, que essa semana tem mais casos assim pra aplicar no seu SaaS.
+Essa história é do Clayton Christensen e é a base de uma ideia chamada jobs to be done, que no fundo diz que o cliente contrata o produto pra resolver alguma coisa da vida dele. Quando você descobre que trabalho é esse você para de brigar por funcionalidade e começa a falar do que o cliente quer resolver. Me segue que essa semana tem mais casos assim pra aplicar no seu SaaS.
 
 ## Notas de produção
 
