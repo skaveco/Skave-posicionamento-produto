@@ -17,7 +17,7 @@ link_arte:
 ## Texto publicável
 
 ### Slide 1
-**Título:** A Salesforce fez um protesto contra o próprio mercado e foi assim que todo mundo entendeu o que ela vendia 👉
+**Título:** A Salesforce fez um protesto contra o próprio mercado e foi assim que todo mundo entendeu o que ela vendia
 
 ### Slide 2
 Quando a Salesforce começou, lá em 1999, software de empresa era instalado nos computadores do cliente, demorava meses pra funcionar e custava caro pra manter, e a Salesforce vendia tudo pela internet.
@@ -35,7 +35,7 @@ Quando você escolhe contra o que a sua empresa está fica muito mais claro o qu
 
 Carrossel no estilo dos infográficos do LinkedIn: sem foto, um desenho próprio por slide.
 
-- Slide 1: só o texto, centralizado (pedido do Ritter em 15 de Dezembro, 2026: capas só com texto)
+- Slide 1: modelo Capa do brand kit (selo BRANDING, avatar, "Posicione-se ou será posicionado", título de 80 px, nome e seta), sem o emoji 👉 (pedido do Ritter em 15 de Dezembro, 2026)
 - Slide 2: tabela "Software tradicional × Salesforce" (instalação, tempo pra funcionar, onde roda), sem números
 - Slide 3: três placas de protesto lado a lado
 - Slide 4: três cartões com inimigos possíveis do seu SaaS (planilha, implantação de meses, contrato que prende)

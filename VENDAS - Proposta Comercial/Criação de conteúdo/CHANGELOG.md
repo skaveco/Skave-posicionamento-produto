@@ -6,7 +6,7 @@ Registro simples das mudanças nas regras de conteúdo. A mais recente fica em c
 
 - Ritter pediu menos pontos e vírgulas em todas as copys: o texto tem que soar como se ele mesmo estivesse digitando, com as orações ligadas por "e", "mas", "porque" e "então". Os 11 posts de 15 a 22 de Dezembro foram reescritos assim, e o padrão está em `Linguagem-do-Ritter.md`.
 - Crédito de foto de licença livre vai no fim da legenda do post, nunca escrito em cima da foto.
-- **Capas só com texto:** a capa dos carrosséis fica só com a frase, maior e centralizada no slide, sem desenho. Exceção pontual: a capa com foto real do caso, como a da Southwest em 15/12.
+- **Capas só com texto, no modelo Capa do brand kit:** a capa dos carrosséis usa o modelo Capa do Figma e do Claude Design (selo BRANDING à esquerda, avatar no centro, "Posicione-se ou será posicionado" à direita, título de 80 px, nome com o selo e a seta redonda embaixo), sem desenho e sem o emoji 👉 no fim do título, nas cores do resto do carrossel. Exceção pontual: a capa com foto real do caso, como a da Southwest em 15/12.
 
 ## 15 de Dezembro, 2026 · Desenho ocupando o slide e fotos reais dos casos
 

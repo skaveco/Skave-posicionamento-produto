@@ -17,7 +17,7 @@ link_arte:
 ## Texto publicável
 
 ### Slide 1
-**Título:** Como eu leio a proposta comercial de um SaaS em 10 minutos (e as 4 marcações que quase sempre aparecem) 👉
+**Título:** Como eu leio a proposta comercial de um SaaS em 10 minutos (e as 4 marcações que quase sempre aparecem)
 
 ### Slide 2
 **1. A primeira página fala de quem?**
@@ -41,7 +41,7 @@ Eu abro os dois lado a lado e se o site promete uma coisa e a proposta destaca o
 
 Carrossel no estilo dos infográficos do LinkedIn: sem foto, um desenho próprio por slide.
 
-- Slide 1: só o texto, centralizado (pedido do Ritter em 15 de Dezembro, 2026: capas só com texto)
+- Slide 1: modelo Capa do brand kit (selo BRANDING, avatar, "Posicione-se ou será posicionado", título de 80 px, nome e seta), sem o emoji 👉 (pedido do Ritter em 15 de Dezembro, 2026)
 - Slide 2: primeira página da proposta com "Fundada em 2015..." riscado e, ao lado, um balão com a frase do cliente
 - Slide 3: linha do tempo da proposta com as páginas "Preço" e "O que muda pra você", e uma seta trocando a ordem
 - Slide 4: site e proposta lado a lado, com frases diferentes em destaque
