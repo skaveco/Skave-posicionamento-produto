@@ -21,6 +21,12 @@ Três reels para validar os [padrões dos virais](../Criação%20de%20conteúdo/
 - **"O teu vendedor tá inventando a tua empresa toda reunião"** · Reels · Frase + defesa (Opinião do founder) · afirmação polêmica. Tela: "TEU VENDEDOR INVENTA A TUA EMPRESA TODA REUNIÃO". CTA: pergunta real ("Se eu ligar agora pros teus três vendedores, eles explicam a tua empresa igual?"). Topo · Vida de fundador de SaaS.
 - **"Prometi que nunca mais ia dar desconto pra fechar"** · Reels · História com virada · confissão, gancho no pico. Tela: "PROMETI QUE NUNCA MAIS IA FAZER ISSO". CTA: enviar ao sócio que libera desconto no fim do mês. Topo · Vida de fundador de SaaS. **Depende de história real do Ritter**; sem ela, usar outra confissão verdadeira (o tímido que virou palestrante).
 
+## Pautas guardadas (15 de Dezembro, 2026)
+
+Ritter gostou e pediu para guardar para outro dia.
+
+- **"O Nubank escolheu o roxo porque nenhum banco usava"** · Reels · Falado · Topo · Marca que vende. O roxo virou símbolo porque veio junto de uma decisão maior (banco sem tarifa e sem agência); cor diferente em produto igual não teria colado. Ideia que a pessoa leva: antes de mudar a cara, decidir em que a empresa é diferente. Tela: "O ROXO DO NUBANK VEIO DEPOIS". CTA: manda pro sócio. **Conferir a fonte** (entrevistas dos fundadores sobre a escolha da cor) antes de escrever.
+
 ## Ideias de série (guardadas em 2 de Dezembro, 2026)
 
 Ritter achou interessante, mas preferiu não começar agora. Ficam aqui para quando quiser:
