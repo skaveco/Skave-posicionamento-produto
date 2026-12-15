@@ -1,4 +1,4 @@
-# Exemplo do layout de 15 de Dezembro, 2026 (desenho ocupando a área até a margem de baixo). Fotos opcionais em imgs.json: {"p1": [arquivo, crédito, posição]}.
+# Exemplo do layout de 15 de Dezembro, 2026 (desenho ocupando a área até a margem de baixo). Fotos opcionais em imgs.json, ao lado do script: {"p1": [arquivo, crédito, posição]}.
 # Carrosséis do Instagram no estilo dos infográficos do LinkedIn (decisão de 7 de Dezembro, 2026).
 # Cada slide: perfil, texto aprovado e um desenho próprio da pauta. Exemplos: semana de 8 a 14 de Dezembro, 2026.
 # Rode numa pasta de trabalho: gera dc/ (artboards do canvas) e pv/ (prévias em HTML).

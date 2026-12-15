@@ -35,7 +35,7 @@ No seu SaaS, funcionalidade nova, segmento novo, parceria e até o post de amanh
 
 Carrossel no estilo dos infográficos do LinkedIn: sem foto, um desenho próprio por slide.
 
-- Slide 1: cartão de embarque com o destino "Tarifa baixa" (ou foto real de um avião da Southwest, quando houver, com crédito)
+- Slide 1: foto real de um Boeing 737 da Southwest entre nuvens (`fotos/southwest-737-N454WN.jpg`), com o crédito abaixo
 - Slide 2: balão do marketing sugerindo a salada e um cardápio de bordo
 - Slide 3: fluxograma "A salada ajuda a gente a ser a companhia de tarifa baixa?" com "Sim: entra" e "Não: fica de fora", e o cardápio com a salada riscada
 - Slide 4: tabela com quatro decisões do SaaS e a coluna "Passa pela frase?" em aberto
@@ -50,6 +50,9 @@ Essa história tá no livro *Ideias que colam*, dos irmãos Chip e Dan Heath. O 
 Carrossel de texto, modo escuro (14/12 foi claro). Post extra de hoje, 18h30, fora da grade de 10. CTA principal: salvar. Convite para seguir na legenda. A salada é um exemplo que o Kelleher usava pra explicar a estratégia, por isso o texto diz "explicava com um exemplo" e não conta como um fato que aconteceu num voo.
 
 ## Base e dependências
+
+Foto da capa: "Southwest Boeing 737-700 N454WN BWI MD1", de Acroterion, Wikimedia Commons, licença CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Southwest_Boeing_737-700_N454WN_BWI_MD1.jpg). O crédito aparece no slide.
+
 
 *Ideias que colam* (*Made to Stick*), Chip e Dan Heath, capítulo 1 (o exemplo da salada de frango e a frase "THE low-fare airline").
 
