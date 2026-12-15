@@ -6,7 +6,7 @@
 # Os vídeos brutos ficam no Google Drive do Ritter; nada de vídeo é versionado no repositório.
 import json,sys,subprocess,os,re
 cfg=json.load(open(sys.argv[1]))
-W='/tmp/claude-0/s/553761589809/scratchpad/ed/'+cfg['name']+'/'
+W=cfg.get('workdir','./')+cfg['name']+'/'
 os.makedirs(W,exist_ok=True)
 FPS=30
 def run(c):
