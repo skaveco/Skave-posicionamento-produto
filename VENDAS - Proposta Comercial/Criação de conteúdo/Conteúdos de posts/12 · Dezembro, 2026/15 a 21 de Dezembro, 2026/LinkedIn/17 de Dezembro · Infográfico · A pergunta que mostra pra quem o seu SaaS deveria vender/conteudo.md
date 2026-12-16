@@ -9,7 +9,7 @@ funil: Meio
 pilar: Marca que vende
 dor: O SaaS tenta vender pra todo mundo e não sabe qual cliente valoriza mais o produto (documento 04, dores práticas)
 ordem: 1
-status: em produção
+status: arte pronta
 producao: Gerador de infográfico (exemplo_linkedin_17-19-12.py)
 template: Infográfico (padrão do Tweet)
 modo_cor: Escuro
@@ -36,7 +36,7 @@ Se você mandasse essa pergunta hoje pros seus clientes, sabe quem responderia "
 
 ## Notas de produção
 
-Adaptação para o LinkedIn do carrossel de 17/12 (Superhuman). No LinkedIn, o post é a legenda; sem convite para seguir e sem "tua". Texto e arte esperando aprovação do Ritter.
+Adaptação para o LinkedIn do carrossel de 17/12 (Superhuman). No LinkedIn, o post é a legenda; sem convite para seguir e sem "tua". Texto e arte aprovados por Ritter em 16 de Dezembro, 2026.
 
 ## Base e dependências
 

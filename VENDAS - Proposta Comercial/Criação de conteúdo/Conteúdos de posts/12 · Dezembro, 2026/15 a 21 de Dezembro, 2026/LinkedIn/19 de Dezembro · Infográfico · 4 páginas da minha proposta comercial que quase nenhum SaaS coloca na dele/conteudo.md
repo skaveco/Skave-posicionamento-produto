@@ -9,7 +9,7 @@ funil: Meio
 pilar: Marca que vende
 dor: Site, proposta, redes e apresentação comercial descrevem o produto de maneiras diferentes (documento 04, dores práticas)
 ordem: 1
-status: em produção
+status: arte pronta
 producao: Gerador de infográfico (exemplo_linkedin_17-19-12.py)
 template: Infográfico (padrão do Tweet)
 modo_cor: Escuro
@@ -39,8 +39,8 @@ Quantas dessas quatro a sua última proposta tem?
 
 ## Notas de produção
 
-Adaptação para o LinkedIn do carrossel de 22/12 (proposta). Sai antes do original, no LinkedIn. No LinkedIn, o post é a legenda; sem convite para seguir e sem "tua". Texto e arte esperando aprovação do Ritter.
+Pauta só do LinkedIn: o carrossel de 22/12 no Instagram foi descartado por Ritter em 16 de Dezembro, 2026. No LinkedIn, o post é a legenda; sem convite para seguir e sem "tua". Texto e arte aprovados por Ritter em 16 de Dezembro, 2026.
 
 ## Base e dependências
 
-Mesma base do carrossel de 22/12: `Modelos de proposta/_modelos-de-proposta.md` (páginas 3, 5, 12 e 14). Sem fontes externas.
+Base: `Modelos de proposta/_modelos-de-proposta.md` (páginas 3, 5, 12 e 14). Sem fontes externas.

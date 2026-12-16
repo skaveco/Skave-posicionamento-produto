@@ -22,9 +22,9 @@ Posts adaptados das pautas do Instagram, na pasta `LinkedIn/` desta semana. Fica
 
 | Data | Horário | Formato | Título | Status |
 | --- | --- | --- | --- | --- |
-| 17 de Dezembro | 8h30 | Infográfico | [A pergunta que mostra pra quem o seu SaaS deveria vender](<LinkedIn/17 de Dezembro · Infográfico · A pergunta que mostra pra quem o seu SaaS deveria vender/conteudo.md>) | em produção |
-| 18 de Dezembro | 8h30 | Infográfico | [Com quem o seu cliente compara o seu SaaS de verdade](<LinkedIn/18 de Dezembro · Infográfico · Com quem o seu cliente compara o seu SaaS de verdade/conteudo.md>) | em produção |
-| 19 de Dezembro | 8h30 | Infográfico | [4 páginas da minha proposta comercial que quase nenhum SaaS coloca na dele](<LinkedIn/19 de Dezembro · Infográfico · 4 páginas da minha proposta comercial que quase nenhum SaaS coloca na dele/conteudo.md>) | em produção |
+| 17 de Dezembro | 8h30 | Infográfico | [A pergunta que mostra pra quem o seu SaaS deveria vender](<LinkedIn/17 de Dezembro · Infográfico · A pergunta que mostra pra quem o seu SaaS deveria vender/conteudo.md>) | arte pronta |
+| 18 de Dezembro | 8h30 | Infográfico | [Com quem o seu cliente compara o seu SaaS de verdade](<LinkedIn/18 de Dezembro · Infográfico · Com quem o seu cliente compara o seu SaaS de verdade/conteudo.md>) | arte pronta |
+| 19 de Dezembro | 8h30 | Infográfico | [4 páginas da minha proposta comercial que quase nenhum SaaS coloca na dele](<LinkedIn/19 de Dezembro · Infográfico · 4 páginas da minha proposta comercial que quase nenhum SaaS coloca na dele/conteudo.md>) | arte pronta |
 
 ## Pendências
 

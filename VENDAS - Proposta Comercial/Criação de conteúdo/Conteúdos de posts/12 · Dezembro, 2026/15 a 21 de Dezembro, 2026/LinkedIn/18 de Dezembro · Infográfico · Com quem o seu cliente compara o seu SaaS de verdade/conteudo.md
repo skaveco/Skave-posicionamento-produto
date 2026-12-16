@@ -9,7 +9,7 @@ funil: Topo
 pilar: Marca que vende
 dor: O comprador compara preço ou lista de funcionalidades porque não percebe a diferença relevante (documento 04, dores práticas)
 ordem: 1
-status: em produção
+status: arte pronta
 producao: Gerador de infográfico (exemplo_linkedin_17-19-12.py)
 template: Infográfico (padrão do Tweet)
 modo_cor: Claro
@@ -36,7 +36,7 @@ Pergunta pro seu último cliente o que ele usava antes de você. A resposta muda
 
 ## Notas de produção
 
-Junta o Reels de 16/12 (milkshake) e o Tweet de 18/12 (planilha). No LinkedIn, o post é a legenda; sem convite para seguir e sem "tua". Texto e arte esperando aprovação do Ritter.
+Junta o Reels de 16/12 (milkshake) e o Tweet de 18/12 (planilha). No LinkedIn, o post é a legenda; sem convite para seguir e sem "tua". Texto e arte aprovados por Ritter em 16 de Dezembro, 2026.
 
 ## Base e dependências
 
