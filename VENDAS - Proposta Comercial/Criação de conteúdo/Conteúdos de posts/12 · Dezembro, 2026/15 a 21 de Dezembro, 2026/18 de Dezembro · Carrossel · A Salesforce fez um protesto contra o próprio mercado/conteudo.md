@@ -9,7 +9,7 @@ funil: Topo
 pilar: Marca que vende
 dor: O comprador compara preço ou lista de funcionalidades porque não percebe a diferença relevante (documento 04, dores práticas)
 ordem: 2
-status: em produção
+status: arte pronta
 producao: Claude Design
 template: Carrossel infográfico
 modo_cor: escuro
@@ -39,7 +39,7 @@ Carrossel no estilo dos infográficos do LinkedIn: sem foto, um desenho próprio
 
 - Slide 1: modelo Capa do brand kit (selo BRANDING, avatar, "Posicione-se ou será posicionado", título de 80 px, nome e seta), sem o emoji 👉 (pedido do Ritter em 15 de Dezembro, 2026)
 - Slide 2: tabela "Software tradicional × Salesforce" (instalação, tempo pra funcionar, onde roda), sem números
-- Slide 3: foto real do protesto "No Software" (pessoas com as placas), no lugar da ilustração (pedido de Ritter em 16 de Dezembro, 2026). Foto a receber do Ritter; crédito no fim da legenda, nunca na arte
+- Slide 3: foto real do protesto "No Software" (pessoas com as placas), no lugar da ilustração (pedido de Ritter em 16 de Dezembro, 2026). Foto enviada por Ritter em 16 de Dezembro, 2026 (`foto/protesto-no-software.webp`): funcionários com placas "The Cloud Must Go On" e a mascote "No Software", provavelmente do protesto na porta do Oracle OpenWorld de 2011, não do primeiro, contra a Siebel. Crédito da foto no fim da legenda quando a fonte for conhecida, nunca na arte
 - Slide 4: texto em destaque e a lista dos inimigos possíveis (planilha, implantação de meses, contrato que prende), sem caixas
 - Slide 5: placa em branco "Contra ______" na largura da coluna de texto, alinhada pelas mesmas bordas do título
 
