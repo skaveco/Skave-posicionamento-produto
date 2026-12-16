@@ -4,7 +4,7 @@ Os dois posts de terça 22 fecham a grade de 10 da semana de 15 a 21 de Dezembro
 
 | Data | Horário | Formato | Publicação | Funil | Pilar | Status |
 | --- | --- | --- | --- | --- | --- | --- |
-| 22 de Dezembro | 12h | Carrossel · Lista | [Como eu leio a proposta comercial de um SaaS em 10 minutos](<22 de Dezembro · Carrossel · Como eu leio a proposta comercial de um SaaS em 10 minutos/conteudo.md>) | Meio | Marca que vende | em produção |
+| 22 de Dezembro | 12h | Carrossel · Lista | [4 páginas da minha proposta comercial que quase nenhum SaaS coloca na dele](<22 de Dezembro · Carrossel · 4 páginas da minha proposta comercial que quase nenhum SaaS coloca na dele/conteudo.md>) | Meio | Marca que vende | em produção |
 | 22 de Dezembro | 18h30 | Reels · Frase | [Liga pro último cliente que cancelou e faz essas 3 perguntas](<22 de Dezembro · Reels · Liga pro último cliente que cancelou e faz essas 3 perguntas/conteudo.md>) | Meio | Vida de fundador de SaaS | aprovado |
 
 ## Pendências
