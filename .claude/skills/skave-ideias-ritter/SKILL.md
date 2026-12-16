@@ -46,6 +46,8 @@ Conteúdos de posts/
 ---
 titulo: Se o cliente só entende seu SaaS na demo, a explicação chegou tarde
 data: 17 de Novembro, 2026
+horario: 18h30
+horario_motivo: Começo do pico da noite (18h a 21h): sai pouco antes do auge pra ganhar as primeiras interações.
 rede: Instagram
 formato: Carrossel
 tipo_reels: <somente em reels: Falado ou Frase>
@@ -89,6 +91,8 @@ link_arte:
 - **Todo post tem `## Legenda`** (decisão de Ritter em 11 de Novembro, 2026), em todos os formatos: de duas a quatro frases que acrescentam algo à peça (um contexto, um bastidor, uma opinião), sem repetir o texto da arte (no reel de frase a legenda é mais longa e carrega o conteúdo, ver [Reels de frase](#reels-de-frase)), seguindo os vícios proibidos e a variedade de CTA. Quando o convite para seguir estiver na legenda, ela termina com ele. A legenda aparece no calendário, com botão de copiar.
 
 ### Sincronize o calendário
+
+**Horário de postagem (pedido de Ritter em 16 de Dezembro, 2026):** todo `conteudo.md` traz `horario` (ex.: `12h`, `18h30`) e `horario_motivo`, uma frase curta com o porquê. Quem escolhe é esta skill, a partir da estratégia (horários vigentes no [doc 11](../../../VENDAS%20-%20Proposta%20Comercial/Estratégia%20de%20marca%20pessoal%20e%20conteúdo%20-%20Ritter/11-distribuicao-formatos-e-rotina.md)) e dos insights do relatório de desempenho mais recente (picos de seguidores online, dia de maior audiência, formato que rende melhor em cada faixa). Hoje: dia de um post às 18h30; dia de dois, às 12h (o formato de ler e salvar) e às 18h30 (o Reels ou o post de maior alcance); quinta é o maior pico (18h a 21h); fim de semana ainda sem dado próprio. Quando um relatório novo mudar o quadro, ajuste os horários das semanas seguintes e diga o motivo. Posts do LinkedIn também levam horário, com o motivo; sem dado próprio da rede, diga que é um teste. O calendário mostra o horário no card e o motivo no detalhe, e ordena os posts do dia pelo horário. A coluna `Horário` do `_semana.md` repete o mesmo valor.
 
 O [Calendário de conteúdos](https://claude.ai/artifact/T3DQXBTVPCYaDKvso5y7xJ) mostra os posts por dia e status. No lugar da dor, ele mostra a sugestão de gravação e formato (pedido de Ritter em 15 de Dezembro, 2026), que o script tira do `**Formato viral:**` das `## Notas de produção` e da seção `## Vídeo de fundo` nos Reels, e da primeira frase das notas nos outros formatos: escreva ali, em todo Reels, como gravar (selfie, tela dividida, cortes, cenário, objeto na mão). Ele não lê as pastas: os dados ficam no banco do artifact (coleção `posts`) e são atualizados por esta skill e pelas skills de produção. Os `conteudo.md` continuam sendo a fonte oficial; o calendário é só visualização.
 

@@ -1,6 +1,8 @@
 ---
 titulo: Um milkshake explica por que o seu cliente compra o seu SaaS
 data: 16 de Dezembro, 2026
+horario: 18h30
+horario_motivo: Começo do pico da noite (18h a 21h): sai pouco antes do auge pra ganhar as primeiras interações quando o público chega.
 rede: Instagram
 formato: Reels
 tipo_reels: Falado

@@ -1,6 +1,8 @@
 ---
 titulo: O concorrente que mais tira cliente do seu SaaS se chama planilha
 data: 18 de Dezembro, 2026
+horario: 12h
+horario_motivo: Começo do pico do almoço (12h a 15h): o tweet pra ler e salvar no intervalo, e o post da noite não disputa com ele.
 rede: Instagram
 formato: Tweet
 funil: Topo

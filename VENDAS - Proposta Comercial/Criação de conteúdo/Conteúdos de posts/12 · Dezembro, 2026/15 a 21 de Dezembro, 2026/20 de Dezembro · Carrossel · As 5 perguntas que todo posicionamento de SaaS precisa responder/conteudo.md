@@ -1,6 +1,8 @@
 ---
 titulo: As 5 perguntas que todo posicionamento de SaaS precisa responder
 data: 20 de Dezembro, 2026
+horario: 18h30
+horario_motivo: Sábado e domingo ainda não têm dado próprio: fica no horário de teste da noite (18h30) pra comparar com os dias úteis.
 rede: Instagram
 formato: Carrossel
 funil: Meio

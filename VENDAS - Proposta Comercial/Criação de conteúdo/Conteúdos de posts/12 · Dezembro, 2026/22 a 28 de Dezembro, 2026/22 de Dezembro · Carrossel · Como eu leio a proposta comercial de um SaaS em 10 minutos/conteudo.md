@@ -1,6 +1,8 @@
 ---
 titulo: Como eu leio a proposta comercial de um SaaS em 10 minutos
 data: 22 de Dezembro, 2026
+horario: 12h
+horario_motivo: Começo do pico do almoço (12h a 15h): o carrossel pra ler e salvar no intervalo, e o post da noite não disputa com ele.
 rede: Instagram
 formato: Carrossel
 funil: Meio

@@ -2,6 +2,10 @@
 
 Registro simples das mudanças nas regras de conteúdo. A mais recente fica em cima. As regras completas estão na skill `skave-ideias-ritter`; os exemplos, em `Modelos de posts/`.
 
+## 16 de Dezembro, 2026 · Horário de postagem no calendário
+
+- A pedido de Ritter, cada post traz o horário de postagem indicado pela skill, com o motivo, a partir da estratégia e dos insights dos relatórios. Ficam no frontmatter do `conteudo.md` (`horario` e `horario_motivo`), e o calendário mostra o horário no card e o motivo no detalhe. Preenchidos de 15 a 22 de Dezembro: 12h nos carrosséis e no Tweet dos dias de dois posts, 18h30 nos demais; quinta à noite é o maior pico; sábado e domingo seguem às 18h30 até ter dado próprio.
+
 ## 15 de Dezembro, 2026 · Regras de UI nos carrosséis
 
 - Ritter achou os slides de 17 a 22/12 apertados e com o desenho esticado: "nem todo card precisa preencher aquele espaço". A regra de encher o slide até a margem de baixo saiu. Agora vale escala tipográfica fixa, grade de 8 px, conteúdo no centro ótico, elementos no tamanho do conteúdo e composições variadas dentro do carrossel (só texto, texto com elemento, elemento em destaque). Os slides 2 a 5 dos carrosséis de 17, 18, 20 e 22/12 foram refeitos assim (`exemplo_17-22-12_ui.py`), nas pastas e no canvas.

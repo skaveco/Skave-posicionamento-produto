@@ -1,6 +1,8 @@
 ---
 titulo: O dono de uma companhia aérea explicava a estratégia inteira com uma salada
 data: 15 de Dezembro, 2026
+horario: 18h30
+horario_motivo: Começo do pico da noite (18h a 21h): sai pouco antes do auge pra ganhar as primeiras interações quando o público chega.
 rede: Instagram
 formato: Carrossel
 funil: Topo

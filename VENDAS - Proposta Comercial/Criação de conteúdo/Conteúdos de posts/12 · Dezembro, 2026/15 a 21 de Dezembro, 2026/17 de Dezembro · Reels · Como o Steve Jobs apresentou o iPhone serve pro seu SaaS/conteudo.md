@@ -1,6 +1,8 @@
 ---
 titulo: Como o Steve Jobs apresentou o iPhone serve pro seu SaaS
 data: 17 de Dezembro, 2026
+horario: 18h30
+horario_motivo: Quinta das 18h às 21h é o maior pico da semana: o post sai às 18h30, logo no começo dele.
 rede: Instagram
 formato: Reels
 tipo_reels: Falado

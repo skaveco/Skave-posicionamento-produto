@@ -1,6 +1,8 @@
 ---
 titulo: Depoimento que vende sai de 3 perguntas
 data: 19 de Dezembro, 2026
+horario: 18h30
+horario_motivo: Sábado e domingo ainda não têm dado próprio: fica no horário de teste da noite (18h30) pra comparar com os dias úteis.
 rede: Instagram
 formato: Reels
 tipo_reels: Falado

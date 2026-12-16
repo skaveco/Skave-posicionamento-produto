@@ -1,6 +1,8 @@
 ---
 titulo: A pergunta que a Superhuman fez pros usuários pra descobrir pra quem vender
 data: 17 de Dezembro, 2026
+horario: 12h
+horario_motivo: Começo do pico do almoço (12h a 15h): o carrossel pra ler e salvar no intervalo, e o post da noite não disputa com ele.
 rede: Instagram
 formato: Carrossel
 funil: Meio
