@@ -16,6 +16,16 @@ Linha da semana: **casos reais e ferramentas que o dono de SaaS aplica na mesma 
 | 20 de Dezembro | 18h30 | Carrossel · Lista | [As 5 perguntas que todo posicionamento de SaaS precisa responder](<20 de Dezembro · Carrossel · As 5 perguntas que todo posicionamento de SaaS precisa responder/conteudo.md>) | Meio | Marca que vende | em produção |
 | 21 de Dezembro | 18h30 | Reels · Falado (tela dividida) | [A Slack nasceu como ferramenta interna de um jogo que não deu certo](<21 de Dezembro · Reels · A Slack nasceu como ferramenta interna de um jogo que não deu certo/conteudo.md>) | Topo | Vida de fundador de SaaS | arte pronta |
 
+## LinkedIn
+
+Posts adaptados das pautas do Instagram, na pasta `LinkedIn/` desta semana. Ficam fora dos totais do `_calendario.md`. Horário de 8h30 em teste (sem dado próprio da rede).
+
+| Data | Horário | Formato | Título | Status |
+| --- | --- | --- | --- | --- |
+| 17 de Dezembro | 8h30 | Infográfico | [A pergunta que mostra pra quem o seu SaaS deveria vender](<LinkedIn/17 de Dezembro · Infográfico · A pergunta que mostra pra quem o seu SaaS deveria vender/conteudo.md>) | em produção |
+| 18 de Dezembro | 8h30 | Infográfico | [Com quem o seu cliente compara o seu SaaS de verdade](<LinkedIn/18 de Dezembro · Infográfico · Com quem o seu cliente compara o seu SaaS de verdade/conteudo.md>) | em produção |
+| 19 de Dezembro | 8h30 | Infográfico | [4 páginas da minha proposta comercial que quase nenhum SaaS coloca na dele](<LinkedIn/19 de Dezembro · Infográfico · 4 páginas da minha proposta comercial que quase nenhum SaaS coloca na dele/conteudo.md>) | em produção |
+
 ## Pendências
 
 - **Fontes a conferir:** os casos (Southwest, milkshake, Superhuman, iPhone, Salesforce e Slack) foram escritos de memória porque o ambiente da sessão não abre as fontes. Cada `conteudo.md` traz a fonte para conferir antes de aprovar.
