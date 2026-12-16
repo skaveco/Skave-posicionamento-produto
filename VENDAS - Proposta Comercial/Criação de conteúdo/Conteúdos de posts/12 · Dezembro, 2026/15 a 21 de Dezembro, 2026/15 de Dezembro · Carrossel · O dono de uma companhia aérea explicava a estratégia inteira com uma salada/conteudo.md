@@ -7,7 +7,7 @@ funil: Topo
 pilar: Marca que vende
 dor: As decisões de comunicação e de produto dependem do fundador, porque a empresa não tem um critério claro (documento 04)
 ordem: 1
-status: arte pronta
+status: publicado
 producao: Claude Design
 template: Carrossel infográfico
 modo_cor: escuro
