@@ -9,7 +9,7 @@ funil: Meio
 pilar: Marca que vende
 dor: O SaaS tenta falar com todo mundo e não sabe qual cliente valoriza mais o produto (documento 04)
 ordem: 1
-status: em produção
+status: arte pronta
 producao: Claude Design
 template: Carrossel infográfico
 modo_cor: claro
