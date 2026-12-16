@@ -9,7 +9,7 @@ funil: Topo
 pilar: Marca que vende
 dor: O comprador compara preço ou lista de funcionalidades porque não percebe a diferença relevante (documento 04, dores práticas)
 ordem: 1
-status: em produção
+status: arte pronta
 producao: Claude Design
 template: Tweet
 modo_cor: claro

@@ -39,9 +39,9 @@ Carrossel no estilo dos infográficos do LinkedIn: sem foto, um desenho próprio
 
 - Slide 1: modelo Capa do brand kit (selo BRANDING, avatar, "Posicione-se ou será posicionado", título de 80 px, nome e seta), sem o emoji 👉 (pedido do Ritter em 15 de Dezembro, 2026)
 - Slide 2: tabela "Software tradicional × Salesforce" (instalação, tempo pra funcionar, onde roda), sem números
-- Slide 3: uma placa de protesto com "SOFTWARE" riscado
+- Slide 3: foto real do protesto "No Software" (pessoas com as placas), no lugar da ilustração (pedido de Ritter em 16 de Dezembro, 2026). Foto a receber do Ritter; crédito no fim da legenda, nunca na arte
 - Slide 4: texto em destaque e a lista dos inimigos possíveis (planilha, implantação de meses, contrato que prende), sem caixas
-- Slide 5: placa em branco "Contra ______"
+- Slide 5: placa em branco "Contra ______" na largura da coluna de texto, alinhada pelas mesmas bordas do título
 
 ## Legenda
 

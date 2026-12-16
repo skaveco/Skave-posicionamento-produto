@@ -9,7 +9,7 @@ funil: Meio
 pilar: Marca que vende
 dor: O comprador compara preço ou lista de funcionalidades porque não percebe a diferença relevante (documento 04, dores práticas)
 ordem: 1
-status: em produção
+status: arte pronta
 producao: Claude Design
 template: Carrossel infográfico
 modo_cor: claro
@@ -40,7 +40,7 @@ Esse é o seu cliente ideal e quase sempre é um grupo bem menor do que você go
 A categoria é o atalho que faz o cliente entender o resto, e se ela tá errada ele compara você com quem não devia.
 
 ### Slide 5
-**Título:** Responde as cinco por escrito antes de mexer no site, no logo ou no anúncio e salva pra fazer junto com o seu sócio.
+**Título:** Responde as cinco por escrito antes de mexer no site, no logo ou no anúncio.
 
 ## Visual
 

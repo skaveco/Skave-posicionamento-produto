@@ -26,21 +26,23 @@ link_arte: https://claude.ai/artifact/SxYsCMmc5oB2Xgw7eb8Vdw#page-s15-21
 E a pessoa tinha três respostas pra escolher: muito decepcionado, um pouco decepcionado ou nada decepcionado.
 
 ### Slide 3
+**O que fazer com as respostas**
 **1. Separa quem respondeu "muito decepcionado"**
 Esse é o grupo que mais valoriza o seu SaaS, então olha o cargo, o tamanho da empresa e o momento que eles estão vivendo.
 
+### Slide 4
 **2. Pergunta pra eles qual é o maior ganho**
 As palavras que eles usarem são as mesmas que vão pro seu site.
 
-### Slide 4
+### Slide 5
+**Título:** E os outros dois grupos?
 **3. Olha pro "um pouco decepcionado"**
 Pergunta o que falta pra eles e constrói o que for parecido com o ganho do primeiro grupo.
-
 **4. Ignora o "nada decepcionado"**
 Tentar agradar quem não sentiria falta é o jeito mais rápido de virar um produto genérico.
 
-### Slide 5
-**Título:** Faz essa pergunta pros seus clientes ainda essa semana e salva pra não esquecer as quatro etapas.
+### Slide 6
+**Título:** Faz essa pergunta pros seus clientes ainda essa semana e salva pra não esquecer.
 
 ## Visual
 
@@ -49,8 +51,9 @@ Carrossel no estilo dos infográficos do LinkedIn: sem foto, um desenho próprio
 - Slide 1: modelo Capa do brand kit (selo BRANDING, avatar, "Posicione-se ou será posicionado", título de 80 px, nome e seta), sem o emoji 👉 (pedido do Ritter em 15 de Dezembro, 2026)
 - Slide 2: só tipografia, a pergunta em destaque e as três respostas como a lista da pesquisa
 - Slide 3: três grupos de pessoas, o "muito decepcionado" destacado
-- Slide 4: tabela "Resposta × O que fazer"
-- Slide 5: checklist das quatro etapas para salvar
+- Slide 4: a frase do cliente num balão virando a frase do site, com as mesmas palavras (exemplo ilustrativo)
+- Slide 5: só tipografia, os outros dois grupos em lista numerada, o "nada" em cor de apoio
+- Slide 6: cartão com a pergunta e as três respostas, pra copiar e mandar
 
 ## Legenda
 
@@ -65,3 +68,5 @@ Carrossel de lista, modo claro. CTA principal: salvar. Convite para seguir na le
 Artigo do Rahul Vohra na First Round Review ("How Superhuman Built an Engine to Find Product/Market Fit") e a régua de 40% do Sean Ellis.
 
 **Fonte a conferir.** O ambiente onde estas pautas foram escritas não abre a fonte original, então o caso foi escrito de memória. Antes de aprovar, conferir na fonte indicada os detalhes do caso. Se algum não bater, ajustar o texto ou trocar a pauta.
+
+**Narrativa refeita (pedido de Ritter em 16 de Dezembro, 2026):** a partir do slide 3 a história se perdia (tabela e checklist repetiam os passos). Agora é uma ideia por slide: o grupo que importa, as palavras dele no site, os outros dois grupos e a pergunta pra copiar. 6 slides.
