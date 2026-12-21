@@ -70,7 +70,7 @@ Quatro pilares. Cada um parte de uma situação que o leitor reconhece, mostra u
 
 **Exemplos de pauta:**
 
-1. **A indicação que chega pedindo o que a empresa não faz mais.** Começa por uma cena real da Skave (pedido de logo vindo de alguém que conheceu a Skave na fase de identidade visual) e vai pra consequência: quem chega pela versão antiga chega com o preço da versão antiga na cabeça. *Instagram, Reels falado.* Foi o primeiro teste proposto e Ritter não aprovou; fica guardada.
+1. **O Instagram já fala da empresa de hoje e o site ainda vende a de antes.** Observação das rodadas de prospecção, sem citar empresa. *Instagram, Reels falado.* É o primeiro teste (seção 3), no lugar da pauta da indicação pedindo logo, que Ritter não aprovou.
 2. **Pergunta pra IA o que a tua empresa faz.** Ritter mostra a resposta para a própria Skave (fato verificável na hora) e explica de onde a IA tirou aquilo. A decisão: o que precisa mudar primeiro pra resposta mudar. *LinkedIn ou Instagram, conforme o resultado.*
 
 **Canais:** Instagram (cena e bastidor da Skave) e Threads (a cena curta da indicação).
