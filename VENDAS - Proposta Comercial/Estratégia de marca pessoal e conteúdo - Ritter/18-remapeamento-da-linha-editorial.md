@@ -1,6 +1,6 @@
 # Remapeamento da linha editorial
 
-**Status: proposta de 21 de Dezembro, 2026.** Nenhuma regra muda até Ritter aprovar. A grade já programada continua como está; a nova linha entra pela próxima pauta, substituindo peças, sem posts extras.
+**Status: proposta de 21 de Dezembro, 2026.** Ritter achou que a linha faz sentido e trocou o primeiro teste (seção 3). Documentos, skills e regras ainda não foram atualizados. A grade já programada continua como está; a nova linha entra pela próxima pauta, substituindo peças, sem posts extras.
 
 **Base desta análise:** documentos 00, 03, 04, 09 e 12 desta pasta; `Linguagem-do-Ritter.md` e `CHANGELOG.md`; as pautas de 1 a 22 de Dezembro em `Conteúdos de posts/12 · Dezembro, 2026/`; os relatórios de desempenho (13 a 29 de Novembro, diagnóstico de 4 de Dezembro e Insights de 8 de Novembro a 8 de Dezembro); o resumo das propostas de Brand Launch e Brand Evolution; e `SKAVE - Posicionamento/dores-publico-alvo.md`.
 
@@ -70,7 +70,7 @@ Quatro pilares. Cada um parte de uma situação que o leitor reconhece, mostra u
 
 **Exemplos de pauta:**
 
-1. **A indicação que chega pedindo o que a empresa não faz mais.** Começa por uma cena real da Skave (pedido de logo vindo de alguém que conheceu a Skave na fase de identidade visual) e vai pra consequência: quem chega pela versão antiga chega com o preço da versão antiga na cabeça. *Instagram, Reels falado.* É o primeiro teste (seção 3).
+1. **A indicação que chega pedindo o que a empresa não faz mais.** Começa por uma cena real da Skave (pedido de logo vindo de alguém que conheceu a Skave na fase de identidade visual) e vai pra consequência: quem chega pela versão antiga chega com o preço da versão antiga na cabeça. *Instagram, Reels falado.* Foi o primeiro teste proposto e Ritter não aprovou; fica guardada.
 2. **Pergunta pra IA o que a tua empresa faz.** Ritter mostra a resposta para a própria Skave (fato verificável na hora) e explica de onde a IA tirou aquilo. A decisão: o que precisa mudar primeiro pra resposta mudar. *LinkedIn ou Instagram, conforme o resultado.*
 
 **Canais:** Instagram (cena e bastidor da Skave) e Threads (a cena curta da indicação).
@@ -137,57 +137,52 @@ Quatro pilares. Cada um parte de uma situação que o leitor reconhece, mostra u
 
 ## 3. Primeiro teste
 
+**Teste recusado (21 de Dezembro, 2026):** a primeira proposta, "A indicação que chega pedindo o que a gente não faz mais" (bastidor da Skave recebendo pedido de logo), não foi aprovada por Ritter. Fica registrada para não voltar.
+
 **Onde entra:** um dos Reels falados da grade de 23 a 29 de Dezembro, ainda não planejada, na vaga que iria para "Marca que vende" ou para um caso famoso. O Reels de 22/12 ("Liga pro último cliente que cancelou"), já aprovado, fica como está.
 
-**Pauta:** *A indicação que chega pedindo o que a gente não faz mais.* Pilar 1. Instagram, Reels falado, Ritter falando pra câmera.
+**Pauta:** *O Instagram já fala da empresa de hoje e o site ainda vende a de antes.* Pilares 1 e 3. Instagram, Reels falado, Ritter falando pra câmera.
 
-**Por que essa:** é a única cena forte da nova linha que já tem base no próprio repositório. A Skave concentrou a venda em posicionamento, pedidos de "só logo" constam como baixa aderência (documento 03) e a base do perfil veio do público de design (relatórios de 29/11 e 4/12). Ritter conta um bastidor dele mesmo, sem dar aula e sem precisar de autorização de cliente, e a situação é a mesma de quem lidera uma empresa tech que evoluiu.
+**De onde vem a observação:** das rodadas de prospecção de novembro e dezembro (`Prospecção/`, de Ritter e de Seifert), que leram o site de mais de 40 empresas de tecnologia e anotaram a necessidade de cada uma. Das 90 observações registradas, 33 são de coerência, e um padrão se repete: o perfil da marca ou do fundador já fala da versão nova (agentes de IA, clientes maiores, o que foi lançado no ano) e o título do site continua na versão de lançamento ("tudo em um só lugar", "fácil de usar", falando com quem está começando). É observação real, de leitura feita e registrada, e é a situação que o leitor reconhece no próprio site.
 
-**O que precisa de Ritter antes de escrever o roteiro:** a cena real. Quando foi o último pedido assim, como chegou (indicação, direct, evento) e o que ele fez com esse pedido. Se não houver um caso recente, usar a alternativa no fim desta seção, que se apoia só em dado já registrado.
+**O que precisa de Ritter antes de gravar:** confirmar que reconhece esse padrão nas leituras (se viu com os próprios olhos alguns desses sites) e se prefere dizer "eu li" ou "a gente leu". O roteiro abaixo usa "a gente", que vale para as rodadas dele e do Seifert.
+
+**Cuidado:** as empresas lidas são leads, algumas já abordadas ou a abordar. O post não cita nome, não mostra print e não descreve nenhum site a ponto de a empresa se reconhecer como exemplo. Se um lead responder, a conversa segue pelo direct e entra no `_leads.md`.
 
 ### Cena de abertura
 
-> Ainda hoje chega indicação pra Skave pedindo um logo, e faz tempo que a gente não vende só logo.
+> Nas últimas semanas a gente leu o site de mais de 40 empresas de tecnologia, e em várias delas o Instagram já fala da empresa de hoje enquanto o site ainda vende a de antes.
 
-*(Trocar "ainda hoje" pela situação exata que Ritter contar: "semana passada", "no evento de tal dia", quem indicou, sem expor o nome.)*
-
-Na tela, nos dois primeiros segundos: **"AINDA CHEGA GENTE PEDINDO O QUE A GENTE NÃO FAZ MAIS"**.
+Na tela, nos dois primeiros segundos: **"O TEU SITE AINDA VENDE A EMPRESA DE ANTES"**.
 
 ### Ponto de vista
 
 O que o roteiro desenvolve, em takes curtos, de uma respirada cada:
 
-- Quem indicou não tá errado, ele conhece a Skave da época em que a gente fazia identidade visual e conta pros outros o que viveu com a gente.
-- A indicação é a parte da marca que a empresa não controla, então ela sempre chega com alguns anos de atraso.
-- Com empresa de tecnologia isso pesa mais, porque o produto muda rápido: a empresa já atende cliente maior, já resolve outra coisa, e quem te indica ainda descreve a primeira versão.
-- Aí a primeira reunião começa corrigindo, e quem chegou achando que era uma coisa simples já chega com o preço da coisa simples na cabeça.
-- Enquanto a tua marca não diz com clareza o que a empresa é hoje, quem te indica vai continuar vendendo a versão antiga por você.
-- *(Take que só entra com fato confirmado: o que Ritter fez com o pedido que recebeu, ou o que mudou na Skave pra isso acontecer menos.)*
+- O padrão é quase sempre o mesmo: o fundador posta sobre agente de IA, sobre cliente grande, sobre o que lançou esse ano, e o título do site continua dizendo tudo em um só lugar.
+- Faz sentido, porque post sai toda semana e o site foi escrito no lançamento, e depois disso ninguém mais mexeu na primeira frase.
+- Só que quem ainda não te conhece chega pelo site, pela busca ou pela IA, que também lê o teu site.
+- Aí essa pessoa te coloca do lado da solução mais simples e compara pelo preço da solução mais simples, porque se você parece igual a escolha é por preço.
+- Quando eu vejo isso, a primeira coisa que eu olho é a primeira frase do site, se ela diz o que a empresa resolve hoje e pra quem, antes de pensar em cor ou em layout.
 
 ### Fechamento
 
-> Eu queria muito saber de quem tem empresa de tecnologia: qual foi o último pedido que chegou por indicação pra uma coisa que a tua empresa já não faz, ou não faz mais daquele jeito? Me conta aqui embaixo.
+> Eu quero muito saber de quem lidera empresa de tecnologia: o que a tua empresa faz hoje que a primeira frase do teu site ainda não diz?
 
-A pergunta é de pesquisa, não de venda: as respostas viram material para o pilar 1 (com cuidado de não expor ninguém). O convite para seguir fica numa frase curta no fim da legenda, como já é regra.
+A pergunta pede uma situação concreta, e as respostas viram material para os pilares 1 e 3 (sem expor ninguém). O convite para seguir fica numa frase curta no fim da legenda, como já é regra.
 
 ### Como saber se funcionou
 
 | Sinal | Como medir |
 | --- | --- |
-| **Principal:** alguém de empresa tech responde com uma situação concreta | Contar comentários e directs que descrevem um caso (o que pediram, o que a empresa faz hoje). Abrir o perfil de quem respondeu e anotar se é fundador, sócio ou liderança de empresa de tecnologia. |
-| Conversa que vira contato | Directs vindos do post, anotados no `_leads.md` com origem "Instagram inbound". |
+| **Principal:** alguém de empresa tech responde com uma situação concreta | Contar comentários e directs que dizem o que a empresa faz hoje e o site não diz. Abrir o perfil de quem respondeu e anotar se é fundador, sócio ou liderança de empresa de tecnologia. |
+| Conversa que vira contato | Directs vindos do post, anotados no `_leads.md` com origem "Instagram inbound". Lead da prospecção que responder também conta. |
 | Envios | Envios do Reels, comparados com os Reels falados de 15 a 21/12 (casos famosos). |
 | Curtidas e alcance | Só como contexto. A semana de Natal derruba o alcance de todo mundo. |
 
 Uma ou duas respostas de pessoas certas, com situação concreta, valem mais do que o post ganhar curtidas.
 
-### Alternativa, se não houver cena recente de pedido
-
-Usar o dado que já está nos relatórios: **"Quando eu olhei quem me segue, a maior parte chegou aqui quando eu falava de design."** O ponto de vista e o fechamento são os mesmos, aplicados ao próprio perfil: Ritter mudou o que faz e parte do público ainda espera o conteúdo antigo, como acontece com empresa tech que evoluiu.
-
----
-
-## O que muda se Ritter aprovar
+## O que muda quando Ritter aprovar a aplicação
 
 Nada disso foi alterado ainda. Com a aprovação, entram no CHANGELOG e nos documentos:
 
