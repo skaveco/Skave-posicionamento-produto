@@ -29,6 +29,7 @@ Cada tema tem um Markdown próprio. O PDF *Estratégia de Marca e Conteúdo — 
 | [15](15%20-%20ganchos-de-conteúdos.md) | Referências para criar ganchos de abertura variados |
 | [16](16-perfis-youtube-tiktok-linkedin.md) | Bio, capa e descrição sugeridas para YouTube, TikTok e LinkedIn |
 | [17](17-referencia-carol-iasmim.md) | Análise do perfil @carol.iasmim e mecanismos aplicados às pautas (23 de Novembro, 2026) |
+| [18](18-remapeamento-da-linha-editorial.md) | Remapeamento da linha editorial para empresas de tecnologia: auditoria, pilares novos e primeiro teste (proposta de 21 de Dezembro, 2026, aguardando aprovação) |
 | [Brand kit](../Criação%20de%20conteúdo/Brand-kit-mateus-ritter.md) | Cores, tipografias, templates e regras visuais da marca pessoal de Ritter |
 | [Linguagem do Ritter](../Criação%20de%20conteúdo/Linguagem-do-Ritter.md) | Expressões, trocas registradas e o que Ritter não fala; guia vivo da voz das copies |
 
