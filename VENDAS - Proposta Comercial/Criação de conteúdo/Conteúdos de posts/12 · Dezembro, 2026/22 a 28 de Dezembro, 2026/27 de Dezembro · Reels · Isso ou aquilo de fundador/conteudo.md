@@ -10,7 +10,7 @@ funil: Topo
 pilar: Faixa pessoal · fim de ano
 dor: Sem dor do cliente: post da faixa pessoal (documento 09), no conteúdo leve de fim de ano pedido por Ritter em 22 de Dezembro, 2026
 ordem: 1
-status: rascunho
+status: aprovado
 producao:
 template:
 modo_cor:
@@ -80,4 +80,4 @@ Fiz esse jogo pra fechar o ano mais leve, mas a de "vender ou entregar" eu ainda
 
 ## Base e dependências
 
-As respostas são de Ritter, na gravação. Nenhuma foi escrita por ele aqui.
+As respostas são de Ritter, na gravação. Nenhuma foi escrita por ele aqui. Texto aprovado em 22 de Dezembro, 2026: a frase da legenda sobre "vender ou entregar" só fica se for verdade na gravação; senão, trocar pela pergunta em que ele mais hesitar.

@@ -11,7 +11,7 @@ O Reels de terça 22 fecha a grade da semana de 15 a 21 de Dezembro (ciclo de te
 | 24 de Dezembro | 18h30 | Tweet | [Empreender é passar o ano explicando o que a tua empresa faz](<24 de Dezembro · Tweet · Empreender é passar o ano explicando o que a tua empresa faz/conteudo.md>) | Topo | Faixa pessoal · fim de ano | aprovado |
 | 25 de Dezembro | 18h30 | Reels · Frase | [Natal é a única noite do ano em que eu não falo de posicionamento](<25 de Dezembro · Reels · Natal é a única noite do ano em que eu não falo de posicionamento/conteudo.md>) | Topo | Faixa pessoal · fim de ano | aprovado |
 | 26 de Dezembro | 18h30 | Carrossel · Lista | [4 perguntas pra fazer a retrospectiva da tua empresa antes de 2027](<26 de Dezembro · Carrossel · 4 perguntas pra fazer a retrospectiva da tua empresa antes de 2027/conteudo.md>) | Meio | 1 · O mercado ainda conhece a versão antiga | aprovado |
-| 27 de Dezembro | 18h30 | Reels · Falado | [Isso ou aquilo de fundador](<27 de Dezembro · Reels · Isso ou aquilo de fundador/conteudo.md>) | Topo | Faixa pessoal · fim de ano | rascunho |
+| 27 de Dezembro | 18h30 | Reels · Falado | [Isso ou aquilo de fundador](<27 de Dezembro · Reels · Isso ou aquilo de fundador/conteudo.md>) | Topo | Faixa pessoal · fim de ano | aprovado |
 | 28 de Dezembro | 12h | Carrossel · Lista | [Os livros que eu li em 2026](<28 de Dezembro · Carrossel · Os livros que eu li em 2026/conteudo.md>) | Topo | Faixa pessoal · fim de ano | aprovado |
 | 28 de Dezembro | 18h30 | Carrossel · Fotos | [Meu 2026 em fotos](<28 de Dezembro · Carrossel · Meu 2026 em fotos/conteudo.md>) | Topo | Faixa pessoal · fim de ano | rascunho |
 
