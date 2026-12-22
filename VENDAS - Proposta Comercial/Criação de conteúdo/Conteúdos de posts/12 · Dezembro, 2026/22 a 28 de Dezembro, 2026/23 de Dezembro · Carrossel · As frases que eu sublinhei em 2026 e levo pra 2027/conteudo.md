@@ -24,19 +24,22 @@ link_arte:
 ### Slide 2
 **"O sucesso é treinável."**
 
+### Slide 3
 **"Pessoas precisam de pessoas."**
 
-### Slide 3
+### Slide 4
 **"Todo mundo nasce com predisposição pra alguma coisa, mas se ela não for trabalhada não serve pra nada."**
 
+### Slide 5
 **"Se uma pessoa não se conhece, ela não sabe em que ponto se sustenta pra ter coragem."**
 
-### Slide 4
+### Slide 6
 **"Você nunca pode ser o melhor da sala. Tem que estar onde as pessoas são melhores que você, porque é isso que te motiva a melhorar."**
 
+### Slide 7
 **"Faça o que quiser, pense como quiser, mas não culpe ninguém pelos seus resultados."**
 
-### Slide 5
+### Slide 8
 **Título:** Qual delas tu leva pra 2027? Me conta aqui embaixo.
 
 ## Visual
@@ -44,8 +47,8 @@ link_arte:
 Carrossel infográfico, sem foto. As frases são o elemento principal, em tipografia grande, com respiro.
 
 - Slide 1: modelo Capa do brand kit, só o título
-- Slides 2 a 4: duas frases por slide, cada uma com um traço de marca-texto desenhado atrás de uma palavra-chave ("treinável", "pessoas", "trabalhada", "coragem", "melhores que você", "resultados"), e o crédito pequeno no rodapé: "Joel Jota, *Esteja, viva e permaneça 100% presente*"
-- Slide 5: só o texto
+- Slides 2 a 7: uma frase por slide (pedido de Ritter em 22 de Dezembro, 2026), com um traço de marca-texto desenhado atrás de uma palavra-chave ("treinável", "pessoas", "trabalhada", "coragem", "melhores que você", "resultados"), e o crédito pequeno no rodapé: "Joel Jota, *Esteja, viva e permaneça 100% presente*"
+- Slide 8: só o texto
 
 ## Legenda
 
@@ -53,7 +56,7 @@ Essas são as frases que eu deixei marcadas no *Esteja, viva e permaneça 100% p
 
 ## Notas de produção
 
-Carrossel de frases, faixa pessoal, leve de fim de ano. Substitui a pauta "3 coisas que eu aprendi postando todo dia desde novembro", recusada por Ritter em 22 de Dezembro, 2026: ele não quer falar dos testes de criação de conteúdo. CTA principal: comentário (pergunta de verdade). Convite para seguir na legenda.
+Carrossel de frases, faixa pessoal, leve de fim de ano. Substitui a pauta "3 coisas que eu aprendi postando todo dia desde novembro", recusada por Ritter em 22 de Dezembro, 2026: ele não quer falar dos testes de criação de conteúdo. Oito slides, exceção ao limite de cinco pedida por Ritter (uma frase por tela). CTA principal: comentário (pergunta de verdade). Convite para seguir na legenda.
 
 ## Base e dependências
 
