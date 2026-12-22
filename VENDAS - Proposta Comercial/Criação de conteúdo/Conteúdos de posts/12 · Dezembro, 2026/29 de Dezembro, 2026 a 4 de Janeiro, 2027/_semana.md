@@ -4,7 +4,7 @@ Fecha a grade leve de fim de ano pedida por Ritter em 22 de Dezembro, 2026. O Re
 
 | Data | Horário | Formato | Publicação | Funil | Pilar | Status |
 | --- | --- | --- | --- | --- | --- | --- |
-| 29 de Dezembro | 18h30 | Reels · Frase | [O último dia normal da Skave em 2026](<29 de Dezembro · Reels · O último dia normal da Skave em 2026/conteudo.md>) | Topo | Faixa pessoal · fim de ano | rascunho |
+| 29 de Dezembro | 18h30 | Reels · Frase | [O último dia normal da Skave em 2026](<29 de Dezembro · Reels · O último dia normal da Skave em 2026/conteudo.md>) | Topo | Faixa pessoal · fim de ano | aprovado |
 
 ## Pendências
 
