@@ -71,5 +71,5 @@ Lista de livros enviada por Ritter em 22 de Dezembro, 2026: *Mais esperto que o 
 - Se uma pessoa não se conhece, ela não sabe em que ponto se sustenta pra ter coragem.
 - Todo mundo nasce com predisposição pra alguma coisa, mas se ela não for trabalhada não serve pra nada.
 - Se você não sabe dizer não, não vai estar 100% presente naquilo que te interessa.
-- Se você só fica num ambiente em que é o melhor da sala, dificilmente vai crescer. Precisa ir pra outro em que é limitado, enxerga uma coisa nova pra aprender e se esforça pra melhorar.
+- Você nunca pode ser o melhor da sala: tem que estar em lugares com pessoas melhores que você, que te desafiam e te fazem aprender, pra se motivar a melhorar (interpretação corrigida por Ritter em 22 de Dezembro, 2026).
 - Faça o que quiser, pense como quiser, mas não culpe ninguém pelos seus resultados. A meta de 15 páginas por dia é do carrossel de 1 de Dezembro, 2026. Confirmar a frase da legenda sobre a rotina.

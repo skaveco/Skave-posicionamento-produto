@@ -32,7 +32,7 @@ link_arte:
 **"Se uma pessoa não se conhece, ela não sabe em que ponto se sustenta pra ter coragem."**
 
 ### Slide 4
-**"Se você só fica num ambiente em que é o melhor da sala, dificilmente vai crescer."**
+**"Você nunca pode ser o melhor da sala. Tem que estar onde as pessoas são melhores que você, porque é isso que te motiva a melhorar."**
 
 **"Faça o que quiser, pense como quiser, mas não culpe ninguém pelos seus resultados."**
 
@@ -44,7 +44,7 @@ link_arte:
 Carrossel infográfico, sem foto. As frases são o elemento principal, em tipografia grande, com respiro.
 
 - Slide 1: modelo Capa do brand kit, só o título
-- Slides 2 a 4: duas frases por slide, cada uma com um traço de marca-texto desenhado atrás de uma palavra-chave ("treinável", "pessoas", "trabalhada", "coragem", "melhor da sala", "resultados"), e o crédito pequeno no rodapé: "Joel Jota, *Esteja, viva e permaneça 100% presente*"
+- Slides 2 a 4: duas frases por slide, cada uma com um traço de marca-texto desenhado atrás de uma palavra-chave ("treinável", "pessoas", "trabalhada", "coragem", "melhores que você", "resultados"), e o crédito pequeno no rodapé: "Joel Jota, *Esteja, viva e permaneça 100% presente*"
 - Slide 5: só o texto
 
 ## Legenda
@@ -57,4 +57,4 @@ Carrossel de frases, faixa pessoal, leve de fim de ano. Substitui a pauta "3 coi
 
 ## Base e dependências
 
-Trechos que Ritter marcou no livro e leu em 22 de Dezembro, 2026, com redação ajustada só na concordância. Crédito ao livro e ao autor no slide e na legenda. **Conferir na capa** o nome do autor (Ritter disse "Joel J"). A frase "se você não sabe dizer não…" ficou de fora porque está no carrossel dos livros de 28/12.
+Trechos que Ritter marcou no livro e leu em 22 de Dezembro, 2026, com redação ajustada só na concordância. A frase da sala foi corrigida por Ritter no mesmo dia: a ideia do livro é estar em salas com pessoas melhores, que desafiam e fazem aprender, e nunca ser o melhor da sala. Crédito ao livro e ao autor no slide e na legenda. **Conferir na capa** o nome do autor (Ritter disse "Joel J"). A frase "se você não sabe dizer não…" ficou de fora porque está no carrossel dos livros de 28/12.

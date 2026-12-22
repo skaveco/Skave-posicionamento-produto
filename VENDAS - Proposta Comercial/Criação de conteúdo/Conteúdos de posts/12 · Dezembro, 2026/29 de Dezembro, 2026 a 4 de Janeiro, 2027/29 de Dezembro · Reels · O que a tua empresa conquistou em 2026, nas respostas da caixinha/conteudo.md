@@ -68,6 +68,11 @@ Se tu não respondeu, comenta aqui o que a tua empresa conquistou esse ano que e
 - Formato caixinha: cada resposta aparece na tela (print do sticker de resposta, sem o @ de quem respondeu, a não ser com autorização) e tu comenta em uma frase.
 - De 2 a 4 respostas, cerca de 45 segundos no total.
 - O take 8 é a ideia; fala do teu jeito, e só se combinar com o que as respostas trouxerem.
+- **O que comentar em cada resposta** (uma frase, escolhe o que couber):
+  1. **Parabéns com o porquê:** o que naquela conquista é difícil de verdade, do teu olhar de quem também toca uma empresa.
+  2. **Quem ainda não sabe:** se aquilo muda o que a empresa é hoje, quem de fora ainda não ficou sabendo (cliente antigo, indicação, quem só viu o site).
+  3. **Onde contar:** onde essa conquista devia aparecer em janeiro (primeira frase do site, apresentação, perfil do fundador).
+- Exemplo inventado, só pra mostrar o tom (não usar no vídeo): resposta "a gente fechou o primeiro cliente com mais de 500 funcionários"; comentário "isso muda pra quem tu vende, e aposto que o teu site ainda fala com o cliente pequeno".
 
 ## Legenda
 
