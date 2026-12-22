@@ -26,8 +26,8 @@ O Reels de terça 22 fecha a grade da semana de 15 a 21 de Dezembro (ciclo de te
 - **Extra de 22/12:** Ritter publica hoje um vídeo de retrospectiva de 2026 em collab com a Skave e o sócio, feito fora deste fluxo (sem pasta). As pautas de retrospectiva da semana precisam ser conferidas contra ele.
 
 - **Livros (28/12):** falta a frase de Ritter sobre três livros e conferir o nome do Joel Jota na capa.
-- **Fotos e conquistas (28/12):** Ritter vai olhar o que tem com calma.
-- **Trocas de 22 de Dezembro:** o carrossel de aprendizados com o conteúdo (23/12) virou as frases do livro do Joel Jota, e o Reels do que faria diferente (29/12) virou "O que eu quero pra 2027" (a caixinha fica só como interação nos stories). Ritter não quer falar dos testes de criação de conteúdo.
+- **Fotos (28/12):** Ritter escolhe as fotos e monta o post direto no Instagram; o post fica mesmo com o vídeo de retrospectiva de 22/12.
+- **Trocas de 22 de Dezembro:** o carrossel de aprendizados com o conteúdo (23/12) virou as frases do livro do Joel Jota, e o Reels das 12h de 29/12 foi descartado (a caixinha fica só como interação nos stories). Ritter não quer falar dos testes de criação de conteúdo.
 - **Caixinha (23/12):** só interação nos stories, sem virar Reels.
 - **Natal (25/12):** vídeo real da noite e confirmação da brincadeira da legenda.
 - **Gravações:** promessas (23/12) e isso ou aquilo (27/12), com as respostas dele.
