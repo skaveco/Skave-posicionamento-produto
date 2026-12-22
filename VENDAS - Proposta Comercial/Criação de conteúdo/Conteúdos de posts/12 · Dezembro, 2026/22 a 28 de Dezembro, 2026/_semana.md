@@ -12,7 +12,7 @@ O Reels de terça 22 fecha a grade da semana de 15 a 21 de Dezembro (ciclo de te
 | 25 de Dezembro | 18h30 | Reels · Frase | [Natal é a única noite do ano em que eu não falo de posicionamento](<25 de Dezembro · Reels · Natal é a única noite do ano em que eu não falo de posicionamento/conteudo.md>) | Topo | Faixa pessoal · fim de ano | rascunho |
 | 26 de Dezembro | 18h30 | Carrossel · Lista | [4 perguntas pra fazer a retrospectiva da tua empresa antes de 2027](<26 de Dezembro · Carrossel · 4 perguntas pra fazer a retrospectiva da tua empresa antes de 2027/conteudo.md>) | Meio | 1 · O mercado ainda conhece a versão antiga | rascunho |
 | 27 de Dezembro | 18h30 | Reels · Falado | [Isso ou aquilo de fundador](<27 de Dezembro · Reels · Isso ou aquilo de fundador/conteudo.md>) | Topo | Faixa pessoal · fim de ano | rascunho |
-| 28 de Dezembro | 12h | Carrossel · Lista | [Os livros que eu li em 2026](<28 de Dezembro · Carrossel · Os livros que eu li em 2026/conteudo.md>) | Topo | Faixa pessoal · fim de ano | rascunho |
+| 28 de Dezembro | 12h | Carrossel · Lista | [Os livros que eu li em 2026](<28 de Dezembro · Carrossel · Os livros que eu li em 2026/conteudo.md>) | Topo | Faixa pessoal · fim de ano | aprovado |
 | 28 de Dezembro | 18h30 | Carrossel · Fotos | [Meu 2026 em fotos](<28 de Dezembro · Carrossel · Meu 2026 em fotos/conteudo.md>) | Topo | Faixa pessoal · fim de ano | rascunho |
 
 ### LinkedIn
@@ -25,7 +25,7 @@ O Reels de terça 22 fecha a grade da semana de 15 a 21 de Dezembro (ciclo de te
 
 - **Extra de 22/12:** Ritter publica hoje um vídeo de retrospectiva de 2026 em collab com a Skave e o sócio, feito fora deste fluxo (sem pasta). As pautas de retrospectiva da semana precisam ser conferidas contra ele.
 
-- **Livros (28/12):** falta a frase de Ritter sobre três livros e conferir o nome do Joel Jota na capa.
+- **Livros (28/12):** texto aprovado em 22 de Dezembro, 2026; conferir na capa o nome do Joel Jota antes da arte.
 - **Fotos (28/12):** Ritter escolhe as fotos e monta o post direto no Instagram; o post fica mesmo com o vídeo de retrospectiva de 22/12.
 - **Trocas de 22 de Dezembro:** o carrossel de aprendizados com o conteúdo (23/12) virou as frases do livro do Joel Jota, e o Reels das 12h de 29/12 foi descartado (a caixinha fica só como interação nos stories). Ritter não quer falar dos testes de criação de conteúdo.
 - **Caixinha (23/12):** só interação nos stories, sem virar Reels.
