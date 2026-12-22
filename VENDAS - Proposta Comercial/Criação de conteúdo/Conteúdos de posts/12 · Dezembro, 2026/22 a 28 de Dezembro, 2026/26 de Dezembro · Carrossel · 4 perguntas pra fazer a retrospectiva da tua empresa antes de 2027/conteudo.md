@@ -1,0 +1,62 @@
+---
+titulo: 4 perguntas pra fazer a retrospectiva da tua empresa antes de 2027
+data: 26 de Dezembro, 2026
+horario: 18h30
+horario_motivo: Fim de semana de festas, sem dado próprio: fica no horário de teste da noite (18h30).
+rede: Instagram
+formato: Carrossel
+funil: Meio
+pilar: 1 · O mercado ainda conhece a versão antiga
+dor: A marca parece menos madura que a operação; a empresa evoluiu e o mercado ainda vê a versão antiga (documentos 04 e 09)
+ordem: 1
+status: rascunho
+producao:
+template:
+modo_cor:
+link_arte:
+---
+
+## Texto publicável
+
+### Slide 1
+**Título:** 4 perguntas pra fazer a retrospectiva da tua empresa antes de 2027
+
+### Slide 2
+**1. O que a tua empresa faz hoje que não fazia em janeiro?**
+Produto novo, cliente maior, um jeito diferente de entregar, anota tudo, até o que parece pequeno.
+
+**2. Que cliente tu nem imaginava atender?**
+Quase sempre é ele que mostra pra onde a empresa tá indo.
+
+### Slide 3
+**3. O que tu parou de fazer?**
+O que sai também muda a empresa, só que ninguém de fora fica sabendo.
+
+### Slide 4
+**4. O teu site já sabe de tudo isso?**
+Depois das três respostas lê a primeira frase dele e vê se ela ainda fala da empresa de janeiro.
+
+### Slide 5
+**Título:** Salva e faz com o teu sócio antes do dia 31.
+
+## Visual
+
+Carrossel infográfico, sem foto, um desenho por slide.
+
+- Slide 1: modelo Capa do brand kit, só o título
+- Slide 2: linha do tempo de janeiro a dezembro com três marcadores ("produto novo", "cliente maior", "time"), e um card de cliente com o rótulo "nem imaginava"
+- Slide 3: lista com dois itens riscados ("vender só X", "atender todo mundo"), genéricos
+- Slide 4: página de site com a primeira frase destacada e uma etiqueta "janeiro" colada nela
+- Slide 5: só o texto
+
+## Legenda
+
+Eu gosto de fazer essas perguntas no fim do ano porque a empresa muda muito em doze meses e quase sempre quem tá dentro é o último a atualizar o que fala dela. A quarta é a que mais pega, e é sobre ela que eu vou falar bastante em janeiro. Me segue que eu te ajudo a responder.
+
+## Notas de produção
+
+Carrossel de lista, retrospectiva leve de fim de ano com a nova linha editorial (pilar 1). CTA principal: salvar. Convite para seguir na legenda.
+
+## Base e dependências
+
+Sem fontes externas. Os exemplos dos desenhos são genéricos, sem números.

@@ -9,7 +9,7 @@ funil: Topo
 pilar: Marca que vende
 dor: O comprador compara preço ou lista de funcionalidades porque não percebe a diferença relevante (documento 04, dores práticas)
 ordem: 1
-status: arte pronta
+status: publicado
 producao: Gerador de infográfico (exemplo_linkedin_17-19-12.py)
 template: Infográfico (padrão do Tweet)
 modo_cor: Claro

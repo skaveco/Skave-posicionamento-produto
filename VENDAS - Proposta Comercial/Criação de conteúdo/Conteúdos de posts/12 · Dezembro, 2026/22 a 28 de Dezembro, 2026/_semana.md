@@ -1,12 +1,34 @@
 # 22 a 28 de Dezembro, 2026
 
-O Reels de terça 22 fecha a grade da semana de 15 a 21 de Dezembro (ciclo de terça a segunda). O restante desta semana ainda não foi planejado.
+O Reels de terça 22 fecha a grade da semana de 15 a 21 de Dezembro (ciclo de terça a segunda). De 23 a 28 a grade segue o pedido de Ritter em 22 de Dezembro, 2026: conteúdo leve de fim de ano (retrospectiva, aprendizados, conquistas e interação), dentro da nova linha editorial (documento 09). O teste da nova linha ("O Instagram já fala da empresa de hoje e o site ainda vende a de antes", documento 18) fica para a primeira semana de janeiro. De 24 a 27 sai um post por dia, às 18h30.
 
 | Data | Horário | Formato | Publicação | Funil | Pilar | Status |
 | --- | --- | --- | --- | --- | --- | --- |
 | 22 de Dezembro | 18h30 | Reels · Frase | [Liga pro último cliente que cancelou e faz essas 3 perguntas](<22 de Dezembro · Reels · Liga pro último cliente que cancelou e faz essas 3 perguntas/conteudo.md>) | Meio | Vida de fundador de SaaS | aprovado |
+| 23 de Dezembro | 12h | Carrossel · Lista | [3 coisas que eu aprendi postando todo dia desde novembro](<23 de Dezembro · Carrossel · 3 coisas que eu aprendi postando todo dia desde novembro/conteudo.md>) | Topo | Faixa pessoal · fim de ano | rascunho |
+| 23 de Dezembro | 18h30 | Reels · Falado | [As promessas que todo fundador faz em dezembro](<23 de Dezembro · Reels · As promessas que todo fundador faz em dezembro/conteudo.md>) | Topo | Faixa pessoal · fim de ano | rascunho |
+| 23 de Dezembro | Stories | Stories | [Caixinha o que a tua empresa conquistou em 2026](<23 de Dezembro · Stories · Caixinha o que a tua empresa conquistou em 2026/conteudo.md>) | Topo | 1 · O mercado ainda conhece a versão antiga | rascunho |
+| 24 de Dezembro | 18h30 | Tweet | [Empreender é passar o ano explicando o que a tua empresa faz](<24 de Dezembro · Tweet · Empreender é passar o ano explicando o que a tua empresa faz/conteudo.md>) | Topo | Faixa pessoal · fim de ano | rascunho |
+| 25 de Dezembro | 18h30 | Reels · Frase | [Natal é a única noite do ano em que eu não falo de posicionamento](<25 de Dezembro · Reels · Natal é a única noite do ano em que eu não falo de posicionamento/conteudo.md>) | Topo | Faixa pessoal · fim de ano | rascunho |
+| 26 de Dezembro | 18h30 | Carrossel · Lista | [4 perguntas pra fazer a retrospectiva da tua empresa antes de 2027](<26 de Dezembro · Carrossel · 4 perguntas pra fazer a retrospectiva da tua empresa antes de 2027/conteudo.md>) | Meio | 1 · O mercado ainda conhece a versão antiga | rascunho |
+| 27 de Dezembro | 18h30 | Reels · Falado | [Isso ou aquilo de fundador](<27 de Dezembro · Reels · Isso ou aquilo de fundador/conteudo.md>) | Topo | Faixa pessoal · fim de ano | rascunho |
+| 28 de Dezembro | 12h | Carrossel · Lista | [Os livros que eu li em 2026](<28 de Dezembro · Carrossel · Os livros que eu li em 2026/conteudo.md>) | Topo | Faixa pessoal · fim de ano | rascunho |
+| 28 de Dezembro | 18h30 | Carrossel · Fotos | [Meu 2026 em fotos](<28 de Dezembro · Carrossel · Meu 2026 em fotos/conteudo.md>) | Topo | Faixa pessoal · fim de ano | rascunho |
+
+### LinkedIn
+
+| Data | Horário | Formato | Publicação | Funil | Pilar | Status |
+| --- | --- | --- | --- | --- | --- | --- |
+| 23 de Dezembro | 8h30 | Infográfico | [Antes de planejar 2027, responde essas 4 perguntas](<LinkedIn/23 de Dezembro · Infográfico · Antes de planejar 2027, responde essas 4 perguntas/conteudo.md>) | Meio | 1 · O mercado ainda conhece a versão antiga | rascunho |
 
 ## Pendências
+
+- **Livros (28/12):** Ritter mandou a lista em 22 de Dezembro; falta uma frase dele sobre cada livro e conferir dois autores.
+- **Fotos e conquistas (28/12):** Ritter vai olhar o que tem com calma.
+- **Aprendizados (23/12) e o que faria diferente (29/12):** sugestões no chat em 22 de Dezembro, para Ritter escolher.
+- **Natal (25/12):** vídeo real da noite e confirmação da brincadeira da legenda.
+- **Gravações:** promessas (23/12) e isso ou aquilo (27/12), com as respostas dele.
+- **Threads, sugestões sem arquivo:** "Ceia de Natal: alguém pergunta o que a tua empresa faz e tu responde com a versão de 2022." e "Qual foi a coisa que a tua empresa mais mudou esse ano?"
 
 - **Carrossel de 22/12 descartado (16 de Dezembro, 2026):** Ritter manteve a pauta da proposta só no LinkedIn (infográfico de 19/12).
 - **Reels de 22/12:** vídeo de fundo, cena real do Ritter.

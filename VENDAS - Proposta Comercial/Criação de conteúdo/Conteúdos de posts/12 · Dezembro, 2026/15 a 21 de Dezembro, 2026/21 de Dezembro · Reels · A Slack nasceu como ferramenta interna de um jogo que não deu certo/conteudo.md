@@ -10,7 +10,7 @@ funil: Topo
 pilar: Vida de fundador de SaaS
 dor: O fundador olha para o que acha importante no produto e não para o que o cliente mais valoriza (documento 04)
 ordem: 1
-status: arte pronta
+status: publicado
 producao: Edição no Claude Code (vídeo aprovado em 15 de Dezembro, 2026, entregue no chat; brutos no Drive do Ritter)
 template:
 modo_cor:

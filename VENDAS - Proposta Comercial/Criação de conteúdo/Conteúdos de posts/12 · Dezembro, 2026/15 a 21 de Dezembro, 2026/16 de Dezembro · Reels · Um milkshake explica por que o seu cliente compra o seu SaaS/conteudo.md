@@ -10,7 +10,7 @@ funil: Topo
 pilar: Marca que vende
 dor: É difícil explicar o valor do software em poucas palavras (documento 04, dores práticas)
 ordem: 1
-status: arte pronta
+status: publicado
 producao: Edição no Claude Code (vídeo aprovado em 15 de Dezembro, 2026, entregue no chat; brutos no Drive do Ritter)
 template:
 modo_cor:

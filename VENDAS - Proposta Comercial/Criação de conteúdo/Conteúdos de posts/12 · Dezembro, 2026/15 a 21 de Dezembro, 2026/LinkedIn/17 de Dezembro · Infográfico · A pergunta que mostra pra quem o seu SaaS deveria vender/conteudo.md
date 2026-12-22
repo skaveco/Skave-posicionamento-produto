@@ -9,7 +9,7 @@ funil: Meio
 pilar: Marca que vende
 dor: O SaaS tenta vender pra todo mundo e não sabe qual cliente valoriza mais o produto (documento 04, dores práticas)
 ordem: 1
-status: arte pronta
+status: publicado
 producao: Gerador de infográfico (exemplo_linkedin_17-19-12.py)
 template: Infográfico (padrão do Tweet)
 modo_cor: Escuro

@@ -9,7 +9,7 @@ funil: Meio
 pilar: Marca que vende
 dor: Site, proposta, redes e apresentação comercial descrevem o produto de maneiras diferentes (documento 04, dores práticas)
 ordem: 1
-status: arte pronta
+status: publicado
 producao: Gerador de infográfico (exemplo_linkedin_17-19-12.py)
 template: Infográfico (padrão do Tweet)
 modo_cor: Escuro
