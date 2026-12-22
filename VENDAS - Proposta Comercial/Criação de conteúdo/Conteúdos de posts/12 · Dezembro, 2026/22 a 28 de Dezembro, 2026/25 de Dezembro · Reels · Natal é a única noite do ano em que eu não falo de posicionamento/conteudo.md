@@ -10,7 +10,7 @@ funil: Topo
 pilar: Faixa pessoal · fim de ano
 dor: Sem dor do cliente: post da faixa pessoal (documento 09), no conteúdo leve de fim de ano pedido por Ritter em 22 de Dezembro, 2026
 ordem: 1
-status: rascunho
+status: aprovado
 producao:
 template:
 modo_cor:
@@ -56,4 +56,4 @@ Feliz Natal pra ti e pra tua família, aproveita a noite. Me segue que depois da
 
 ## Base e dependências
 
-Depende do vídeo real da noite de Natal. **Confirmar com Ritter** o primeiro parágrafo da legenda (a cena de explicar posicionamento na ceia é uma brincadeira, só fica se ele se reconhecer nela). Alternativa pessoal, se ele preferir: "Fui criado pela minha mãe e pela minha avó" (documento 08), só com o que ele quiser contar.
+Depende do vídeo real da noite de Natal. Texto aprovado por Ritter em 22 de Dezembro, 2026, com a brincadeira da legenda. Alternativa pessoal, se ele preferir: "Fui criado pela minha mãe e pela minha avó" (documento 08), só com o que ele quiser contar.

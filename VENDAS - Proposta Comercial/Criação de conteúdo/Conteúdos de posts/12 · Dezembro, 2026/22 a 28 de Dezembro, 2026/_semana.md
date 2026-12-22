@@ -9,7 +9,7 @@ O Reels de terça 22 fecha a grade da semana de 15 a 21 de Dezembro (ciclo de te
 | 23 de Dezembro | 18h30 | Reels · Falado | [Estar ocupado o ano inteiro não quer dizer que tu evoluiu](<23 de Dezembro · Reels · Estar ocupado o ano inteiro não quer dizer que tu evoluiu/conteudo.md>) | Topo | Faixa pessoal · fim de ano | aprovado |
 | 23 de Dezembro | Stories | Stories | [Caixinha o que a tua empresa conquistou em 2026](<23 de Dezembro · Stories · Caixinha o que a tua empresa conquistou em 2026/conteudo.md>) | Topo | 1 · O mercado ainda conhece a versão antiga | rascunho |
 | 24 de Dezembro | 18h30 | Tweet | [Empreender é passar o ano explicando o que a tua empresa faz](<24 de Dezembro · Tweet · Empreender é passar o ano explicando o que a tua empresa faz/conteudo.md>) | Topo | Faixa pessoal · fim de ano | aprovado |
-| 25 de Dezembro | 18h30 | Reels · Frase | [Natal é a única noite do ano em que eu não falo de posicionamento](<25 de Dezembro · Reels · Natal é a única noite do ano em que eu não falo de posicionamento/conteudo.md>) | Topo | Faixa pessoal · fim de ano | rascunho |
+| 25 de Dezembro | 18h30 | Reels · Frase | [Natal é a única noite do ano em que eu não falo de posicionamento](<25 de Dezembro · Reels · Natal é a única noite do ano em que eu não falo de posicionamento/conteudo.md>) | Topo | Faixa pessoal · fim de ano | aprovado |
 | 26 de Dezembro | 18h30 | Carrossel · Lista | [4 perguntas pra fazer a retrospectiva da tua empresa antes de 2027](<26 de Dezembro · Carrossel · 4 perguntas pra fazer a retrospectiva da tua empresa antes de 2027/conteudo.md>) | Meio | 1 · O mercado ainda conhece a versão antiga | rascunho |
 | 27 de Dezembro | 18h30 | Reels · Falado | [Isso ou aquilo de fundador](<27 de Dezembro · Reels · Isso ou aquilo de fundador/conteudo.md>) | Topo | Faixa pessoal · fim de ano | rascunho |
 | 28 de Dezembro | 12h | Carrossel · Lista | [Os livros que eu li em 2026](<28 de Dezembro · Carrossel · Os livros que eu li em 2026/conteudo.md>) | Topo | Faixa pessoal · fim de ano | aprovado |
@@ -29,7 +29,7 @@ O Reels de terça 22 fecha a grade da semana de 15 a 21 de Dezembro (ciclo de te
 - **Fotos (28/12):** Ritter escolhe as fotos e monta o post direto no Instagram; o post fica mesmo com o vídeo de retrospectiva de 22/12.
 - **Trocas de 22 de Dezembro:** o carrossel de aprendizados com o conteúdo (23/12) virou as frases do livro do Joel Jota, e o Reels das 12h de 29/12 foi descartado (a caixinha fica só como interação nos stories). Ritter não quer falar dos testes de criação de conteúdo.
 - **Caixinha (23/12):** só interação nos stories, sem virar Reels.
-- **Natal (25/12):** vídeo real da noite e confirmação da brincadeira da legenda.
+- **Natal (25/12):** vídeo real da noite.
 - **Gravações:** opinião "ocupado não quer dizer evoluindo" (23/12) e isso ou aquilo (27/12), com as respostas dele.
 - **Threads, sugestões sem arquivo:** "Ceia de Natal: alguém pergunta o que a tua empresa faz e tu responde com a versão de 2022." e "Qual foi a coisa que a tua empresa mais mudou esse ano?"
 
