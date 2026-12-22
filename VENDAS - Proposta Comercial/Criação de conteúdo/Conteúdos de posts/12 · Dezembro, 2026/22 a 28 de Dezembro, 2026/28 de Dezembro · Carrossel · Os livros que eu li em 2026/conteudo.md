@@ -29,11 +29,11 @@ link_arte:
 [Uma frase tua.]
 
 ### Slide 3
-**Você é mais forte do que pensa**, [autor a confirmar]
-[Uma frase tua.]
+**Você é mais forte do que pensa**, Dri Lucena e coautoras
+Histórias reais de superação que mostram que mesmo quando a situação não é favorável a gente sempre encontra um caminho.
 
-**Esteja, viva e permaneça 100% presente**, [autor a confirmar]
-[Uma frase tua.]
+**Esteja, viva e permaneça 100% presente**, Joel Jota
+O que eu mais marquei: se você não sabe dizer não, não vai estar 100% presente naquilo que te interessa.
 
 ### Slide 4
 **A coragem para liderar**, Brené Brown
@@ -52,7 +52,7 @@ Carrossel infográfico, sem foto.
 
 ## Legenda
 
-Em dezembro eu coloquei como meta ler 15 páginas por dia e foi a meta que mais mudou a minha rotina, porque me obrigou a parar um pouco todo dia. Esses foram os livros do ano. Me segue que no dia 31 eu mostro o placar de todas as metas de dezembro.
+Em dezembro eu coloquei como meta ler 15 páginas por dia e foi a meta que mais mudou a minha rotina, porque me obrigou a parar um pouco todo dia. Esses foram os livros do ano. O *Você é mais forte do que pensa* é escrito por sete autoras, Dri Lucena, Albenice Menezes, Ana Liese Vilaça, Ângela Silva, Eliene Araújo, Isabel Melon Neves e Roberta Peretti, e o do Joel Jota tem prefácio do Thiago Nigro. Me segue que no dia 31 eu mostro o placar de todas as metas de dezembro.
 
 ## Notas de produção
 
@@ -60,4 +60,16 @@ Carrossel de lista, faixa pessoal. CTA principal: comentário com indicação de
 
 ## Base e dependências
 
-Lista de livros enviada por Ritter em 22 de Dezembro, 2026: *Mais esperto que o Diabo*, *Treine a mente, mude o cérebro*, *Você é mais forte do que pensa*, *Esteja, viva e permaneça 100% presente* e *A coragem para liderar*. **Falta:** uma frase dele sobre o que cada livro mudou e a confirmação dos autores (Napoleon Hill, Sharon Begley e Brené Brown são os autores conhecidos desses títulos; os outros dois precisam ser conferidos na capa). A meta de 15 páginas por dia é do carrossel de 1 de Dezembro, 2026. Confirmar a frase da legenda sobre a rotina.
+Lista de livros enviada por Ritter em 22 de Dezembro, 2026: *Mais esperto que o Diabo*, *Treine a mente, mude o cérebro*, *Você é mais forte do que pensa*, *Esteja, viva e permaneça 100% presente* e *A coragem para liderar*. Autores confirmados por Ritter em 22 de Dezembro, 2026: *Você é mais forte do que pensa* é uma coautoria de Dri Lucena, Albenice Menezes, Ana Liese Vilaça, Ângela Silva, Eliene Araújo, Isabel Melon Neves e Roberta Peretti (Ritter citou a editora como "Shaya"; conferir a grafia na capa); *Esteja, viva e permaneça 100% presente* é do Joel (Ritter disse "Joel J", entendido como Joel Jota; conferir na capa), com prefácio do Thiago Nigro. Napoleon Hill, Sharon Begley e Brené Brown são os autores conhecidos dos outros três títulos.
+
+**Falta:** a frase de Ritter sobre *Mais esperto que o Diabo*, *Treine a mente, mude o cérebro* e *A coragem para liderar*.
+
+**Trechos que Ritter marcou no livro do Joel** (ditos por ele em 22 de Dezembro, 2026; o slide usa um, os outros ficam como material para pautas futuras, sempre com o crédito do livro):
+
+- O sucesso é treinável.
+- Pessoas precisam de pessoas.
+- Se uma pessoa não se conhece, ela não sabe em que ponto se sustenta pra ter coragem.
+- Todo mundo nasce com predisposição pra alguma coisa, mas se ela não for trabalhada não serve pra nada.
+- Se você não sabe dizer não, não vai estar 100% presente naquilo que te interessa.
+- Se você só fica num ambiente em que é o melhor da sala, dificilmente vai crescer. Precisa ir pra outro em que é limitado, enxerga uma coisa nova pra aprender e se esforça pra melhorar.
+- Faça o que quiser, pense como quiser, mas não culpe ninguém pelos seus resultados. A meta de 15 páginas por dia é do carrossel de 1 de Dezembro, 2026. Confirmar a frase da legenda sobre a rotina.
