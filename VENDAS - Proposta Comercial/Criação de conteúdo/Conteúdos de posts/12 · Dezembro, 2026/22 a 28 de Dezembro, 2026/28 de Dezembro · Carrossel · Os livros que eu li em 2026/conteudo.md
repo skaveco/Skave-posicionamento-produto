@@ -37,7 +37,7 @@ O que eu mais marquei: se você não sabe dizer não, não vai estar 100% presen
 
 ### Slide 4
 **A coragem para liderar**, Brené Brown
-[Uma frase tua.]
+O livro em que eu mais anotei esse ano. Não existe liderança ousada sem vulnerabilidade, e a frase do Joseph Campbell que fecha o livro ficou comigo: a caverna onde você tem medo de entrar guarda o tesouro que você busca.
 
 ### Slide 5
 **Título:** Agora me indica um pra 2027. Eu leio os comentários e escolho o primeiro do ano.
@@ -47,12 +47,13 @@ O que eu mais marquei: se você não sabe dizer não, não vai estar 100% presen
 Carrossel infográfico, sem foto.
 
 - Slide 1: modelo Capa do brand kit, só o título
-- Slides 2 a 4: lombadas de livro desenhadas com o título e o autor, uma por livro, empilhadas como numa estante
+- Slides 2 e 3: lombadas de livro desenhadas com o título e o autor, uma por livro, empilhadas como numa estante
+- Slide 4: só *A coragem para liderar*, em destaque (o livro favorito do ano), com a frase do Joseph Campbell em tipografia maior
 - Slide 5: só o texto
 
 ## Legenda
 
-Em dezembro eu coloquei como meta ler 15 páginas por dia e foi a meta que mais mudou a minha rotina, porque me obrigou a parar um pouco todo dia. Esses foram os livros do ano. O *Você é mais forte do que pensa* é escrito por sete autoras, Dri Lucena, Albenice Menezes, Ana Liese Vilaça, Ângela Silva, Eliene Araújo, Isabel Melon Neves e Roberta Peretti, e o do Joel Jota tem prefácio do Thiago Nigro. Me segue que no dia 31 eu mostro o placar de todas as metas de dezembro.
+Em dezembro eu coloquei como meta ler 15 páginas por dia e foi a meta que mais mudou a minha rotina, porque me obrigou a parar um pouco todo dia. Esses foram os livros do ano, e o que eu mais anotei foi o *A coragem para liderar*, que ganhei de presente do meu amigo Gustavo Itamaro. O *Você é mais forte do que pensa* é escrito por sete autoras, Dri Lucena, Albenice Menezes, Ana Liese Vilaça, Ângela Silva, Eliene Araújo, Isabel Melon Neves e Roberta Peretti, e o do Joel Jota tem prefácio do Thiago Nigro. Me segue que no dia 31 eu mostro o placar de todas as metas de dezembro.
 
 ## Notas de produção
 
@@ -62,7 +63,9 @@ Carrossel de lista, faixa pessoal. CTA principal: comentário com indicação de
 
 Lista de livros enviada por Ritter em 22 de Dezembro, 2026: *Mais esperto que o Diabo*, *Treine a mente, mude o cérebro*, *Você é mais forte do que pensa*, *Esteja, viva e permaneça 100% presente* e *A coragem para liderar*. Autores confirmados por Ritter em 22 de Dezembro, 2026: *Você é mais forte do que pensa* é uma coautoria de Dri Lucena, Albenice Menezes, Ana Liese Vilaça, Ângela Silva, Eliene Araújo, Isabel Melon Neves e Roberta Peretti (Ritter citou a editora como "Shaya"; conferir a grafia na capa); *Esteja, viva e permaneça 100% presente* é do Joel (Ritter disse "Joel J", entendido como Joel Jota; conferir na capa), com prefácio do Thiago Nigro. Napoleon Hill, Sharon Begley e Brené Brown são os autores conhecidos dos outros três títulos.
 
-**Falta:** a frase de Ritter sobre *A coragem para liderar*.
+**Confirmar com Ritter** se pode citar o Gustavo Itamaro na legenda (e marcar o @ dele) e a grafia do sobrenome.
+
+- *A coragem para liderar* (o livro com mais anotações de Ritter, presente do amigo Gustavo Itamaro): não existe liderança ousada sem vulnerabilidade; confiança e vulnerabilidade crescem juntas, e trair uma é destruir as duas; transparência é gentileza, e a falta dela é indelicadeza; primeiro procure entender, depois ser entendido; não dá pra alcançar a coragem sem encarar a vulnerabilidade, então é preciso abraçar a dificuldade; e, no fim do livro, a frase atribuída a Joseph Campbell: "a caverna onde você tem medo de entrar guarda o tesouro que você busca", que para Ritter quer dizer assumir o medo, encontrar a própria caverna e escrever um novo final.
 
 **O que Ritter tirou dos outros livros** (dito em 22 de Dezembro, 2026; o slide resume, o resto fica como material para pautas futuras):
 
