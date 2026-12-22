@@ -5,7 +5,7 @@ O Reels de terça 22 fecha a grade da semana de 15 a 21 de Dezembro (ciclo de te
 | Data | Horário | Formato | Publicação | Funil | Pilar | Status |
 | --- | --- | --- | --- | --- | --- | --- |
 | 22 de Dezembro | 18h30 | Reels · Frase | [Liga pro último cliente que cancelou e faz essas 3 perguntas](<22 de Dezembro · Reels · Liga pro último cliente que cancelou e faz essas 3 perguntas/conteudo.md>) | Meio | Vida de fundador de SaaS | aprovado |
-| 23 de Dezembro | 12h | Carrossel · Lista | [3 coisas que eu aprendi postando todo dia desde novembro](<23 de Dezembro · Carrossel · 3 coisas que eu aprendi postando todo dia desde novembro/conteudo.md>) | Topo | Faixa pessoal · fim de ano | rascunho |
+| 23 de Dezembro | 12h | Carrossel · Lista | [As frases que eu sublinhei em 2026 e levo pra 2027](<23 de Dezembro · Carrossel · As frases que eu sublinhei em 2026 e levo pra 2027/conteudo.md>) | Topo | Faixa pessoal · fim de ano | rascunho |
 | 23 de Dezembro | 18h30 | Reels · Falado | [As promessas que todo fundador faz em dezembro](<23 de Dezembro · Reels · As promessas que todo fundador faz em dezembro/conteudo.md>) | Topo | Faixa pessoal · fim de ano | rascunho |
 | 23 de Dezembro | Stories | Stories | [Caixinha o que a tua empresa conquistou em 2026](<23 de Dezembro · Stories · Caixinha o que a tua empresa conquistou em 2026/conteudo.md>) | Topo | 1 · O mercado ainda conhece a versão antiga | rascunho |
 | 24 de Dezembro | 18h30 | Tweet | [Empreender é passar o ano explicando o que a tua empresa faz](<24 de Dezembro · Tweet · Empreender é passar o ano explicando o que a tua empresa faz/conteudo.md>) | Topo | Faixa pessoal · fim de ano | rascunho |
@@ -23,9 +23,10 @@ O Reels de terça 22 fecha a grade da semana de 15 a 21 de Dezembro (ciclo de te
 
 ## Pendências
 
-- **Livros (28/12):** Ritter mandou a lista em 22 de Dezembro; falta uma frase dele sobre cada livro e conferir dois autores.
+- **Livros (28/12):** falta a frase de Ritter sobre três livros e conferir o nome do Joel Jota na capa.
 - **Fotos e conquistas (28/12):** Ritter vai olhar o que tem com calma.
-- **Aprendizados (23/12) e o que faria diferente (29/12):** sugestões no chat em 22 de Dezembro, para Ritter escolher.
+- **Trocas de 22 de Dezembro:** o carrossel de aprendizados com o conteúdo (23/12) virou as frases do livro do Joel Jota, e o Reels do que faria diferente (29/12) virou as respostas da caixinha. Ritter não quer falar dos testes de criação de conteúdo.
+- **Caixinha (23/12):** Ritter manda as respostas até 28/12 para o Reels de 29/12.
 - **Natal (25/12):** vídeo real da noite e confirmação da brincadeira da legenda.
 - **Gravações:** promessas (23/12) e isso ou aquilo (27/12), com as respostas dele.
 - **Threads, sugestões sem arquivo:** "Ceia de Natal: alguém pergunta o que a tua empresa faz e tu responde com a versão de 2022." e "Qual foi a coisa que a tua empresa mais mudou esse ano?"
