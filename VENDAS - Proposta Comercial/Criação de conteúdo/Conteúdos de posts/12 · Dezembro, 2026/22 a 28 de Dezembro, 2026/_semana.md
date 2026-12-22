@@ -25,8 +25,8 @@ O Reels de terça 22 fecha a grade da semana de 15 a 21 de Dezembro (ciclo de te
 
 - **Livros (28/12):** falta a frase de Ritter sobre três livros e conferir o nome do Joel Jota na capa.
 - **Fotos e conquistas (28/12):** Ritter vai olhar o que tem com calma.
-- **Trocas de 22 de Dezembro:** o carrossel de aprendizados com o conteúdo (23/12) virou as frases do livro do Joel Jota, e o Reels do que faria diferente (29/12) virou as respostas da caixinha. Ritter não quer falar dos testes de criação de conteúdo.
-- **Caixinha (23/12):** Ritter manda as respostas até 28/12 para o Reels de 29/12.
+- **Trocas de 22 de Dezembro:** o carrossel de aprendizados com o conteúdo (23/12) virou as frases do livro do Joel Jota, e o Reels do que faria diferente (29/12) virou "O que eu quero pra 2027" (a caixinha fica só como interação nos stories). Ritter não quer falar dos testes de criação de conteúdo.
+- **Caixinha (23/12):** só interação nos stories, sem virar Reels.
 - **Natal (25/12):** vídeo real da noite e confirmação da brincadeira da legenda.
 - **Gravações:** promessas (23/12) e isso ou aquilo (27/12), com as respostas dele.
 - **Threads, sugestões sem arquivo:** "Ceia de Natal: alguém pergunta o que a tua empresa faz e tu responde com a versão de 2022." e "Qual foi a coisa que a tua empresa mais mudou esse ano?"
