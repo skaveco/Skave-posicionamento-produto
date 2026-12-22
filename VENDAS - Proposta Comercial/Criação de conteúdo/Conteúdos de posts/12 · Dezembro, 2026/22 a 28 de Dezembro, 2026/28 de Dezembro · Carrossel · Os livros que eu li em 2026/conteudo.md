@@ -23,10 +23,10 @@ link_arte:
 
 ### Slide 2
 **Mais esperto que o Diabo**, Napoleon Hill
-[Uma frase tua sobre o que ele mudou no teu jeito de trabalhar.]
+Estar sempre ocupado não quer dizer que a gente tá evoluindo, e sem um propósito definido a gente fica perdido e deixa o medo decidir por nós.
 
 **Treine a mente, mude o cérebro**, Sharon Begley
-[Uma frase tua.]
+A gente não tá condenado aos padrões que tem hoje, porque o que a gente repete todo dia fica, e dá pra aprender a responder diferente.
 
 ### Slide 3
 **Você é mais forte do que pensa**, Dri Lucena e coautoras
@@ -62,7 +62,12 @@ Carrossel de lista, faixa pessoal. CTA principal: comentário com indicação de
 
 Lista de livros enviada por Ritter em 22 de Dezembro, 2026: *Mais esperto que o Diabo*, *Treine a mente, mude o cérebro*, *Você é mais forte do que pensa*, *Esteja, viva e permaneça 100% presente* e *A coragem para liderar*. Autores confirmados por Ritter em 22 de Dezembro, 2026: *Você é mais forte do que pensa* é uma coautoria de Dri Lucena, Albenice Menezes, Ana Liese Vilaça, Ângela Silva, Eliene Araújo, Isabel Melon Neves e Roberta Peretti (Ritter citou a editora como "Shaya"; conferir a grafia na capa); *Esteja, viva e permaneça 100% presente* é do Joel (Ritter disse "Joel J", entendido como Joel Jota; conferir na capa), com prefácio do Thiago Nigro. Napoleon Hill, Sharon Begley e Brené Brown são os autores conhecidos dos outros três títulos.
 
-**Falta:** a frase de Ritter sobre *Mais esperto que o Diabo*, *Treine a mente, mude o cérebro* e *A coragem para liderar*.
+**Falta:** a frase de Ritter sobre *A coragem para liderar*.
+
+**O que Ritter tirou dos outros livros** (dito em 22 de Dezembro, 2026; o slide resume, o resto fica como material para pautas futuras):
+
+- *Mais esperto que o Diabo*: ter um propósito definido pra não ficar perdido, com direção clara de onde quer chegar; não deixar o medo tomar conta das decisões; pensamento crítico, pensar por si e questionar padrões e crenças impostas; e, o mais importante pra ele, evitar a alienação: estar constantemente ocupado não quer dizer evoluir.
+- *Treine a mente, mude o cérebro*: a gente não está condenado aos padrões mentais atuais, o cérebro tem plasticidade ao longo da vida; a repetição fortalece os padrões, e o que se pratica de forma contínua fica; pensamentos não precisam determinar comportamentos, dá pra reconhecer o padrão e responder de outro jeito.
 
 **Trechos que Ritter marcou no livro do Joel** (ditos por ele em 22 de Dezembro, 2026; o slide usa um, os outros ficam como material para pautas futuras, sempre com o crédito do livro):
 
