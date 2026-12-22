@@ -9,11 +9,11 @@ funil: Topo
 pilar: Faixa pessoal · fim de ano
 dor: Sem dor do cliente: post da faixa pessoal (documento 09), no conteúdo leve de fim de ano pedido por Ritter em 22 de Dezembro, 2026
 ordem: 1
-status: aprovado
-producao:
-template:
-modo_cor:
-link_arte:
+status: em produção
+producao: Claude Design
+template: Capa do brand kit + slides de frase (exemplo_23-12.py)
+modo_cor: claro
+link_arte: https://claude.ai/artifact/SxYsCMmc5oB2Xgw7eb8Vdw#page-s22-28
 ---
 
 ## Texto publicável

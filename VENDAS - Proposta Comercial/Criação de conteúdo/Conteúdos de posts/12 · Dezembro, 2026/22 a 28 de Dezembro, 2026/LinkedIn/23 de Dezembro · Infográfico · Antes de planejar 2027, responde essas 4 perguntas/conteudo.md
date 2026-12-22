@@ -9,11 +9,11 @@ funil: Meio
 pilar: 1 · O mercado ainda conhece a versão antiga
 dor: A empresa evoluiu e o mercado ainda vê a versão antiga (documentos 04 e 09)
 ordem: 1
-status: aprovado
-producao:
-template:
-modo_cor:
-link_arte:
+status: em produção
+producao: Claude Design
+template: Infográfico (exemplo_23-12.py)
+modo_cor: claro
+link_arte: https://claude.ai/artifact/SxYsCMmc5oB2Xgw7eb8Vdw#page-s22-28
 ---
 
 ## Texto publicável

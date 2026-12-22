@@ -5,7 +5,7 @@ O Reels de terça 22 fecha a grade da semana de 15 a 21 de Dezembro (ciclo de te
 | Data | Horário | Formato | Publicação | Funil | Pilar | Status |
 | --- | --- | --- | --- | --- | --- | --- |
 | 22 de Dezembro | 18h30 | Reels · Frase | [Liga pro último cliente que cancelou e faz essas 3 perguntas](<22 de Dezembro · Reels · Liga pro último cliente que cancelou e faz essas 3 perguntas/conteudo.md>) | Meio | Vida de fundador de SaaS | aprovado |
-| 23 de Dezembro | 12h | Carrossel · Lista | [As frases que eu sublinhei em 2026 e levo pra 2027](<23 de Dezembro · Carrossel · As frases que eu sublinhei em 2026 e levo pra 2027/conteudo.md>) | Topo | Faixa pessoal · fim de ano | aprovado |
+| 23 de Dezembro | 12h | Carrossel · Lista | [As frases que eu sublinhei em 2026 e levo pra 2027](<23 de Dezembro · Carrossel · As frases que eu sublinhei em 2026 e levo pra 2027/conteudo.md>) | Topo | Faixa pessoal · fim de ano | em produção |
 | 23 de Dezembro | 18h30 | Reels · Falado | [Estar ocupado o ano inteiro não quer dizer que tu evoluiu](<23 de Dezembro · Reels · Estar ocupado o ano inteiro não quer dizer que tu evoluiu/conteudo.md>) | Topo | Faixa pessoal · fim de ano | aprovado |
 | 23 de Dezembro | Stories | Stories | [Caixinha o que a tua empresa conquistou em 2026](<23 de Dezembro · Stories · Caixinha o que a tua empresa conquistou em 2026/conteudo.md>) | Topo | 1 · O mercado ainda conhece a versão antiga | aprovado |
 | 24 de Dezembro | 18h30 | Tweet | [Empreender é passar o ano explicando o que a tua empresa faz](<24 de Dezembro · Tweet · Empreender é passar o ano explicando o que a tua empresa faz/conteudo.md>) | Topo | Faixa pessoal · fim de ano | aprovado |
@@ -19,7 +19,7 @@ O Reels de terça 22 fecha a grade da semana de 15 a 21 de Dezembro (ciclo de te
 
 | Data | Horário | Formato | Publicação | Funil | Pilar | Status |
 | --- | --- | --- | --- | --- | --- | --- |
-| 23 de Dezembro | 8h30 | Infográfico | [Antes de planejar 2027, responde essas 4 perguntas](<LinkedIn/23 de Dezembro · Infográfico · Antes de planejar 2027, responde essas 4 perguntas/conteudo.md>) | Meio | 1 · O mercado ainda conhece a versão antiga | aprovado |
+| 23 de Dezembro | 8h30 | Infográfico | [Antes de planejar 2027, responde essas 4 perguntas](<LinkedIn/23 de Dezembro · Infográfico · Antes de planejar 2027, responde essas 4 perguntas/conteudo.md>) | Meio | 1 · O mercado ainda conhece a versão antiga | em produção |
 
 ## Pendências
 
