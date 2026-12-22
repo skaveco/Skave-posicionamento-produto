@@ -19,7 +19,7 @@ O Reels de terça 22 fecha a grade da semana de 15 a 21 de Dezembro (ciclo de te
 
 | Data | Horário | Formato | Publicação | Funil | Pilar | Status |
 | --- | --- | --- | --- | --- | --- | --- |
-| 23 de Dezembro | 8h30 | Infográfico | [Antes de planejar 2027, responde essas 4 perguntas](<LinkedIn/23 de Dezembro · Infográfico · Antes de planejar 2027, responde essas 4 perguntas/conteudo.md>) | Meio | 1 · O mercado ainda conhece a versão antiga | rascunho |
+| 23 de Dezembro | 8h30 | Infográfico | [Antes de planejar 2027, responde essas 4 perguntas](<LinkedIn/23 de Dezembro · Infográfico · Antes de planejar 2027, responde essas 4 perguntas/conteudo.md>) | Meio | 1 · O mercado ainda conhece a versão antiga | aprovado |
 
 ## Pendências
 

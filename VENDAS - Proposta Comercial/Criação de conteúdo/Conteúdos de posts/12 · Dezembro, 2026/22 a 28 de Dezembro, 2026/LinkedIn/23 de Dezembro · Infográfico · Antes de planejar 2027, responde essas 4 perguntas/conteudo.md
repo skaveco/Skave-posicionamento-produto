@@ -9,7 +9,7 @@ funil: Meio
 pilar: 1 · O mercado ainda conhece a versão antiga
 dor: A empresa evoluiu e o mercado ainda vê a versão antiga (documentos 04 e 09)
 ordem: 1
-status: rascunho
+status: aprovado
 producao:
 template:
 modo_cor:
