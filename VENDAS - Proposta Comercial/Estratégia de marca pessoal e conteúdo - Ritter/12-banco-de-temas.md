@@ -2,7 +2,42 @@
 
 *Ponto de partida, não calendário fechado. Selecionar temas conforme conversas reais, fatos verificáveis e resposta do público.*
 
-Toda pauta deve desenvolver uma dor atendida pelo produto, conforme [04](04-dores-e-desejos.md). Casos, histórias e opiniões são maneiras de explicar essa dor. O conteúdo produzido deve terminar com uma chamada para seguir o perfil e usar o roteiro por takes ou os textos por slides previstos em [11](11-distribuicao-formatos-e-rotina.md).
+Toda pauta deve partir de uma situação que quem lidera uma empresa de tecnologia reconhece e passar no filtro do [documento 09](09-pilares-de-comunicacao.md), desenvolvendo uma dor atendida pelo produto, conforme [04](04-dores-e-desejos.md). Casos, histórias e opiniões são maneiras de explicar essa dor. O conteúdo produzido deve terminar com uma chamada para seguir o perfil e usar o roteiro por takes ou os textos por slides previstos em [11](11-distribuicao-formatos-e-rotina.md).
+
+## Linha vigente: pautas por pilar (22 de Dezembro, 2026)
+
+Pilares do [documento 09](09-pilares-de-comunicacao.md); origem e auditoria no [documento 18](18-remapeamento-da-linha-editorial.md). Toda pauta abaixo depende de cena, projeto ou observação real confirmada por Ritter.
+
+### 1 · O mercado ainda conhece a versão antiga
+
+- **O Instagram já fala da empresa de hoje e o site ainda vende a de antes.** Observação das rodadas de prospecção (mais de 40 sites de empresas de tecnologia lidos em novembro e dezembro), sem citar empresa. Reels falado. **Primeiro teste da linha**, roteiro no documento 18; depende de Ritter confirmar a leitura.
+- **Pergunta pra IA o que a tua empresa faz.** Ritter mostra a resposta para a Skave (fato verificável na hora) e de onde a IA tirou aquilo; a decisão é o que mudar primeiro pra resposta mudar. LinkedIn ou Instagram.
+- **Explica o que o mercado ainda acha que a tua empresa faz** (série com founders locais, em collab): Ritter pergunta, o founder conta a cena dele. Depende de agenda e autorização.
+
+### 2 · A reunião que começa corrigindo
+
+- **O que o teu comercial explica nos primeiros minutos é o que a marca deveria dizer.** Opinião a partir das conversas com o time dos clientes no diagnóstico (marca vivida), sem identificar cliente. Reels falado ou carrossel de texto.
+- **Quando a apresentação promete mais do que a primeira tela entrega.** A decisão que estava na mesa num projeto (apresentação, primeira tela ou site), o que foi descartado e a consequência. LinkedIn.
+- **O teu comercial passa a reunião corrigindo o que o site disse** (adaptação da pauta do Radar "O teu vendedor inventa a tua empresa toda reunião"). Depende de uma reunião real contada por Ritter.
+
+### 3 · Comparado pelo básico
+
+- **"Plataforma completa" é lido como "faz o básico de tudo".** Glossário afinado para termos de empresa tech ("solução all-in-one", "tudo em um só lugar", "fácil de usar"), com a leitura do cliente e o que a empresa teria que decidir. Carrossel de texto. A prospecção tem muitos exemplos reais, usados sem citar empresa.
+- **Quando todo mundo coloca IA no site, a IA para de diferenciar.** Opinião de Ritter sobre o que uma empresa tech diria no lugar, sem prometer resultado. LinkedIn ou Threads.
+
+### 4 · Cresceu e ficou difícil de explicar
+
+- **Por que a MI virou Voris.** O reposicionamento com nome novo contado pela decisão. Depende de autorização e fatos confirmados (o número do case ainda tem fonte a conferir).
+- **A pergunta que a gente faz antes de tocar no logo.** Como Ritter decide entre preservar, refinar ou reconstruir uma identidade, a partir de um projeto real. Carrossel ou LinkedIn.
+- **Leads2b: o rebranding que sustentou o modelo de franquias.** Bastidor da decisão, com autorização.
+
+### Pautas recusadas
+
+- **A indicação que chega pedindo o que a gente não faz mais** (bastidor da Skave recebendo pedido de logo): proposta como primeiro teste em 21 de Dezembro, 2026, e não aprovada por Ritter.
+
+---
+
+*As seções abaixo são da linha anterior (até 21 de Dezembro, 2026). Use só o que passar no filtro do documento 09; a decisão sobre cada uma está na auditoria do documento 18.*
 
 ## Visão, rotina e valores (pautas de 2 de Dezembro, 2026)
 
@@ -15,6 +50,8 @@ Para os 1 a 2 posts semanais sobre Ritter (documento 09). Sugeridas em 2 de Deze
 
 ## Pautas de teste do Radar 100K (sugeridas em 4 de Dezembro, 2026)
 
+*Auditoria de 22 de Dezembro, 2026: "7 coisas" já foi publicada e sai; "Prometi nunca mais dar desconto" sai (sem história real registrada); "O teu vendedor inventa a tua empresa" virou pauta do pilar 2, acima.*
+
 Três reels para validar os [padrões dos virais](../Criação%20de%20conteúdo/Modelos%20de%20posts/Radar-100K-padroes-virais.md). Ritter gostou; datas e desenvolvimento ficam para a conversa da semana seguinte. Publicar na mesma semana para comparar os padrões e os CTAs.
 
 - **"7 coisas pra revisar no teu site antes de 2027"** · Reels · Lista para salvar · gancho de número. Tela: "7 COISAS PRA REVISAR NO TEU SITE ANTES DE 2027", com os 7 itens visíveis; Ritter comenta 2 ou 3. CTA: salvar. Meio · Marca que vende.
@@ -23,11 +60,15 @@ Três reels para validar os [padrões dos virais](../Criação%20de%20conteúdo/
 
 ## Pautas guardadas (15 de Dezembro, 2026)
 
+*Caso famoso, fora da linha principal desde 22 de Dezembro, 2026. Só volta se Ritter pedir.*
+
 Ritter gostou e pediu para guardar para outro dia.
 
 - **"O Nubank escolheu o roxo porque nenhum banco usava"** · Reels · Falado · Topo · Marca que vende. O roxo virou símbolo porque veio junto de uma decisão maior (banco sem tarifa e sem agência); cor diferente em produto igual não teria colado. Ideia que a pessoa leva: antes de mudar a cara, decidir em que a empresa é diferente. Tela: "O ROXO DO NUBANK VEIO DEPOIS". CTA: manda pro sócio. **Conferir a fonte** (entrevistas dos fundadores sobre a escolha da cor) antes de escrever.
 
 ## Ideias de série (guardadas em 2 de Dezembro, 2026)
+
+*Desde 22 de Dezembro, 2026: Da farda à Skave e Placar seguem na faixa pessoal; Reescrevi a frase e Raio-X só com a empresa participando, nunca reescrevendo ou expondo a home de alguém sem pedido.*
 
 Ritter achou interessante, mas preferiu não começar agora. Ficam aqui para quando quiser:
 
@@ -38,6 +79,8 @@ Ritter achou interessante, mas preferiu não começar agora. Ficam aqui para qua
 - **Raio-X de SaaS** (tela dividida, quinzenal): análise de uma home pública, só com página lida e conferida.
 
 ## Topo: assuntos por pilar
+
+*Pilares antigos. A maior parte destes assuntos serve para qualquer empresa e não passa no filtro do documento 09; reaproveite só reescrevendo a partir de uma situação de empresa de tecnologia que evoluiu.*
 
 ### Vida de fundador de SaaS
 
@@ -90,6 +133,8 @@ Ritter achou interessante, mas preferiu não começar agora. Ficam aqui para qua
 
 ## Análises de caso
 
+*Desde 22 de Dezembro, 2026, fora da linha principal: só raramente, quando o caso for de uma empresa de tecnologia que evoluiu e o mercado demorou a perceber.*
+
 Acompanhar rebrandings, crises de marca, rodadas e aquisições de SaaS, mudanças de preço em softwares e lançamentos de IA que afetem uma categoria. Selecionar apenas casos que permitam desenvolver uma dor atendida pelo produto. Usar **fato real e recente**, com fonte verificada. Distinguir notícia, interpretação de Ritter e recomendação hipotética. Não inventar resultados ou atribuir motivos internos a empresas sem evidência.
 
 ## Meio do funil
@@ -105,7 +150,7 @@ Acompanhar rebrandings, crises de marca, rodadas e aquisições de SaaS, mudanç
 
 - Case da plataforma de gestão para clínicas, somente com autorização e fatos verificáveis.
 - Depoimentos reais e antes e depois de projetos com explicação da estratégia.
-- Respostas às objeções “Preciso de tudo isso?”, “É só estética?” e “Como avaliar retorno?”.
-- O que o cliente recebe em cada oferta e convite para SaaS com produto no mercado.
+- Respostas às objeções “Preciso de tudo isso?”, “É só estética?” e “Como avaliar retorno?”, e às do Evolution: “não quero mudar tudo” e “não quero começar pelo logo”.
+- O que o cliente recebe no Brand Evolution e convite para empresas de tecnologia que já vendem. O Brand Launch só entra quando alguém perguntar.
 
 Ver [provas e medição](13-provas-e-medicao.md) antes de publicar resultados ou depoimentos.

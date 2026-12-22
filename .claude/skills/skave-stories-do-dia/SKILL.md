@@ -1,6 +1,6 @@
 ---
 name: skave-stories-do-dia
-description: "Sugere a sequência de stories do dia de Mateus Ritter (@mateusritter), quadro a quadro, a partir das 10 sequências de vendas e dos 30 ganchos do RSL (Rota Stories Lotado) guardados no repositório, adaptados ao dono de SaaS B2B e ao Posicionamento de Marca da Skave. Use sempre que o usuário pedir os stories do dia, sugestão de stories, sequência de stories, o que postar nos stories hoje ou amanhã, ou um gancho de stories."
+description: "Sugere a sequência de stories do dia de Mateus Ritter (@mateusritter), quadro a quadro, a partir das 10 sequências de vendas e dos 30 ganchos do RSL (Rota Stories Lotado) guardados no repositório, adaptados a quem lidera uma empresa de tecnologia e ao Posicionamento de Marca da Skave. Use sempre que o usuário pedir os stories do dia, sugestão de stories, sequência de stories, o que postar nos stories hoje ou amanhã, ou um gancho de stories."
 ---
 
 # Stories do dia — Ritter
@@ -11,7 +11,7 @@ Quando o usuário pedir a sugestão de stories do dia, entregue **uma sequência
 - [Ganchos-para-stories.md](../../../VENDAS%20-%20Proposta%20Comercial/Criação%20de%20conteúdo/Stories/Ganchos-para-stories.md): os 30 ganchos, a anatomia do gancho, as 6 regras e o laboratório de testes.
 - [Registro-de-stories.md](../../../VENDAS%20-%20Proposta%20Comercial/Criação%20de%20conteúdo/Stories/Registro-de-stories.md): o que já foi sugerido e postado, com as métricas.
 
-Os modelos do RSL são estrutura. O texto entregue é do Ritter, para o dono de SaaS B2B, com a dor que o Posicionamento de Marca resolve.
+Os modelos do RSL são estrutura. O texto entregue é do Ritter, para quem lidera uma empresa de tecnologia que evoluiu e ainda é vista pela versão antiga (linha editorial de 22 de Dezembro, 2026, documento 09 da estratégia), com a dor que o Posicionamento de Marca resolve.
 
 ## 1. Leia antes de sugerir
 
@@ -31,7 +31,7 @@ Parta do plano da semana do RSL, ajustado à Skave (serviço de ticket alto):
 | Dia | Sequência padrão | Na Skave |
 | --- | --- | --- |
 | Seg | 06 · Bastidores que Vendem | Bastidor real do trabalho: palestra, reunião de projeto, rascunho de posicionamento, a semana do Ritter. Cliente só aparece com autorização. |
-| Ter | 08 · Enquete Diagnóstico | Dois perfis de SaaS ligados ao tema da semana (ex.: “o seu cliente compara preço” ou “o seu cliente não entende o que você faz”). |
+| Ter | 08 · Enquete Diagnóstico | Dois perfis de empresa de tecnologia ligados ao tema da semana (ex.: “o seu cliente compara preço” ou “o seu cliente não entende o que você faz”). |
 | Qua | 10 · Convite Direto pela DM | O RSL indica a 10 no lugar da 01 para serviço e ticket alto. Com a oferta de fundador aberta, a condição é a dela (vagas reais, reunião pelo direct); use o anúncio 2.1 do script como base. A 01 (Oferta em 6 Atos) entra na abertura de uma oferta nova. |
 | Qui | 07 · Caixinha Vendedora | Junta com a caixinha semanal: responde as perguntas que chegaram. |
 | Sex | 04 · Quebra-Objeção “Tá caro” | Constrói valor pelo custo do problema (desconto dado, venda perdida, reunião que vira comparação de preço). Sem o valor da Skave: os stories 3 e 6 viram o custo do problema e o convite para a conversa no direct. |

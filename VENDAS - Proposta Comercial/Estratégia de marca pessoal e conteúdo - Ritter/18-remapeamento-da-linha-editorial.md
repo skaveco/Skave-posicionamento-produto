@@ -1,6 +1,6 @@
 # Remapeamento da linha editorial
 
-**Status: proposta de 21 de Dezembro, 2026.** Ritter achou que a linha faz sentido e trocou o primeiro teste (seção 3). Documentos, skills e regras ainda não foram atualizados. A grade já programada continua como está; a nova linha entra pela próxima pauta, substituindo peças, sem posts extras.
+**Status: aprovado e aplicado em 22 de Dezembro, 2026.** Proposta de 21 de Dezembro; Ritter aprovou a linha, trocou o primeiro teste (seção 3) e pediu a aplicação. A linha vigente está no [documento 09](09-pilares-de-comunicacao.md); este documento guarda a auditoria e o raciocínio. A grade já programada continua como está; a nova linha entra pela próxima pauta, substituindo peças, sem posts extras.
 
 **Base desta análise:** documentos 00, 03, 04, 09 e 12 desta pasta; `Linguagem-do-Ritter.md` e `CHANGELOG.md`; as pautas de 1 a 22 de Dezembro em `Conteúdos de posts/12 · Dezembro, 2026/`; os relatórios de desempenho (13 a 29 de Novembro, diagnóstico de 4 de Dezembro e Insights de 8 de Novembro a 8 de Dezembro); o resumo das propostas de Brand Launch e Brand Evolution; e `SKAVE - Posicionamento/dores-publico-alvo.md`.
 
@@ -182,9 +182,9 @@ A pergunta pede uma situação concreta, e as respostas viram material para os p
 
 Uma ou duas respostas de pessoas certas, com situação concreta, valem mais do que o post ganhar curtidas.
 
-## O que muda quando Ritter aprovar a aplicação
+## O que mudou com a aplicação (22 de Dezembro, 2026)
 
-Nada disso foi alterado ainda. Com a aprovação, entram no CHANGELOG e nos documentos:
+Registrado no CHANGELOG de `Criação de conteúdo/`:
 
 - **00, 03, 04, 09 e 12:** objetivo, público (empresa de tecnologia, sem filtro de faturamento, equipe ou modelo de receita; lideranças de marketing, comercial e produto passam a contar quando vivem a dor), dores de Evolution, pilares novos e banco de temas.
 - **Skill `skave-ideias-ritter`:** filtro editorial (situação reconhecível, teste do "tirando SaaS"), pilares e regra de fechamento.

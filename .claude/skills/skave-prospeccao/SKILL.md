@@ -1,11 +1,11 @@
 ---
 name: skave-prospeccao
-description: "Encontra e qualifica no Instagram donos e lideranças de empresas SaaS (B2B ou B2C) ativos na rede, para prospecção ativa do Posicionamento de Marca da Skave. Usa o Chrome logado do usuário (Claude in Chrome), confirma cargo, empresa, atividade recente e necessidade visível de posicionamento, e grava a lista em VENDAS - Proposta Comercial/Prospecção, na pasta de quem vai abordar (Ritter ou Seifert), por mês e semana. Use quando o usuário pedir leads, prospecção, lista de empresários ou rodar a prospecção da semana."
+description: "Encontra e qualifica no Instagram donos e lideranças de empresas de tecnologia (SaaS, app ou plataforma, B2B ou B2C) ativos na rede, para prospecção ativa do Posicionamento de Marca da Skave. Usa o Chrome logado do usuário (Claude in Chrome), confirma cargo, empresa, atividade recente e necessidade visível de posicionamento, e grava a lista em VENDAS - Proposta Comercial/Prospecção, na pasta de quem vai abordar (Ritter ou Seifert), por mês e semana. Use quando o usuário pedir leads, prospecção, lista de empresários ou rodar a prospecção da semana."
 ---
 
 # Prospecção de leads no Instagram · Skave
 
-Rode **somente quando o usuário pedir**; nunca por iniciativa própria nem como sugestão ao fim de outra tarefa. Entregue **10 leads por rodada**, salvo se o usuário pedir outro número: donos e lideranças de SaaS, B2B ou B2C (decisão de 23 de Novembro, 2026), que estão **ativos no Instagram** e cuja empresa mostra **necessidade visível de posicionamento**. Qualidade vem antes de volume: é melhor entregar 8 leads sólidos e dizer isso do que completar a lista com perfis duvidosos.
+Rode **somente quando o usuário pedir**; nunca por iniciativa própria nem como sugestão ao fim de outra tarefa. Entregue **10 leads por rodada**, salvo se o usuário pedir outro número: donos e lideranças de empresas de tecnologia que já vendem (SaaS, app, plataforma ou outro negócio em que a tecnologia é central no que vende), B2B ou B2C (decisão de 23 de Novembro, 2026, ampliada de SaaS para empresas de tecnologia em 22 de Dezembro, 2026, com a nova linha editorial do documento 09 da estratégia), que estão **ativos no Instagram** e cuja empresa mostra **necessidade visível de posicionamento**. Qualidade vem antes de volume: é melhor entregar 8 leads sólidos e dizer isso do que completar a lista com perfis duvidosos.
 
 A busca roda no Chrome do usuário, já logado no Instagram, pelas ferramentas `mcp__claude-in-chrome__*`. Se elas não estiverem disponíveis, peça ao usuário para rodar `/chrome` ou abrir a sessão com `claude --chrome`, e pare até que ele conecte.
 
@@ -24,16 +24,16 @@ Um perfil só vira lead se passar nos **quatro**. Na dúvida em qualquer um, des
 2. **Vínculo de liderança no perfil.** Vale qualquer um destes:
    - cargo explícito na bio ou no nome: CEO, fundador, founder, cofundador, sócio, CTO, CMO, CPO ou outra liderança;
    - frase que mostra que a empresa é dela: "Building @empresa", "criando o @empresa", "fundei a…", "meu SaaS @empresa", "@empresa" ao lado de "fundador" ou "founder" sem o cargo completo;
-   - **um ou mais @ de empresa na bio, mesmo sem cargo explícito.** Basta que ao menos um desses @ seja de um SaaS.
+   - **um ou mais @ de empresa na bio, mesmo sem cargo explícito.** Basta que ao menos um desses @ seja de uma empresa de tecnologia.
 
    A empresa precisa ser **atual**. Cargo só no LinkedIn ou na imprensa não basta.
-3. **Empresa identificável no perfil.** O @ da empresa ou o link do site dela na bio. Se houver só o nome da empresa (sem @ nem link), aceite quando o cargo estiver explícito. Confira que a empresa é de software (SaaS ou app, B2B ou B2C) pela bio do @ ou pelo site; agência, consultoria, software sob encomenda e serviço por mensalidade ficam de fora. Não precisa analisar o feed.
+3. **Empresa identificável no perfil.** O @ da empresa ou o link do site dela na bio. Se houver só o nome da empresa (sem @ nem link), aceite quando o cargo estiver explícito. Confira que a empresa é de tecnologia (SaaS, app, plataforma ou outro negócio em que a tecnologia é central no que vende, B2B ou B2C) pela bio do @ ou pelo site; agência, consultoria, software sob encomenda e serviço por mensalidade ficam de fora. Não precisa analisar o feed.
 4. **Ativo nos últimos dias.** Story ativo no momento da checagem (anel colorido na foto) **ou** post no feed nos últimos 7 dias. Até 14 dias pode entrar se os outros filtros forem fortes; registre a data. Perfil privado ou parado: descarte.
 
 Depois dos quatro filtros do perfil, confira a empresa:
 
-- **Não precisa estar lançado.** SaaS em pré-lançamento ou lista de espera também entra (status C); registre o momento do produto na ficha.
-- **Necessidade visível:** abra o site da empresa e procure ao menos um sinal concreto de clareza, diferenciação, coerência, percepção de valor ou desatualização, como descreve o guia (por exemplo: título genérico, vários públicos ao mesmo tempo, números que não batem, posicionamento antigo misturado ao novo, marca em domínios diferentes). Anote o trecho exato. Se o site estiver muito bem resolvido, a prioridade é baixa; só inclua se faltar volume e diga isso.
+- **Prioridade para quem já vende** (status A e B), que é o foco do Brand Evolution desde 22 de Dezembro, 2026. Produto em pré-lançamento ou lista de espera (status C) só entra se faltar volume, com prioridade média; registre o momento do produto na ficha.
+- **Necessidade visível:** abra o site da empresa e procure ao menos um sinal concreto de clareza, diferenciação, coerência, percepção de valor ou desatualização, como descreve o guia (por exemplo: título genérico, vários públicos ao mesmo tempo, números que não batem, posicionamento antigo misturado ao novo, marca em domínios diferentes). Anote o trecho exato. **Sinal mais forte desde 22 de Dezembro, 2026:** o mercado ainda vê a versão antiga, por exemplo o Instagram ou o fundador falando da empresa de hoje e o título do site na de antes, logos de clientes maiores com o site falando com quem está começando, ou ofertas e públicos que não se encaixam desde que a empresa cresceu. Se o site estiver muito bem resolvido, a prioridade é baixa; só inclua se faltar volume e diga isso.
 
 ## Onde procurar
 
@@ -41,7 +41,7 @@ Comece sempre pelo Instagram, não pela empresa. Use, nesta ordem de rendimento:
 
 1. **Sugestões de perfis parecidos.** No perfil de um lead já confirmado (veja `_leads.md`), clique no botão "Contas semelhantes" ao lado de Seguir e leia a lista com `get_page_text`, sem captura. Funciona melhor a partir de **fundadores e de perfis sobre SaaS** (como @vivendodesaas); a partir de quem trabalha com marketing, as sugestões trazem sobretudo agências e criadores. Perfil privado não mostra o botão.
 2. **Seguidos dos perfis da área.** Abra a lista "seguindo" de um perfil sobre SaaS e use a caixa de busca dentro da lista (por exemplo "saas", "ceo", "founder") para filtrar. Também valem os perfis que leads confirmados seguem, e perfis de eventos, comunidades, fundos e podcasts de SaaS (por exemplo RD Summit, Web Summit Rio, Startup Summit, ABSeed). Procure nomes com "CEO", "founder" ou "@empresa" na bio.
-3. **Busca por palavra-chave** (`instagram.com/explore/search/keyword/?q=...`): "fundador saas", "ceo saas", "meu saas", "MRR", "B2B", "meu app". Quem posta sobre isso costuma estar ativo.
+3. **Busca por palavra-chave** (`instagram.com/explore/search/keyword/?q=...`): "fundador saas", "ceo saas", "meu saas", "MRR", "B2B", "meu app", "fundador startup", "ceo plataforma". Quem posta sobre isso costuma estar ativo.
 4. **Busca por nome**, quando você já tem o nome do fundador ou do CMO por outra fonte (imprensa, site da empresa). Confirme pela bio; homônimos são comuns.
 
 Ritmo: no máximo 80 a 100 perfis visitados por sessão, sem pressa artificial e sem rolagem infinita. **Nunca** siga, curta, comente, responda story nem mande mensagem: a abordagem é sempre do usuário.

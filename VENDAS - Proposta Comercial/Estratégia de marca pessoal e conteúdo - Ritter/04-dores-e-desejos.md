@@ -2,6 +2,18 @@
 
 *Hipóteses de comunicação extraídas do material recebido. Confirmar com entrevistas, directs, calls e projetos reais antes de tratá-las como linguagem do cliente.*
 
+## Situações da linha editorial (22 de Dezembro, 2026)
+
+O público principal do conteúdo é quem lidera uma empresa de tecnologia que evoluiu e ainda é **entendida, comparada ou lembrada pela versão antiga** ([documento 09](09-pilares-de-comunicacao.md)). A dor não é "o visual tá velho", é o que a empresa perde por isso. Estas são as situações que o conteúdo procura fazer a pessoa reconhecer, trazidas por Ritter; continuam hipóteses até aparecerem com as palavras de quem viveu:
+
+- O comercial gasta parte da reunião corrigindo a impressão que o site deixou.
+- O cliente entende o produto como uma solução básica e compara pelo preço, mesmo quando a entrega é diferente.
+- Uma indicação chega pelo que a empresa fazia anos atrás, não pelo que resolve hoje.
+- O negócio ganhou ofertas, públicos ou canais e ficou difícil explicar como as coisas se encaixam.
+- A apresentação promete uma experiência que a primeira tela do produto não sustenta.
+
+As listas abaixo continuam valendo como apoio, sempre lidas por essa lente: dependência do fundador, por exemplo, entra quando ele é o único que explica a empresa de hoje, enquanto o resto do mercado conta a de antes.
+
 ## Dores práticas
 
 - É difícil explicar o valor do software em poucas palavras.

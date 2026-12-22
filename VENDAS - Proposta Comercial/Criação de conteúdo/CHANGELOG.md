@@ -2,6 +2,16 @@
 
 Registro simples das mudanças nas regras de conteúdo. A mais recente fica em cima. As regras completas estão na skill `skave-ideias-ritter`; os exemplos, em `Modelos de posts/`.
 
+## 22 de Dezembro, 2026 · Nova linha editorial: empresas de tecnologia e a versão antiga
+
+- Ritter aprovou o remapeamento da linha editorial (documento 18 da estratégia, com a auditoria da linha anterior). O público passa a ser quem lidera uma **empresa de tecnologia que já vende e entrega mais do que o mercado enxerga**, mas ainda é entendida, comparada ou lembrada pela versão antiga: fundador ou sócio primeiro, lideranças de marketing, comercial e produto também. Sem filtro de faturamento, equipe ou modelo de receita. Foco editorial no Brand Evolution.
+- **Pilares novos** (documento 09): O mercado ainda conhece a versão antiga; A reunião que começa corrigindo; Comparado pelo básico; Cresceu e ficou difícil de explicar. Mais a faixa pessoal (visão, rotina e valores). Saem como pilares: Marca que vende, Humano na era da IA (fundido no pilar 3), Anti-manada e disciplina e Networking (virou parte do pilar 1).
+- **Filtro de três perguntas** em toda pauta: tirando "SaaS" ou "tech" ela serve pra qualquer empresa? A pessoa se reconhece ou recebe uma aula? Tem a ver com a empresa ter evoluído e a marca não?
+- **Casos famosos** saem da linha principal. Abertura por cena, história ou observação; nos projetos, a decisão na mesa e o que foi descartado. Fechamento sem pergunta de venda disfarçada.
+- **Canais:** Instagram para voz e bastidores, LinkedIn para uma decisão e a consequência dela, Threads para conversa curta com cena (sem pasta nem calendário até Ritter confirmar o perfil).
+- **Primeiro teste:** Reels falado "O Instagram já fala da empresa de hoje e o site ainda vende a de antes", a partir das rodadas de prospecção, numa vaga da grade de 23 a 29 de Dezembro. A pauta da indicação pedindo logo foi recusada. O que já estava programado (Reels de 22/12) continua.
+- Atualizados: documentos 00, 03, 04, 09, 11, 12 e 18 da estratégia, as skills `skave-ideias-ritter`, `skave-prospeccao` (empresas de tecnologia, prioridade para quem já vende) e `skave-stories-do-dia`, e a `Linguagem-do-Ritter.md`.
+
 ## 16 de Dezembro, 2026 · Horário de postagem no calendário
 
 - A pedido de Ritter, cada post traz o horário de postagem indicado pela skill, com o motivo, a partir da estratégia e dos insights dos relatórios. Ficam no frontmatter do `conteudo.md` (`horario` e `horario_motivo`), e o calendário mostra o horário no card e o motivo no detalhe. Preenchidos de 15 a 22 de Dezembro: 12h nos carrosséis e no Tweet dos dias de dois posts, 18h30 nos demais; quinta à noite é o maior pico; sábado e domingo seguem às 18h30 até ter dado próprio.

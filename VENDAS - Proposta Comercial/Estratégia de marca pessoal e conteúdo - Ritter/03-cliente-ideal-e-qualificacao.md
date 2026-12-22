@@ -2,9 +2,13 @@
 
 ## Perfil para o conteúdo
 
-Dono ou sócio de SaaS B2B com produto no mercado, operação ativa e capacidade de participar e investir no projeto. Ele pode ser o principal responsável por explicar o software e perceber que a comunicação ficou atrás do produto. Aplicativos, CRMs e plataformas de gestão são exemplos de ofertas dentro do recorte.
+**Desde 22 de Dezembro, 2026** ([documento 09](09-pilares-de-comunicacao.md)): quem lidera uma empresa de tecnologia que já tem clientes, fatura e entrega um produto ou serviço melhor do que entregava no começo, mas cuja marca ainda faz o mercado enxergar a versão antiga do negócio. Tecnologia é central no que vende: SaaS, app, plataforma ou outro negócio tech. Crescer não precisa ser abrir frente nova ou captar investimento. Faturamento, tamanho de equipe e modelo de receita não são filtro.
 
-O PDF descreve também líderes com poder de decisão, faixa etária de 25 a 50 anos, equipe, operação de anúncios ou comercial e comportamento de testar soluções com IA antes da contratação. Esses sinais podem ajudar na criação de conteúdo e na conversa, mas **não são filtros obrigatórios** da prospecção vigente. Cargo de liderança sem vínculo de dono ou sócio não confirma o público prioritário.
+O conteúdo é escrito primeiro para o **fundador ou sócio** que está perto das vendas e sente o problema. **Lideranças de marketing, comercial e produto** também contam quando vivem a dor e conseguem levar a decisão adiante. A empresa tech B2B que começou a vender pra clientes maiores é um recorte em teste, não o público único. É gente que conhece o próprio produto e toma decisões de negócio: o conteúdo não presume que ela quer aprender branding.
+
+*Até 21 de Dezembro, 2026, o perfil era dono ou sócio de SaaS B2B com produto no mercado.*
+
+O PDF descreve também líderes com poder de decisão, faixa etária de 25 a 50 anos, equipe, operação de anúncios ou comercial e comportamento de testar soluções com IA antes da contratação. Esses sinais podem ajudar na criação de conteúdo e na conversa, mas **não são filtros obrigatórios** da prospecção vigente. Desde 22 de Dezembro, 2026, liderança de marketing, comercial ou produto conta quando vive a dor e consegue levar a decisão adiante; na conversa comercial, confirmar quem decide.
 
 ## Necessidades e ambições a investigar
 
@@ -16,7 +20,7 @@ O PDF descreve também líderes com poder de decisão, faixa etária de 25 a 50 
 
 ## Sinais de boa aderência
 
-- SaaS B2B com produto lançado e necessidade visível de posicionamento.
+- Empresa de tecnologia que já vende, com sinal visível de que o mercado ainda vê a versão antiga (site, apresentação ou primeira tela atrás do produto, ou mensagens que não se encaixam desde que a empresa cresceu).
 - Oferta e público suficientemente compreendidos para trabalhar a marca.
 - Dono ou sócio disponível para investigação e validações.
 - Disposição para investir e aplicar as decisões após a entrega.

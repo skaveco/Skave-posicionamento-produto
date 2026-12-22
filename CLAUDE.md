@@ -9,7 +9,7 @@ Documentação da Skave (posicionamento, produto, vendas) e operação de conte�
 - `VENDAS - Proposta Comercial/`
   - `Modelos de proposta/`: PDFs das propostas de Brand Launch e Brand Evolution e o resumo `_modelos-de-proposta.md` (estrutura, entregáveis, ticket e inconsistências a corrigir). Fonte do preço vigente.
   - `Prospecção/`: leads do Instagram separados por quem aborda, `Ritter/` e `Seifert/`, e dentro de cada um por mês e semana (`<NN · Mês, ano>/<intervalo da semana>/leads-AAAA-MM-DD.md`). O índice único `_leads.md`, na raiz, traz o responsável e o status de abordagem de cada lead. Gerados pela skill `skave-prospeccao`, rodada manualmente com o Chrome conectado.
-  - `Estratégia de marca pessoal e conteúdo - Ritter/`: estratégia editorial (dores, pilares, narrativa, banco de temas, provas).
+  - `Estratégia de marca pessoal e conteúdo - Ritter/`: estratégia editorial (dores, pilares, narrativa, banco de temas, provas). Linha editorial vigente desde 22 de Dezembro, 2026: quem lidera uma empresa de tecnologia que evoluiu e ainda é vista pela versão antiga, com quatro pilares no documento 09 e a auditoria da linha anterior no 18.
   - `Criação de conteúdo/`: operação de conteúdo.
     - `Brand-kit-mateus-ritter.md`: brand kit em texto.
     - `Ganchos-de-conteúdos.md`: repertório de ganchos.
