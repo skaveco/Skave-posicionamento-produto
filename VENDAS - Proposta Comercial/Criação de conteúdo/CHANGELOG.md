@@ -2,6 +2,10 @@
 
 Registro simples das mudanças nas regras de conteúdo. A mais recente fica em cima. As regras completas estão na skill `skave-ideias-ritter`; os exemplos, em `Modelos de posts/`.
 
+## 23 de Dezembro, 2026 · Sem degradê nas artes
+
+- Pedido de Ritter: degradê não faz parte da comunicação dele. Foto em capa entra com corte reto (recortada sobre o fundo ou em bloco), sem degradê de transição nem sombra em degradê por cima.
+
 ## 23 de Dezembro, 2026 · Prévia do feed antes de decidir a cor
 
 - Pedido de Ritter: antes de escolher o modo de cor (claro ou escuro) de um card, mandar uma prévia do feed em grade de 3 colunas, do post novo pra trás, com os posts já feitos e os próximos, mostrando as opções lado a lado. O perfil não pode parecer feed de template; tem que ter a cara dele, como no perfil da @carol.iasmim (documento 17).
