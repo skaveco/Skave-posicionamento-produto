@@ -9,7 +9,7 @@ funil: Meio
 pilar: 1 · O mercado ainda conhece a versão antiga
 dor: A empresa evoluiu e o mercado ainda vê a versão antiga (documentos 04 e 09)
 ordem: 1
-status: em produção
+status: arte pronta
 producao: Claude Design
 template: Infográfico (exemplo_23-12.py)
 modo_cor: claro
