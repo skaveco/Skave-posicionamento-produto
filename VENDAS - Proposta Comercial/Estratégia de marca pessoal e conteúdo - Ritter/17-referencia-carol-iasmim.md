@@ -29,6 +29,30 @@
 - Mentoria e workshops como assunto ou prova: seguem fora da comunicação do perfil ([01](01-posicionamento-pessoal.md)).
 - Oferta com urgência e desconto na bio: preço não entra no conteúdo ([00](00-visao-geral-e-decisoes.md)).
 
+## Releitura de 23 de Dezembro, 2026
+
+Ritter leu o perfil pelo Chrome em 23 de Dezembro, 2026: 74 posts de 23/11 a 23/12, com ficha em [planilha](anexos/carol-iasmim-posts-2026-11-23-a-2026-12-23.csv) e [relatório](anexos/carol-iasmim-relatorio-2026-12-23.pdf). Números lidos no Instagram, sem salvamentos, retenção nem vendas.
+
+**O que confirmou da análise de novembro**
+
+- Os posts mais fortes falam da vida de quem vende, não de como vender. Técnica de vendas tem alcance parecido com o resto (mediana de 44 mil views nos Reels), mas a menor reação: mediana de 1,5 mil curtidas, contra 6,8 mil do humor de vendedor e 12 mil de dinheiro e postura.
+- Oferta, prova social e bastidor ficam no fim em curtidas (medianas de 190 e 503). Ela segue separando alcance de venda.
+
+**O que mudou ou ficou mais claro**
+
+- **Diga pra quem enviar.** Posts que pedem para enviar, marcar ou compartilhar têm mediana maior nos três formatos (foto 15,7 mil contra 3,8 mil sem CTA; carrossel 14,8 mil contra 665). O pedido nomeia a pessoa: "mande ao colega que vive isso", não "compartilhe". Metade desses posts é de humor ou fé, então é indício, não prova.
+- **Post que serve de mensagem.** O melhor post de fim de ano (16,3 mil curtidas) era uma lista de clientes a agradecer que o vendedor podia mandar aos próprios clientes. Os posts de fim de ano só com observação e sem CTA ficaram por último (2,6 e 3,4 mil).
+- **Foto com texto no formato de tweet** (fundo branco, nome e frase curta) tem a maior mediana de curtidas do perfil (6,3 mil), acima de Reels (1,7 mil) e carrossel (2,9 mil). O carrossel só vai bem quando é humor em série, com a mesma estrutura de diálogo em cada slide (o campeão teve 60,6 mil).
+- **Cena com virada** é o gancho que se repete no humor: uma situação comum e um final inesperado.
+- **Responder a críticas e dúvidas reais** rende conversa: a resposta a um ataque a vendedores de consórcio teve 965 comentários com 3,8 mil curtidas.
+
+**Como entra no @mateusritter**
+
+- CTA de envio nomeia a pessoa (o sócio, o amigo que empreende, quem lidera o comercial), ligada ao assunto. Continua sem pergunta de venda disfarçada.
+- O Tweet é o formato mais barato e com melhor resposta no perfil dela; vale manter um por semana, com cena de quem lidera empresa de tecnologia.
+- Bastidor puro (rotina sem ideia) não é aposta de alcance; quando entrar, precisa de uma decisão ou cena que o público reconheça.
+- Continua fora: fé, tom de massa, oferta com urgência e mentoria como prova.
+
 ## Como medir (depois de 3 semanas)
 
 Ponto de partida em 23 de Novembro, 2026: Reels educativos com 247 a 641 views; carrosséis com 4 a 9 curtidas e nenhum comentário.
