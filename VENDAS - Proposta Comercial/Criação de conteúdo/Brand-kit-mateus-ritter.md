@@ -8,7 +8,7 @@ Este documento registra o sistema visual atual e orienta sua aplicação nos con
 
 - **Nome:** Mateus Ritter.
 - **Perfil:** @mateusritter.
-- **Descritor:** Posicionamento para SaaS B2B.
+- **Descritor:** Estrategista de Marca.
 - **Lema:** Posicione-se ou será posicionado.
 - **Papel da marca pessoal:** atrair donos e sócios de SaaS B2B para conversas sobre clareza, diferenciação e coerência de marca.
 - **Expressão desejada:** direta, séria, próxima e com personalidade. A linguagem visual usa espaço livre, hierarquia tipográfica clara, verdes sóbrios, fundos claros e fotografia pessoal.
@@ -93,7 +93,7 @@ Todos os **13 templates** atuais têm proporção **4:5**, com **1080 × 1350 px
 
 O [componente Badge](https://www.figma.com/design/KksVBnHPlxGwzjZSeKLmfv/Mateus-Ritter?node-id=17-62) reúne avatar, nome, selo e descritor. As instâncias nos templates podem ocultar o avatar quando já existe um retrato no cabeçalho.
 
-Usar a instância correspondente e preservar sua ligação com o componente. O texto atual no componente principal é **“Posicionamento para SaaS B2B”**; conferir se instâncias antigas não mantêm uma substituição local da grafia anterior.
+Usar a instância correspondente e preservar sua ligação com o componente. O descritor vigente é **“Estrategista de Marca”** (desde 23 de Dezembro, 2026, no lugar de “Posicionamento para SaaS B2B”). O componente principal no Figma e os templates do Brand Kit no Claude Design ainda trazem o texto antigo até serem atualizados: ao usar uma instância, trocar o texto e conferir se instâncias antigas não mantêm a grafia anterior.
 
 ### Fotografia
 

@@ -86,7 +86,7 @@ def capa_html(title,mode,raw=False):
   <div style="position: absolute; left: 108px; right: 108px; top: 1158px; display: flex; align-items: center; justify-content: space-between">
    <div style="display: flex; flex-direction: column; gap: 4px">
     <div style="display: flex; align-items: center; gap: 10px"><span style="font-weight: 600; font-size: 32px; color: {{{{txt}}}}">Mateus Ritter</span><svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#4193EF"></circle><path d="M7 12.5l3.2 3.2L17 9" stroke="#FFFFFF" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"></path></svg></div>
-    <span style="font-weight: 400; font-size: 26px; color: {{{{sup}}}}">Posicionamento para SaaS B2B</span>
+    <span style="font-weight: 400; font-size: 26px; color: {{{{sup}}}}">Estrategista de Marca</span>
    </div>
    <div style="width: 88px; height: 88px; box-sizing: border-box; border-radius: 50%; border: 2px solid {{{{line}}}}; display: flex; align-items: center; justify-content: center"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="{{{{txt}}}}" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></div>
   </div>

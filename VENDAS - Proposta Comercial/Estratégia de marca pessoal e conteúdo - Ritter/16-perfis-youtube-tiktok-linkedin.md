@@ -8,7 +8,7 @@ O Instagram continua como canal principal ([11](11-distribuicao-formatos-e-rotin
 
 | Elemento | Padrão |
 | --- | --- |
-| Nome | Mateus Ritter, com o descritor **Posicionamento para SaaS B2B** quando couber |
+| Nome | Mateus Ritter, com o descritor **Estrategista de Marca** quando couber |
 | Promessa | “Faça o mercado entender por que o seu SaaS vale mais, antes de a negociação começar.” ([06](06-promessa-e-diferenciais.md)) |
 | Lema | “Posicione-se ou será posicionado.” |
 | Vínculo | Cofundador da Skave (@skave_co onde a rede permite marcar) |

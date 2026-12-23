@@ -2,6 +2,12 @@
 
 Registro simples das mudanças nas regras de conteúdo. A mais recente fica em cima. As regras completas estão na skill `skave-ideias-ritter`; os exemplos, em `Modelos de posts/`.
 
+## 23 de Dezembro, 2026 · Descritor Estrategista de Marca
+
+- Pedido de Ritter: a Skave não trabalha mais só com SaaS B2B, então o descritor abaixo do nome (rodapé dos carrosséis, cabeçalho de Tweet e infográfico) passa a ser **Estrategista de Marca**, no lugar de "Posicionamento para SaaS B2B".
+- Trocado nas 23 artes de 23 a 29 de Dezembro (canvas e `arte/`), nos geradores e exemplos de `Modelos de posts/LinkedIn-infografico/`, no brand kit em texto e nos documentos 01 e 16 da estratégia.
+- Falta trocar no componente Badge do Figma e nos templates do Brand Kit no Claude Design (somente leitura daqui). Peças antigas, já publicadas, ficam como estão.
+
 ## 23 de Dezembro, 2026 · Sem degradê nas artes
 
 - Pedido de Ritter: degradê não faz parte da comunicação dele. Foto em capa entra com corte reto (recortada sobre o fundo ou em bloco), sem degradê de transição nem sombra em degradê por cima.

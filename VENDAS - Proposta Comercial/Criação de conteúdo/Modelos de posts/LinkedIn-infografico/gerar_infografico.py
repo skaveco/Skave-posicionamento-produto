@@ -17,7 +17,7 @@ h1{{margin:0;font-weight:600;font-size:52px;line-height:1.2;letter-spacing:-.01e
 .end{{font-size:34px;line-height:1.35;font-weight:500}}
 {css}
 </style></head><body><div class="p"><div class="in">
-<div class="hd"><img src="avatar.jpg"><div><div class="nm">Mateus Ritter<svg width="28" height="28" viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="#4193EF"/><path d="M7 12.5l3.2 3.2L17 9" stroke="#FFF" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="sb">Posicionamento para SaaS B2B</div></div></div>
+<div class="hd"><img src="avatar.jpg"><div><div class="nm">Mateus Ritter<svg width="28" height="28" viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="#4193EF"/><path d="M7 12.5l3.2 3.2L17 9" stroke="#FFF" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="sb">Estrategista de Marca</div></div></div>
 <h1>{title}</h1>
 {body}
 <div class="end">{end}</div>

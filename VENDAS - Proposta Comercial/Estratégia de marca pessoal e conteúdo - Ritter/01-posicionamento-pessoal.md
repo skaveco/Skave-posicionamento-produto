@@ -40,7 +40,7 @@ Ritter fala sobre pontos que o empresário costuma não ouvir, analisa o que aco
 
 | Elemento | Direção registrada |
 | --- | --- |
-| **Nome** | Mateus Ritter \| Posicionamento para SaaS B2B |
+| **Nome** | Mateus Ritter \| Estrategista de Marca |
 | **Bio** | Estruturar em **para quem + resultado** (“SaaS B2B que deixa de ser comparado por preço”) + **cofundador da @skave_co**. A frase “Posicione-se ou será posicionado” pode permanecer por fazer parte da expressão atual de Ritter. |
 | **Link** | Uma única porta de entrada: formulário que encaminha para a call. Sem site pessoal ou árvore de links nesse fluxo. |
 | **Destaques** | Reduzir de 11 para quatro: **Sobre mim · Clientes · Como funciona · Palestras**. Retirar do perfil o que vende workshop ou mentoria. |

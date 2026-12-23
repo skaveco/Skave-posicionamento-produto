@@ -6,7 +6,7 @@ As referências de infográfico que Ritter mandou estão em `LinkedIn-infografic
 
 - **O desenho nasce da pauta e do mundo do dono de SaaS:** uma agenda da semana, a tela de um celular com mensagens do time, um checklist de planejamento, uma proposta, um CRM, uma página de site, uma conversa. Algo que ele reconhece da própria rotina.
 - **Uma mensagem por imagem**, e o desenho prova essa mensagem sem precisar de explicação. Se a mensagem cabe numa frase, talvez seja Tweet e não infográfico.
-- **Visual da marca, sempre:** avatar com selo, "Mateus Ritter" e "Posicionamento para SaaS B2B" no topo; Instrument Sans; título em peso 600; cores do brand kit (`#252F25`, `#F8F8F6`, apoio `#667266` ou `#ABB9AB`, linhas `#D7D7C9` ou `#445644`, superfície `#E4E4D2` ou `#3A4A3A`); frase de fechamento embaixo. Modo claro ou escuro.
+- **Visual da marca, sempre:** avatar com selo, "Mateus Ritter" e "Estrategista de Marca" no topo; Instrument Sans; título em peso 600; cores do brand kit (`#252F25`, `#F8F8F6`, apoio `#667266` ou `#ABB9AB`, linhas `#D7D7C9` ou `#445644`, superfície `#E4E4D2` ou `#3A4A3A`); frase de fechamento embaixo. Modo claro ou escuro.
 - **Formato:** 1080 × 1350 (4:5), PNG.
 - Gerador: `gerar_infografico.py` (agenda, celular e checklist), para adaptar a cada pauta.
 
@@ -19,7 +19,7 @@ Exemplo de referência: `LinkedIn-infografico/exemplo-escuro.png` e `exemplo-cla
 
 ## Visual
 
-- Base do template Tweet: 1080 × 1350, avatar, nome com selo e "Posicionamento para SaaS B2B" no topo, Instrument Sans, cores do brand kit (`#252F25` e `#F8F8F6`, apoio `#ABB9AB` ou `#667266`, linhas `#445644` ou `#D7D7C9`). Modo claro ou escuro.
+- Base do template Tweet: 1080 × 1350, avatar, nome com selo e "Estrategista de Marca" no topo, Instrument Sans, cores do brand kit (`#252F25` e `#F8F8F6`, apoio `#ABB9AB` ou `#667266`, linhas `#445644` ou `#D7D7C9`). Modo claro ou escuro.
 - Pouca informação e muito respiro: no máximo 5 ou 6 itens, uma frase curta por item, um rótulo pequeno em cima (quando, número, nome).
 - Um destaque só (uma etiqueta, um corte), e uma frase de fechamento abaixo do quadro.
 - Nada de caixas dentro de caixas, fonte de máquina de escrever, caixa alta, texto pequeno demais ou elementos encostados.
