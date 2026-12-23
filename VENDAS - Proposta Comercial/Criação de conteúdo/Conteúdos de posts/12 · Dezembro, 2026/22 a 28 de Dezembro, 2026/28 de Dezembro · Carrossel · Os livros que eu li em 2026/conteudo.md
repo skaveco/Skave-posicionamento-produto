@@ -9,11 +9,11 @@ funil: Topo
 pilar: Faixa pessoal · fim de ano
 dor: Sem dor do cliente: post da faixa pessoal (documento 09), no conteúdo leve de fim de ano pedido por Ritter em 22 de Dezembro, 2026
 ordem: 1
-status: aprovado
+status: em produção
 producao:
-template:
-modo_cor:
-link_arte:
+template: Capa com foto real + Conteúdo + Fechamento (brand kit)
+modo_cor: capa com foto; miolo a decidir (prévia claro e escuro)
+link_arte: https://claude.ai/artifact/SxYsCMmc5oB2Xgw7eb8Vdw
 ---
 
 ## Texto publicável
@@ -22,21 +22,21 @@ link_arte:
 **Título:** Os livros que eu li em 2026 e o que cada um mudou no meu trabalho
 
 ### Slide 2
-**Mais esperto que o Diabo**, Napoleon Hill
+**Mais esperto que o Diabo**
 Estar sempre ocupado não quer dizer que a gente tá evoluindo, e sem um propósito definido a gente fica perdido e deixa o medo decidir por nós.
 
-**Treine a mente, mude o cérebro**, Sharon Begley
+**Treine a mente
 A gente não tá condenado aos padrões que tem hoje, porque o que a gente repete todo dia fica, e dá pra aprender a responder diferente.
 
 ### Slide 3
-**Você é mais forte do que pensa**, Dri Lucena e coautoras
+**Você é mais forte do que pensa**
 Histórias reais de superação que mostram que mesmo quando a situação não é favorável a gente sempre encontra um caminho.
 
-**Esteja, viva e permaneça 100% presente**, Joel Jota
+**Esteja
 O que eu mais marquei: se você não sabe dizer não, não vai estar 100% presente naquilo que te interessa.
 
 ### Slide 4
-**A coragem para liderar**, Brené Brown
+**A coragem para liderar**
 O livro em que eu mais anotei esse ano. Não existe liderança ousada sem vulnerabilidade, e a frase do Joseph Campbell que fecha o livro ficou comigo: a caverna onde você tem medo de entrar guarda o tesouro que você busca.
 
 ### Slide 5
@@ -44,16 +44,18 @@ O livro em que eu mais anotei esse ano. Não existe liderança ousada sem vulner
 
 ## Visual
 
-Carrossel infográfico, sem foto.
+Capa com foto real (decisão de Ritter em 23 de Dezembro, 2026, depois da prévia do feed): a pilha de livros na estante dele, `fotos/livros-capa.jpg`, com o título em branco sobre a parede verde, cabeçalho e rodapé da Capa do brand kit em branco. As outras três fotos da sessão ficam em `fotos/livros-alt-*.jpg`.
 
-- Slide 1: modelo Capa do brand kit, só o título
-- Slides 2 e 3: lombadas de livro desenhadas com o título e o autor, uma por livro, empilhadas como numa estante
-- Slide 4: só *A coragem para liderar*, em destaque (o livro favorito do ano), com a frase do Joseph Campbell em tipografia maior
-- Slide 5: só o texto
+- Slide 1: capa com foto, título subido pra caber acima da pilha (exceção da regra dos 416 px, por ter imagem)
+- Slides 2 e 3: dois livros por slide, só texto, nome do livro em peso 600 e o comentário na cor de apoio, sem o autor na arte (crédito na legenda)
+- Slide 4: *A coragem para liderar* com a frase do Joseph Campbell em tipografia maior
+- Slide 5: Fechamento, sem a seta
+- Os textos começam em y = 416 px nos slides 2 a 5. As lombadas desenhadas saíram, porque a foto da capa já mostra os livros.
+- O *12 Regras para a Vida* aparece na base da pilha, mas Ritter ainda não leu: fica fora do texto e da legenda.
 
 ## Legenda
 
-Em dezembro eu coloquei como meta ler 15 páginas por dia e foi a meta que mais mudou a minha rotina, porque me obrigou a parar um pouco todo dia. Esses foram os livros do ano, e o que eu mais anotei foi o *A coragem para liderar*, que ganhei de presente do meu amigo Gustavo Itamaro. O *Você é mais forte do que pensa* é escrito por sete autoras, Dri Lucena, Albenice Menezes, Ana Liese Vilaça, Ângela Silva, Eliene Araújo, Isabel Melon Neves e Roberta Peretti, e o do Joel Jota tem prefácio do Thiago Nigro. Me segue que no dia 31 eu mostro o placar de todas as metas de dezembro.
+Em dezembro eu coloquei como meta ler 15 páginas por dia e foi a meta que mais mudou a minha rotina, porque me obrigou a parar um pouco todo dia. Esses foram os livros do ano, e o que eu mais anotei foi o *A coragem para liderar*, que ganhei de presente do meu amigo Gustavo Itamaro. O *Mais esperto que o Diabo* é do Napoleon Hill, o *Treine a mente, mude o cérebro* é da Sharon Begley, o *A coragem para liderar* é da Brené Brown, o *Você é mais forte do que pensa* é escrito por sete autoras, Dri Lucena, Albenice Menezes, Ana Liese Vilaça, Ângela Silva, Eliene Araújo, Isabel Melon Neves e Roberta Peretti, e o *Esteja, viva e permaneça 100% presente* é do Joel Jota, com prefácio do Thiago Nigro. Me segue que no dia 31 eu mostro o placar de todas as metas de dezembro.
 
 ## Notas de produção
 
