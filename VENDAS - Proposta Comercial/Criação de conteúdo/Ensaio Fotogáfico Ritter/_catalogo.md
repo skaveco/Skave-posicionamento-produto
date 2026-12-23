@@ -29,6 +29,33 @@ Fonte principal de fotos reais do Ritter para posts. Os arquivos são os **origi
 | `ritter_restaurante_blazer-verde-gola-alta_sorrindo-frente.png` | Restaurante, adega ao fundo | Sorrindo aberto | Ambos | Bastidores, comemoração, encontro com parceiros | Outra pessoa no canto esquerdo: recortar para fora |
 | `ritter_palestra_camisa-branca_microfone-perfil.png` | Palestra, auditório | Autoridade, palco | Ambos | Palestras, eventos, ensino, prova de autoridade | Banner de evento de terceiros ao fundo: recortar ou desfocar se a pauta não for sobre o evento |
 
+## Ensaio completo em JPEG (enviado em 23 de Dezembro, 2026)
+
+Vinte fotos do ensaio enviadas por Ritter em JPEG, 4640 × 6960 px (uma em 3017 × 4526), 2–10 MB cada, todas abaixo do limite de 15 MB do Claude Design. Chegaram já em JPEG (o arquivo veio de um compactador); use como estão, sem converter nem comprimir de novo. Várias são a mesma pose de uma PNG da tabela acima, em resolução maior: a coluna Relação indica qual. O nome termina com o código original da câmera (`1E7A…`).
+
+| Arquivo | Cenário · fundo | Tom | Modo | Usos sugeridos | Cuidados | Relação |
+|---|---|---|---|---|---|---|
+| `ritter_estudio-cinza_colete-skave_sentado-banco_1E7A0105.jpg` | Estúdio, fundo cinza, sentado num banco, corpo inteiro | Sério, aberto | Claro | Post sobre a Skave ou sobre o fundador | Logo Skave no peito | — |
+| `ritter_estudio-cinza_colete-skave_maos-juntas_1E7A0116.jpg` | Estúdio, fundo cinza, plano americano | Firme, olhando para a câmera | Claro | Skave, autoridade, fechamento | Logo Skave no peito | — |
+| `ritter_estudio-cinza_colete-skave_mao-no-queixo-sorrindo_1E7A0121.jpg` | Estúdio, fundo cinza | Sorrindo, leve | Claro | Conquista, convite, bastidor positivo | Logo Skave parcial | — |
+| `ritter_estudio-cinza_colete-skave_mao-no-queixo-serio_1E7A0124.jpg` | Estúdio, fundo cinza | Pensativo, olhando para a câmera | Claro | Reflexão, pergunta estratégica | Logo Skave parcial | — |
+| `ritter_estudio-cinza_colete-skave_mao-no-ombro_1E7A0129.jpg` | Estúdio, fundo cinza | Firme, sério | Claro | Opinião, posicionamento firme | Logo Skave no peito | — |
+| `ritter_estudio-cinza_colete-skave_agachado-sorrindo_1E7A0172.jpg` | Estúdio, fundo cinza, agachado | Sorrindo, próximo | Claro | Bastidor, conversa, fechamento leve | Logo Skave parcial | — |
+| `ritter_estudio-cinza_blazer-verde_maos-unidas-a_1E7A0210.jpg` | Estúdio, fundo cinza, mãos unidas | Reflexivo, olhando para a câmera | Ambos | Capa com foto, reflexão, decisão | — | Versão 4:5 ajustada: `ritter_estudio-cinza_blazer-verde_maos-unidas_4x5.webp` |
+| `ritter_estudio-cinza_blazer-verde_maos-unidas-b_1E7A0211.jpg` | Estúdio, fundo cinza, mãos unidas | Reflexivo, sério | Ambos | Capa com foto, reflexão, decisão | Quase igual à 0210 | — |
+| `ritter_estudio-claro_blazer-verde_maos-enquadrando_1E7A0256.jpg` | Estúdio, fundo claro, contra-plongée | Criativo, convite | Claro | Percepção de marca, enquadrar o problema | Mãos em primeiro plano | Mesma pose da PNG `ritter_estudio-claro_blazer-verde_maos-enquadrando.png` |
+| `ritter_estudio-escuro_blazer-verde_sorrindo-perfil_1E7A0301.jpg` | Estúdio, fundo preto | Sorrindo, olhar para o lado | Escuro | Conquista, visão de futuro | Espaço à esquerda | Mesma pose da PNG `ritter_estudio-escuro_blazer-verde_sorrindo-perfil.png` |
+| `ritter_estudio-cinza_jaqueta-couro_dancando-apontando_1E7A0331.jpg` | Estúdio, fundo cinza, corpo inteiro | Leve, divertido | Claro | Humor, comemoração, fim de ano | Corpo inteiro: rende pouco em recorte horizontal | — |
+| `ritter_estudio-claro_jaqueta-couro_andando-borrado_1E7A0348.jpg` | Estúdio, fundo claro, movimento | Movimento, transição | Claro | Mudança, crescimento, sair do lugar | Borrado proposital; arquivo menor (3017 × 4526) | Mesma pose da PNG `ritter_estudio-claro_jaqueta-couro_andando-borrado.png` |
+| `ritter_estudio-escuro_jaqueta-couro_maos-unidas-pensativo_1E7A0364.jpg` | Estúdio, fundo preto | Pensativo, olhar para o lado | Escuro | Reflexão, decisão difícil | — | Mesma pose da PNG `ritter_estudio-escuro_jaqueta-couro_maos-unidas-pensativo.png` |
+| `ritter_estudio-escuro_jaqueta-couro_maos-unidas-close_1E7A0370.jpg` | Estúdio, fundo preto, close | Pensativo, olhar para cima | Escuro | Gancho reflexivo, pergunta | Close: recorte horizontal corta as mãos | — |
+| `ritter_estudio-escuro_jaqueta-couro_mao-no-rosto-close_1E7A0384.jpg` | Estúdio, fundo preto, close | Intenso, misterioso | Escuro | Ganchos fortes, provocação | — | Mesma pose da PNG `ritter_estudio-escuro_jaqueta-couro_mao-no-rosto-close.png` |
+| `ritter_estudio-claro_jaqueta-couro_sentado-sofa_1E7A0405.jpg` | Estúdio, fundo branco, sofá verde | Pensativo, olhando para a câmera | Claro | Capa com foto, reflexão | — | Versão 4:5 ajustada: `ritter_estudio-claro_jaqueta-couro_sentado-sofa_4x5.webp` (capa de 23/12) |
+| `ritter_estudio-escuro_jaqueta-oliva_perfil-fumaca-verde_1E7A0489.jpg` | Estúdio, fundo preto, fumaça verde | Dramático, olhar para cima | Escuro | Virada, visão, gancho forte | Fumaça verde: combina com a paleta | — |
+| `ritter_estudio-escuro_jaqueta-oliva_perfil-lateral_1E7A0518.jpg` | Estúdio, fundo preto | Sóbrio, perfil | Escuro | Análise, olhar de mercado | Espaço livre à esquerda | Mesma pose da PNG `ritter_estudio-escuro_jaqueta-oliva_perfil-lateral.png` |
+| `ritter_estudio-escuro_camiseta-verde_maos-no-rosto_1E7A0522.jpg` | Estúdio, fundo preto, mãos de outra pessoa no rosto | Provocação, "muitas vozes" | Escuro | Posicionamento, ruído, opinião dos outros | Mesma série do avatar; usar com cuidado para não repetir o avatar | — |
+| `ritter_estudio-escuro_camiseta-verde_mao-no-queixo_1E7A0537.jpg` | Estúdio, fundo preto | Pensativo, analítico | Escuro | Diagnóstico, pergunta estratégica | — | Mesma pose da PNG `ritter_estudio-escuro_camiseta-verde_mao-no-queixo.png` |
+
 ## Eventos e palestras
 
 Fotos naturais adicionadas em 23 de Novembro, 2026, a partir da pasta "fotos" do Drive de Ritter (https://drive.google.com/drive/folders/1V2sRFCj2h2O6iMZYt2TrpTB4xNjQafaX). São os **originais em JPEG, como vieram do Drive**: não converter nem comprimir. Todas têm menos de 15 MB e sobem direto para o Claude Design. A maioria é horizontal (3:2), o que encaixa bem na área de foto do Tweet com foto sem cortar a cabeça.
