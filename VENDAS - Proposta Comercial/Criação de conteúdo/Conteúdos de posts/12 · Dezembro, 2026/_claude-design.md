@@ -39,3 +39,4 @@ Reaproveitadas do canvas de Novembro: restaurante sorrindo de lado (`/_blob/24a6
 - Tweet da ceia de 24/12 (`d24-tweet-ceia-01`), na mesma página, em 23 de Dezembro, 2026: template Twich do brand kit, modo claro.
 - Carrossel da retrospectiva de 26/12 (`d26-carrossel-retrospectiva-01` a `05`), na mesma página, em 23 de Dezembro, 2026: modo claro, montado a partir dos artboards do carrossel de 23/12 já ajustados por Ritter.
 - Carrossel dos livros de 28/12 (`d28-carrossel-livros-01` a `05`), na mesma página, em 23 de Dezembro, 2026: capa com a foto de Ritter (asset `/_blob/e39675916f7060ba048f694ddd1d80cf`, original em `fotos/livros-capa.jpg` na pasta do post), 7 artboards (uma frase por card, com A coragem para liderar e a frase do Campbell juntos), miolo no modo escuro (verde) com ícone de livro.
+- Carrossel dos livros de 28/12 fechado em 23 de Dezembro, 2026, com os ajustes de Ritter no canvas; PNGs em `arte/01.png` a `07.png`.

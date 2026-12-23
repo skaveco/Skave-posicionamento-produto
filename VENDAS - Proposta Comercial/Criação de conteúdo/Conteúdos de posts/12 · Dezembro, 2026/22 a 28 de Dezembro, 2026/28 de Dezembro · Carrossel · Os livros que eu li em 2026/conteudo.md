@@ -9,7 +9,7 @@ funil: Topo
 pilar: Faixa pessoal · fim de ano
 dor: Sem dor do cliente: post da faixa pessoal (documento 09), no conteúdo leve de fim de ano pedido por Ritter em 22 de Dezembro, 2026
 ordem: 1
-status: em produção
+status: arte pronta
 producao:
 template: Capa com foto real + Conteúdo + Fechamento (brand kit)
 modo_cor: escuro (verde), capa com foto real
@@ -39,11 +39,11 @@ O que eu mais marquei: se você não sabe dizer não, não vai estar 100% presen
 
 ### Slide 6
 **A coragem para liderar**
-O livro em que eu mais anotei esse ano. Não existe liderança ousada sem vulnerabilidade, e a frase do Joseph Campbell que fecha o livro ficou comigo:
+O livro em que eu mais anotei esse ano. Não existe liderança ousada sem vulnerabilidade, e a frase do Joseph Campbell que fecha o livro me marcou muito foi:
 “A caverna onde você tem medo de entrar guarda o tesouro que você busca.”
 
 ### Slide 7
-**Título:** Agora me indica um pra 2027. Eu leio os comentários e escolho o primeiro do ano.
+**Título:** Me indica um pra 2027 que já quero montar minha lista do ano👇
 
 ## Visual
 
@@ -61,6 +61,8 @@ Capa com foto real (decisão de Ritter em 23 de Dezembro, 2026, depois da prévi
 Em dezembro eu coloquei como meta ler 15 páginas por dia e foi a meta que mais mudou a minha rotina, porque me obrigou a parar um pouco todo dia. Esses foram os livros do ano, e o que eu mais anotei foi o *A coragem para liderar*, que ganhei de presente do meu amigo Gustavo Itamaro. O *Mais esperto que o Diabo* é do Napoleon Hill, o *Treine a mente, mude o cérebro* é da Sharon Begley, o *A coragem para liderar* é da Brené Brown, o *Você é mais forte do que pensa* é escrito por sete autoras, Dri Lucena, Albenice Menezes, Ana Liese Vilaça, Ângela Silva, Eliene Araújo, Isabel Melon Neves e Roberta Peretti, e o *Esteja, viva e permaneça 100% presente* é do Joel Jota, com prefácio do Thiago Nigro. Me segue que no dia 31 eu mostro o placar de todas as metas de dezembro.
 
 ## Notas de produção
+
+- 23 de Dezembro, 2026: Ritter ajustou no canvas antes de fechar: frases do miolo em peso 500, título da capa mais abaixo, introdução de *A coragem para liderar* reescrita e o fechamento trocado por "Me indica um pra 2027 que já quero montar minha lista do ano👇". PNGs exportados da versão dele.
 
 Carrossel de lista, faixa pessoal. CTA principal: comentário com indicação de livro (pergunta de verdade). Convite para seguir na legenda. O número de slides acompanha a quantidade de livros (máximo de cinco slides).
 
