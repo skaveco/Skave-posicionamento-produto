@@ -4,7 +4,7 @@ O Reels de terça 22 fecha a grade da semana de 15 a 21 de Dezembro (ciclo de te
 
 | Data | Horário | Formato | Publicação | Funil | Pilar | Status |
 | --- | --- | --- | --- | --- | --- | --- |
-| 22 de Dezembro | 18h30 | Reels · Frase | [Liga pro último cliente que cancelou e faz essas 3 perguntas](<22 de Dezembro · Reels · Liga pro último cliente que cancelou e faz essas 3 perguntas/conteudo.md>) | Meio | Vida de fundador de SaaS | aprovado |
+| 22 de Dezembro | 18h30 | Reels · Frase | [Liga pro último cliente que cancelou e faz essas 3 perguntas](<22 de Dezembro · Reels · Liga pro último cliente que cancelou e faz essas 3 perguntas/conteudo.md>) | Meio | Vida de fundador de SaaS | publicado |
 | 23 de Dezembro | 12h | Carrossel · Lista | [As frases que eu sublinhei em 2026 e levo pra 2027](<23 de Dezembro · Carrossel · As frases que eu sublinhei em 2026 e levo pra 2027/conteudo.md>) | Topo | Faixa pessoal · fim de ano | arte pronta |
 | 23 de Dezembro | 18h30 | Reels · Falado | [Estar ocupado o ano inteiro não quer dizer que tu evoluiu](<23 de Dezembro · Reels · Estar ocupado o ano inteiro não quer dizer que tu evoluiu/conteudo.md>) | Topo | Faixa pessoal · fim de ano | aprovado |
 | 23 de Dezembro | Stories | Stories | [Caixinha o que a tua empresa conquistou em 2026](<23 de Dezembro · Stories · Caixinha o que a tua empresa conquistou em 2026/conteudo.md>) | Topo | 1 · O mercado ainda conhece a versão antiga | aprovado |

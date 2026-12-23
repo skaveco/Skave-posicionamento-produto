@@ -121,6 +121,8 @@ O [Calendário de conteúdos](https://claude.ai/artifact/T3DQXBTVPCYaDKvso5y7xJ)
 3. Envie tudo com `ArtifactData` `batch` (até 50 por chamada): `set` com `file_path` para cada JSON do manifest, com `if_version` quando o documento já existir; `delete` com `if_version` para documentos do banco que não estão mais no manifest (publicação apagada ou com título/data alterados, que muda o `doc_id`).
 4. Informe numa linha que o calendário foi atualizado.
 
+Quando o `ArtifactData` não estiver disponível (sessões na nuvem, desde 23 de Dezembro, 2026), use as ferramentas equivalentes do servidor de artifacts: `db_list` (com `as_file: true`) no lugar do `list` e `db_write_files` (até 50 por chamada, com `ifVersion` para quem já existe) no lugar do `batch`; apagar é com `db_write` (`op: delete`). A pasta de saída do script deve ficar dentro do repositório (por exemplo `.sync-tmp/`, apagada no fim), porque o `db_write_files` pode recusar arquivos em `/tmp`.
+
 O banco só aceita escrita do dono do artifact; quem recebe o link compartilhado apenas visualiza.
 
 ## Planejar a semana
