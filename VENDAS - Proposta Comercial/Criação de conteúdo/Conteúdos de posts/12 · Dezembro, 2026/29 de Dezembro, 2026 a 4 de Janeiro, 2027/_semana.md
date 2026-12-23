@@ -4,8 +4,8 @@ Fecha a grade leve de fim de ano pedida por Ritter em 22 de Dezembro, 2026. O Re
 
 | Data | Horário | Formato | Publicação | Funil | Pilar | Status |
 | --- | --- | --- | --- | --- | --- | --- |
-| 29 de Dezembro | 18h30 | Tweet | [Obrigado ao sócio que ouviu todas as minhas ideias ruins de 2026](<29 de Dezembro · Tweet · Obrigado ao sócio que ouviu todas as minhas ideias ruins de 2026/conteudo.md>) | Topo | Faixa pessoal · fim de ano | rascunho |
+| 29 de Dezembro | 18h30 | Tweet | [Obrigado ao sócio que ouviu todas as minhas ideias ruins de 2026](<29 de Dezembro · Tweet · Obrigado ao sócio que ouviu todas as minhas ideias ruins de 2026/conteudo.md>) | Topo | Faixa pessoal · fim de ano | aprovado |
 
 ## Pendências
 
-- **29/12, 18h30:** Ritter aprova o texto do Tweet pro sócio; depois, arte no template branco.
+- **29/12, 18h30:** arte do Tweet pro sócio no template branco.

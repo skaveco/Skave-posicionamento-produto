@@ -9,7 +9,7 @@ funil: Topo
 pilar: Faixa pessoal · fim de ano
 dor: Sem dor do cliente: post da faixa pessoal (documento 09), no conteúdo leve de fim de ano pedido por Ritter em 22 de Dezembro, 2026
 ordem: 1
-status: rascunho
+status: aprovado
 producao:
 template:
 modo_cor:
@@ -31,4 +31,4 @@ Tweet que serve de mensagem pronta: a pessoa manda pro próprio sócio. Substitu
 
 ## Base e dependências
 
-Texto em rascunho: Ritter confirma se a frase e a menção ao Seifert na legenda servem. Sem marcar o Seifert sem combinar.
+Texto aprovado por Ritter em 23 de Dezembro, 2026, com a menção ao Seifert na legenda. Sem marcar o Seifert sem combinar.
