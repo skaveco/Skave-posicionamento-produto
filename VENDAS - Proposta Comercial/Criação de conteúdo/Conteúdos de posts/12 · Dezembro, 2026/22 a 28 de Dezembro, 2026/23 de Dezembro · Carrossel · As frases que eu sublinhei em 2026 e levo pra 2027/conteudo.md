@@ -56,6 +56,8 @@ Essas são as frases que eu deixei marcadas no *Esteja, viva e permaneça 100% p
 
 ## Notas de produção
 
+- 23 de Dezembro, 2026: capa trocada por foto de Ritter (`ritter_estudio-claro_jaqueta-couro_sentado-sofa_4x5.webp`, enviada por ele já em 4:5), aproximada no rosto e na mão no queixo. Título em branco embaixo, sobre a jaqueta, com a seta ao lado; a capa fica sem rodapé (pedido dele) e sem degradê. Os outros slides seguem como estavam. Postagem movida do meio-dia para a tarde.
+
 Carrossel de frases, faixa pessoal, leve de fim de ano. Substitui a pauta "3 coisas que eu aprendi postando todo dia desde novembro", recusada por Ritter em 22 de Dezembro, 2026: ele não quer falar dos testes de criação de conteúdo. Oito slides, exceção ao limite de cinco pedida por Ritter (uma frase por tela). CTA principal: comentário (pergunta de verdade). Convite para seguir na legenda.
 
 ## Base e dependências
