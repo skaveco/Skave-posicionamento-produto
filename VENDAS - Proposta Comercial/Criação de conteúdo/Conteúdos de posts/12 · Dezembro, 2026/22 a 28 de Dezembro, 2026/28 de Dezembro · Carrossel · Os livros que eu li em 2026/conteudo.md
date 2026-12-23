@@ -62,6 +62,8 @@ Em dezembro eu coloquei como meta ler 15 páginas por dia e foi a meta que mais 
 
 ## Notas de produção
 
+- Capa com degradê sobre a foto dos livros mantida por decisão de Ritter (23 de Dezembro, 2026), como exceção à regra sem degradê, que vale para as próximas peças.
+
 - 23 de Dezembro, 2026: Ritter ajustou no canvas antes de fechar: frases do miolo em peso 500, título da capa mais abaixo, introdução de *A coragem para liderar* reescrita e o fechamento trocado por "Me indica um pra 2027 que já quero montar minha lista do ano👇". PNGs exportados da versão dele.
 
 Carrossel de lista, faixa pessoal. CTA principal: comentário com indicação de livro (pergunta de verdade). Convite para seguir na legenda. O número de slides acompanha a quantidade de livros (máximo de cinco slides).
