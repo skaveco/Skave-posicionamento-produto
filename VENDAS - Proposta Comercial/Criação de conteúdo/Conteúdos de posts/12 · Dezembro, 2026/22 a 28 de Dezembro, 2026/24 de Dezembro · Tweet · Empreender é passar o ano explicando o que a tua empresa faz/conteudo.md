@@ -23,11 +23,11 @@ Empreender é passar o ano inteiro explicando o que a tua empresa faz e chegar n
 
 ## Legenda
 
-Feliz Natal pra ti que passou o ano explicando a tua empresa pra cliente, pra sócio, pra time e agora pra família. Hoje pode responder só "trabalho com tecnologia" e pegar mais um pedaço de pernil. Me segue que em janeiro eu volto falando de como fazer o mercado entender a tua empresa de hoje.
+Feliz Natal pra ti que passou o ano explicando a tua empresa pra cliente, pra sócio, pra time e agora pra família. Hoje pode responder só "trabalho com tecnologia" e pegar mais um pedaço de pernil. Manda pro teu amigo que empreende e vai passar a ceia explicando a empresa de novo.
 
 ## Notas de produção
 
-Tweet de Natal, tom leve e de humor, como Ritter pediu em 22 de Dezembro, 2026. Template branco. Frase 1 aprovada por Ritter em 22 de Dezembro, 2026 (as outras duas opções saíram). CTA: nenhum além da própria frase. Convite para seguir na legenda.
+Tweet de Natal, tom leve e de humor, como Ritter pediu em 22 de Dezembro, 2026. Template branco. Frase 1 aprovada por Ritter em 22 de Dezembro, 2026 (as outras duas opções saíram). CTA na legenda: enviar ao amigo que empreende, no lugar do convite para seguir. Ajuste de 23 de Dezembro, 2026, a partir da releitura da @carol.iasmim (documento 17): o CTA nomeia pra quem enviar.
 
 ## Base e dependências
 

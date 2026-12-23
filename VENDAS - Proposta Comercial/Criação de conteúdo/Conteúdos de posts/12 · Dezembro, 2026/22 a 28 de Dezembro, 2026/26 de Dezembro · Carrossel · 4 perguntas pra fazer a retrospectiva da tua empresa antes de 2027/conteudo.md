@@ -37,7 +37,7 @@ O que sai também muda a empresa, só que ninguém de fora fica sabendo.
 Depois das três respostas lê a primeira frase dele e vê se ela ainda fala da empresa de janeiro.
 
 ### Slide 5
-**Título:** Salva e faz com o teu sócio antes do dia 31.
+**Título:** Manda pro teu sócio e respondam juntos antes do dia 31.
 
 ## Visual
 
@@ -55,7 +55,7 @@ Eu gosto de fazer essas perguntas no fim do ano porque a empresa muda muito em d
 
 ## Notas de produção
 
-Carrossel de lista, retrospectiva leve de fim de ano com a nova linha editorial (pilar 1). CTA principal: salvar. Convite para seguir na legenda.
+Carrossel de lista, retrospectiva leve de fim de ano com a nova linha editorial (pilar 1). CTA principal: enviar ao sócio (era salvar). Ajuste de 23 de Dezembro, 2026, a partir da releitura da @carol.iasmim (documento 17): o CTA nomeia pra quem enviar. Convite para seguir na legenda.
 
 ## Base e dependências
 

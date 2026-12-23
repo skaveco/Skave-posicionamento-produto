@@ -2,6 +2,12 @@
 
 Registro simples das mudanças nas regras de conteúdo. A mais recente fica em cima. As regras completas estão na skill `skave-ideias-ritter`; os exemplos, em `Modelos de posts/`.
 
+## 23 de Dezembro, 2026 · CTA de envio que nomeia a pessoa (releitura da @carol.iasmim)
+
+- Releitura do perfil da @carol.iasmim (74 posts de 23/11 a 23/12) no documento 17, com planilha e relatório em `anexos/`.
+- **CTA de envio nomeia a pessoa:** "manda pro teu sócio", "manda pro amigo que empreende", no lugar de "compartilhe" ou de só pedir pra seguir. Continua sem pergunta de venda disfarçada.
+- Aplicado na grade: legenda do Tweet de 24/12 e do Reels de 23/12, slide 5 do carrossel de 26/12 ("Manda pro teu sócio e respondam juntos antes do dia 31.") e, em 29/12, um Tweet de mensagem pronta pro sócio no lugar do Reels de bastidor do último dia normal.
+
 ## 23 de Dezembro, 2026 · Artes sem marca-texto e sem crédito, fundo do carrossel do brand kit
 
 - Pedido de Ritter ao revisar as artes de 23/12: **sem marca-texto** (faixa de cor atrás de palavras) nos carrosséis e infográficos, porque não faz parte da identidade visual. Destaque, quando houver, só por peso ou pela cor de apoio, como no template Conteúdo.

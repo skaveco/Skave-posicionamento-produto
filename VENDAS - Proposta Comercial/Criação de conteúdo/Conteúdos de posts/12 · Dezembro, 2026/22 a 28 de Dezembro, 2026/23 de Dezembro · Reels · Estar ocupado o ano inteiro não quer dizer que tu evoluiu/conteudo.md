@@ -53,11 +53,13 @@ Antes de o ano virar, separa dez minutos e responde só uma coisa: o que tu fez 
 
 ## Legenda
 
-Essa ideia eu tirei do *Mais esperto que o Diabo*, do Napoleon Hill, e ela me pegou porque dezembro é justamente quando a gente para e olha pra trás. Agenda cheia dá a sensação de progresso, mas sem uma direção clara ela só cansa. No dia 28 eu mostro os outros livros que eu li esse ano. Me segue que em 2027 eu continuo dividindo o que eu aprendo no caminho.
+Essa ideia eu tirei do *Mais esperto que o Diabo*, do Napoleon Hill, e ela me pegou porque dezembro é justamente quando a gente para e olha pra trás. Agenda cheia dá a sensação de progresso, mas sem uma direção clara ela só cansa. No dia 28 eu mostro os outros livros que eu li esse ano. Me segue que em 2027 eu continuo dividindo o que eu aprendo no caminho. Manda pra quem passou o ano correndo.
 
 ## Notas de produção
 
 **Formato: Opinião do founder** (gravação natural, de 30 a 45 segundos, sem decorar; selfie, de preferência num lugar calmo, combinando com o tom reflexivo). **Padrão Radar:** Frase + defesa · gancho de afirmação. Substitui "As promessas que todo fundador faz em dezembro", recusada por Ritter em 22 de Dezembro, 2026. CTA principal: comentário (pergunta de verdade). Convite para seguir na legenda.
+
+Legenda termina pedindo envio ("Manda pra quem passou o ano correndo."); gravação e fechamento falado não mudam. Ajuste de 23 de Dezembro, 2026, a partir da releitura da @carol.iasmim (documento 17): o CTA nomeia pra quem enviar.
 
 ## Base e dependências
 
