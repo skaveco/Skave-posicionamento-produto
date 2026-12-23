@@ -39,12 +39,10 @@ O que eu mais marquei: se você não sabe dizer não, não vai estar 100% presen
 
 ### Slide 6
 **A coragem para liderar**
-O livro em que eu mais anotei esse ano. Não existe liderança ousada sem vulnerabilidade, e a frase do Joseph Campbell que fecha o livro ficou comigo.
-
-### Slide 7
+O livro em que eu mais anotei esse ano. Não existe liderança ousada sem vulnerabilidade, e a frase do Joseph Campbell que fecha o livro ficou comigo:
 “A caverna onde você tem medo de entrar guarda o tesouro que você busca.”
 
-### Slide 8
+### Slide 7
 **Título:** Agora me indica um pra 2027. Eu leio os comentários e escolho o primeiro do ano.
 
 ## Visual
@@ -53,8 +51,8 @@ Capa com foto real (decisão de Ritter em 23 de Dezembro, 2026, depois da prévi
 
 - Miolo no modo escuro (verde `#2F3B2F`), escolhido por Ritter pra combinar com a foto.
 - Uma frase por card (pedido de Ritter): um livro por slide, com um ícone de livro pequeno e o nome do livro na cor de apoio acima da frase, que começa em y = 416 px. Sem o autor na arte (crédito na legenda).
-- Slide 7: só a frase do Joseph Campbell, em tipografia maior.
-- Slide 8: Fechamento, sem a seta.
+- Slide 6: *A coragem para liderar* num card só (pedido de Ritter): a introdução em tamanho menor, na cor de apoio, começando em 416 px, e a frase do Joseph Campbell embaixo, em tipografia maior.
+- Slide 7: Fechamento, sem a seta.
 - Capa: título subido pra caber acima da pilha (exceção da regra dos 416 px, por ter imagem).
 - O *12 Regras para a Vida* aparece na base da pilha, mas Ritter ainda não leu: fica fora do texto e da legenda.
 
