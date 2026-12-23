@@ -50,6 +50,7 @@ Status: `rascunho` → `aprovado` → `em produção` → `arte pronta` → `pub
 - Sem marca-texto e sem crédito escrito na arte (pedido de 23 de Dezembro, 2026): destaque só por peso ou cor de apoio, crédito de livro ou autor na legenda. Carrossel usa o fundo `#F3F3E7` (claro) ou `#2F3B2F` (escuro) do brand kit; `#F8F8F6` / `#252F25` só em Tweet e infográfico do LinkedIn.
 - Cabeçalho e rodapé em todos os slides do carrossel (pedido de 23 de Dezembro, 2026): os slides internos usam o mesmo cabeçalho (categoria, avatar, lema) e rodapé (assinatura e seta) da capa; o último segue o Fechamento do brand kit, sem a seta.
 - Texto na mesma linha em todo o carrossel (pedido de 23 de Dezembro, 2026): em slides só de texto, capa incluída, a primeira linha do texto principal fica na mesma altura (y = 416 px), sem centralizar cada slide; rótulo pequeno (número da pergunta) fica acima da linha. Com imagem, ilustração ou gráfico, avaliar caso a caso.
+- Prévia do feed antes da cor (pedido de 23 de Dezembro, 2026): o modo de cor de cada card só é decidido depois de Ritter ver uma prévia do feed em grade (posts feitos e próximos, opções lado a lado), salva na pasta da semana como `_previa-feed-AAAA-MM-DD.png`. O perfil não pode parecer feed de template.
 - Fotos vêm do catálogo do ensaio, sem perguntar. Prioridade para as fotos naturais de palestras e eventos; as de estúdio entram de forma pontual, no máximo uma ou duas peças por semana (decisão de 23 de Novembro, 2026). Nunca gerar imagem com o rosto ou o corpo do Ritter.
 
 ## Trabalho a dois
