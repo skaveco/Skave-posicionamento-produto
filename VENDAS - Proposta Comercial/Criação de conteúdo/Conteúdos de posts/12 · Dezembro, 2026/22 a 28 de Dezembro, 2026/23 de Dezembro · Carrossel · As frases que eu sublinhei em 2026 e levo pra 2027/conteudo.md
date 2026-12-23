@@ -47,7 +47,7 @@ link_arte: https://claude.ai/artifact/SxYsCMmc5oB2Xgw7eb8Vdw#page-s22-28
 Carrossel infográfico, sem foto. As frases são o elemento principal, em tipografia grande, com respiro.
 
 - Slide 1: modelo Capa do brand kit, só o título
-- Slides 2 a 7: uma frase por slide (pedido de Ritter em 22 de Dezembro, 2026), com um traço de marca-texto desenhado atrás de uma palavra-chave ("treinável", "pessoas", "trabalhada", "coragem", "melhores que você", "resultados"), e o crédito pequeno no rodapé: "Joel Jota, *Esteja, viva e permaneça 100% presente*"
+- Slides 2 a 7: uma frase por slide (pedido de Ritter em 22 de Dezembro, 2026), só a tipografia, sem marca-texto e sem crédito na arte (ajuste de 23 de Dezembro, 2026); o crédito do livro fica na legenda
 - Slide 8: só o texto
 
 ## Legenda
@@ -60,4 +60,4 @@ Carrossel de frases, faixa pessoal, leve de fim de ano. Substitui a pauta "3 coi
 
 ## Base e dependências
 
-Trechos que Ritter marcou no livro e leu em 22 de Dezembro, 2026, com redação ajustada só na concordância. A frase da sala foi corrigida por Ritter no mesmo dia: a ideia do livro é estar em salas com pessoas melhores, que desafiam e fazem aprender, e nunca ser o melhor da sala. Crédito ao livro e ao autor no slide e na legenda. **Conferir na capa** o nome do autor (Ritter disse "Joel J"). A frase "se você não sabe dizer não…" ficou de fora porque está no carrossel dos livros de 28/12.
+Trechos que Ritter marcou no livro e leu em 22 de Dezembro, 2026, com redação ajustada só na concordância. A frase da sala foi corrigida por Ritter no mesmo dia: a ideia do livro é estar em salas com pessoas melhores, que desafiam e fazem aprender, e nunca ser o melhor da sala. Crédito ao livro e ao autor só na legenda. **Conferir na capa** o nome do autor (Ritter disse "Joel J"). A frase "se você não sabe dizer não…" ficou de fora porque está no carrossel dos livros de 28/12.

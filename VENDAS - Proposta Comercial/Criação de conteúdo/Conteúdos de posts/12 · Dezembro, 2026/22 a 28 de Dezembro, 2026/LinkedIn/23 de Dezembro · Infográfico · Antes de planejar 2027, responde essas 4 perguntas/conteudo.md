@@ -19,7 +19,7 @@ link_arte: https://claude.ai/artifact/SxYsCMmc5oB2Xgw7eb8Vdw#page-s22-28
 ## Texto publicável
 
 ### Anexo
-Imagem `arte/arte.png` (1080 × 1350), infográfico "Antes de planejar 2027": linha do tempo de janeiro a dezembro com as quatro perguntas em marcadores (o que a empresa faz hoje que não fazia em janeiro, que cliente ninguém imaginava atender, o que parou de fazer, se o site já sabe de tudo isso), e no fim uma página de site com a primeira frase marcada "janeiro". Padrão visual da marca, pouco texto.
+Imagem `arte/arte.png` (1080 × 1350), infográfico "Antes de planejar 2027, responde essas 4 perguntas": só o título e as quatro perguntas numeradas (Ritter tirou a linha do tempo, a página de site e a frase final no canvas em 23 de Dezembro, 2026). Padrão visual da marca, pouco texto.
 
 ## Legenda
 

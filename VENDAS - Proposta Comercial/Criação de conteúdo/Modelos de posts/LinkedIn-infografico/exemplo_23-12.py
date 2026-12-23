@@ -1,6 +1,8 @@
 # Artes de 23 de Dezembro, 2026 (modo claro, pedido de Ritter): carrossel "As frases que eu sublinhei em 2026 e levo pra 2027"
 # (capa do brand kit, uma frase por slide, fechamento só texto) e infográfico do LinkedIn "Antes de planejar 2027".
 # Reaproveita o cabeçalho de exemplo_15-12_southwest.py e os helpers de UI de exemplo_17-22-12_ui.py.
+# Ajuste de Ritter em 23 de Dezembro, 2026: sem marca-texto, sem crédito do livro na arte, fundo do carrossel #F3F3E7
+# (Background/Secondary do brand kit) e capa em peso 600; o infográfico ficou só com título e perguntas.
 # Uso: rode numa pasta de trabalho; grava dc/ (artboards do canvas) e pv/ (prévias, precisam de avatar.jpg ao lado).
 import os
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -18,11 +20,11 @@ def MARK(t):
     return f'<span style="background: linear-gradient(transparent 58%, {T("soft")} 58%, {T("soft")} 92%, transparent 92%); padding: 0 6px; margin: 0 -6px">{e(t)}</span>'
 
 def QUOTE(antes, chave, depois, size):
-    txt = e(antes) + MARK(chave) + e(depois)
+    txt = e(antes) + e(chave) + e(depois)
     q = (f'<p style="margin: 0; font-size: {size}px; line-height: 1.15; font-weight: 600; letter-spacing: -0.02em; color: {T("txt")}; text-wrap: balance">'
-         f'<span style="color: {T("sup")}">“</span>{txt}<span style="color: {T("sup")}">”</span></p>')
+         f'“{txt}”</p>')
     rule = f'<i style="display: block; width: 64px; height: 4px; border-radius: 2px; background: {T("line")}"></i>'
-    return FRAME(STACK(q, STACK(rule, LABEL(CREDITO), gap=24), gap=72), 'center')
+    return FRAME(q, 'center')
 
 FRASES = [
     ('O sucesso é ', 'treinável', '.', 96),

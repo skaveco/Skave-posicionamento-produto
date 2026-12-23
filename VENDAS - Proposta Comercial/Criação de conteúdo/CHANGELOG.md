@@ -2,6 +2,12 @@
 
 Registro simples das mudanças nas regras de conteúdo. A mais recente fica em cima. As regras completas estão na skill `skave-ideias-ritter`; os exemplos, em `Modelos de posts/`.
 
+## 23 de Dezembro, 2026 · Artes sem marca-texto e sem crédito, fundo do carrossel do brand kit
+
+- Pedido de Ritter ao revisar as artes de 23/12: **sem marca-texto** (faixa de cor atrás de palavras) nos carrosséis e infográficos, porque não faz parte da identidade visual. Destaque, quando houver, só por peso ou pela cor de apoio, como no template Conteúdo.
+- **Sem crédito de livro ou autor escrito na arte.** O crédito vai na legenda.
+- **Cores conferidas com o brand kit:** carrossel com fundo `#F3F3E7` no claro e `#2F3B2F` no escuro (Background/Secondary), texto principal `#252F25` / `#F8F8F6` e apoio `#667266` / `#ABB9AB`, aspas na mesma cor do texto. O fundo `#F8F8F6` / `#252F25` fica só para Tweet e infográfico do LinkedIn.
+
 ## 22 de Dezembro, 2026 · Nova linha editorial: empresas de tecnologia e a versão antiga
 
 - Ritter aprovou o remapeamento da linha editorial (documento 18 da estratégia, com a auditoria da linha anterior). O público passa a ser quem lidera uma **empresa de tecnologia que já vende e entrega mais do que o mercado enxerga**, mas ainda é entendida, comparada ou lembrada pela versão antiga: fundador ou sócio primeiro, lideranças de marketing, comercial e produto também. Sem filtro de faturamento, equipe ou modelo de receita. Foco editorial no Brand Evolution.
