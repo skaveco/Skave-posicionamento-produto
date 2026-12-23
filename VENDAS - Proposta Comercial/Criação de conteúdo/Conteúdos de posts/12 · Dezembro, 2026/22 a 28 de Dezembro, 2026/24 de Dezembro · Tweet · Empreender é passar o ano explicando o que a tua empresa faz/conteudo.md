@@ -9,7 +9,7 @@ funil: Topo
 pilar: Faixa pessoal · fim de ano
 dor: Sem dor do cliente: post da faixa pessoal (documento 09), no conteúdo leve de fim de ano pedido por Ritter em 22 de Dezembro, 2026
 ordem: 1
-status: em produção
+status: arte pronta
 producao: Claude Design
 template: Tweet (Twich do brand kit)
 modo_cor: claro
