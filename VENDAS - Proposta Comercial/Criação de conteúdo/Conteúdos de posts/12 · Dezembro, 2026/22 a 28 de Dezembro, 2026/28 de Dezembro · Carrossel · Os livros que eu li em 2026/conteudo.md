@@ -12,7 +12,7 @@ ordem: 1
 status: em produção
 producao:
 template: Capa com foto real + Conteúdo + Fechamento (brand kit)
-modo_cor: capa com foto; miolo a decidir (prévia claro e escuro)
+modo_cor: escuro (verde), capa com foto real
 link_arte: https://claude.ai/artifact/SxYsCMmc5oB2Xgw7eb8Vdw
 ---
 
@@ -25,32 +25,37 @@ link_arte: https://claude.ai/artifact/SxYsCMmc5oB2Xgw7eb8Vdw
 **Mais esperto que o Diabo**
 Estar sempre ocupado não quer dizer que a gente tá evoluindo, e sem um propósito definido a gente fica perdido e deixa o medo decidir por nós.
 
-**Treine a mente
+### Slide 3
+**Treine a mente, mude o cérebro**
 A gente não tá condenado aos padrões que tem hoje, porque o que a gente repete todo dia fica, e dá pra aprender a responder diferente.
 
-### Slide 3
+### Slide 4
 **Você é mais forte do que pensa**
 Histórias reais de superação que mostram que mesmo quando a situação não é favorável a gente sempre encontra um caminho.
 
-**Esteja
+### Slide 5
+**Esteja, viva e permaneça 100% presente**
 O que eu mais marquei: se você não sabe dizer não, não vai estar 100% presente naquilo que te interessa.
 
-### Slide 4
+### Slide 6
 **A coragem para liderar**
-O livro em que eu mais anotei esse ano. Não existe liderança ousada sem vulnerabilidade, e a frase do Joseph Campbell que fecha o livro ficou comigo: a caverna onde você tem medo de entrar guarda o tesouro que você busca.
+O livro em que eu mais anotei esse ano. Não existe liderança ousada sem vulnerabilidade, e a frase do Joseph Campbell que fecha o livro ficou comigo.
 
-### Slide 5
+### Slide 7
+“A caverna onde você tem medo de entrar guarda o tesouro que você busca.”
+
+### Slide 8
 **Título:** Agora me indica um pra 2027. Eu leio os comentários e escolho o primeiro do ano.
 
 ## Visual
 
-Capa com foto real (decisão de Ritter em 23 de Dezembro, 2026, depois da prévia do feed): a pilha de livros na estante dele, `fotos/livros-capa.jpg`, com o título em branco sobre a parede verde, cabeçalho e rodapé da Capa do brand kit em branco. As outras três fotos da sessão ficam em `fotos/livros-alt-*.jpg`.
+Capa com foto real (decisão de Ritter em 23 de Dezembro, 2026, depois da prévia do feed): a pilha de livros na estante dele, `fotos/livros-capa.jpg`, com o título em branco sobre a parede verde e cabeçalho e rodapé da Capa do brand kit em branco. As outras três fotos da sessão ficam em `fotos/livros-alt-*.jpg`.
 
-- Slide 1: capa com foto, título subido pra caber acima da pilha (exceção da regra dos 416 px, por ter imagem)
-- Slides 2 e 3: dois livros por slide, só texto, nome do livro em peso 600 e o comentário na cor de apoio, sem o autor na arte (crédito na legenda)
-- Slide 4: *A coragem para liderar* com a frase do Joseph Campbell em tipografia maior
-- Slide 5: Fechamento, sem a seta
-- Os textos começam em y = 416 px nos slides 2 a 5. As lombadas desenhadas saíram, porque a foto da capa já mostra os livros.
+- Miolo no modo escuro (verde `#2F3B2F`), escolhido por Ritter pra combinar com a foto.
+- Uma frase por card (pedido de Ritter): um livro por slide, com um ícone de livro pequeno e o nome do livro na cor de apoio acima da frase, que começa em y = 416 px. Sem o autor na arte (crédito na legenda).
+- Slide 7: só a frase do Joseph Campbell, em tipografia maior.
+- Slide 8: Fechamento, sem a seta.
+- Capa: título subido pra caber acima da pilha (exceção da regra dos 416 px, por ter imagem).
 - O *12 Regras para a Vida* aparece na base da pilha, mas Ritter ainda não leu: fica fora do texto e da legenda.
 
 ## Legenda
