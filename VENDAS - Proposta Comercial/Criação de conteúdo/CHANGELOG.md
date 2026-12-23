@@ -2,6 +2,11 @@
 
 Registro simples das mudanças nas regras de conteúdo. A mais recente fica em cima. As regras completas estão na skill `skave-ideias-ritter`; os exemplos, em `Modelos de posts/`.
 
+## 23 de Dezembro, 2026 · Cabeçalho e rodapé da capa em todos os slides do carrossel
+
+- Pedido de Ritter: os slides do carrossel seguem o mesmo template da capa, com o cabeçalho (categoria, avatar no centro e lema) e o rodapé (assinatura e seta). O último slide segue o Fechamento do brand kit: mesmo cabeçalho e assinatura, sem a seta. Deixa de valer, nos carrosséis, a assinatura no topo usada nos slides internos dos infográficos. O infográfico do LinkedIn não muda.
+- Aplicado nos carrosséis de 23/12 (PNGs refeitos) e de 26/12.
+
 ## 23 de Dezembro, 2026 · CTA de envio que nomeia a pessoa (releitura da @carol.iasmim)
 
 - Releitura do perfil da @carol.iasmim (74 posts de 23/11 a 23/12) no documento 17, com planilha e relatório em `anexos/`.
