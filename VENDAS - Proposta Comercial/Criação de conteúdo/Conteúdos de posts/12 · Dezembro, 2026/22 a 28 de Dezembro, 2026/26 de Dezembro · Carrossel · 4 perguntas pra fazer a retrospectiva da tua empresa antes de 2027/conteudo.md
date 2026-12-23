@@ -9,7 +9,7 @@ funil: Meio
 pilar: 1 · O mercado ainda conhece a versão antiga
 dor: A marca parece menos madura que a operação; a empresa evoluiu e o mercado ainda vê a versão antiga (documentos 04 e 09)
 ordem: 1
-status: em produção
+status: arte pronta
 producao: Claude Design
 template: Capa do brand kit + slides de texto (base do carrossel de 23/12)
 modo_cor: claro
