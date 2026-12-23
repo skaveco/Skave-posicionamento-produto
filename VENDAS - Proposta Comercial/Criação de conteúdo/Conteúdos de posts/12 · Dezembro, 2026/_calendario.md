@@ -6,4 +6,4 @@
 | [8 a 14 de Dezembro, 2026](<8 a 14 de Dezembro, 2026/_semana.md>) | 21 | 0 | 0 | 0 | 0 | 21 |
 | [15 a 21 de Dezembro, 2026](<15 a 21 de Dezembro, 2026/_semana.md>) | 9 | 0 | 0 | 0 | 0 | 9 |
 | [22 a 28 de Dezembro, 2026](<22 a 28 de Dezembro, 2026/_semana.md>) | 10 | 1 | 5 | 0 | 4 | 0 |
-| [29 de Dezembro, 2026 a 4 de Janeiro, 2027](<29 de Dezembro, 2026 a 4 de Janeiro, 2027/_semana.md>) | 1 | 0 | 1 | 0 | 0 | 0 |
+| [29 de Dezembro, 2026 a 4 de Janeiro, 2027](<29 de Dezembro, 2026 a 4 de Janeiro, 2027/_semana.md>) | 1 | 0 | 0 | 1 | 0 | 0 |
