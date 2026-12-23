@@ -2,6 +2,13 @@
 
 Registro simples das mudanças nas regras de conteúdo. A mais recente fica em cima. As regras completas estão na skill `skave-ideias-ritter`; os exemplos, em `Modelos de posts/`.
 
+## 23 de Dezembro, 2026 · Texto na mesma linha em todos os slides do carrossel
+
+- Pedido de Ritter: em carrossel só de texto, o texto principal começa na mesma altura em todos os slides, capa incluída, pra não pular quando a pessoa passa o card. Deixa de centralizar verticalmente cada slide.
+- Medida: a primeira linha do título ou da frase fica em y = 416 px (área de conteúdo com `padding-top: 242px` a partir de 174 px, alinhada ao topo). Rótulo pequeno acima do texto, como o número da pergunta, sobe pra fora dessa linha, e a frase continua em 416 px.
+- Slides com imagem, ilustração, tabela ou gráfico são avaliados caso a caso, mantendo a mesma linha quando der.
+- Aplicado nos carrosséis de 23/12 (PNGs refeitos) e de 26/12.
+
 ## 23 de Dezembro, 2026 · Cabeçalho e rodapé da capa em todos os slides do carrossel
 
 - Pedido de Ritter: os slides do carrossel seguem o mesmo template da capa, com o cabeçalho (categoria, avatar no centro e lema) e o rodapé (assinatura e seta). O último slide segue o Fechamento do brand kit: mesmo cabeçalho e assinatura, sem a seta. Deixa de valer, nos carrosséis, a assinatura no topo usada nos slides internos dos infográficos. O infográfico do LinkedIn não muda.
