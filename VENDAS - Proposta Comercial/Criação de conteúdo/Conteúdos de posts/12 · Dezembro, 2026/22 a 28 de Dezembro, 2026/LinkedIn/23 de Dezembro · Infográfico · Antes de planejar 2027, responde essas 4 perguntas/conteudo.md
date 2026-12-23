@@ -31,15 +31,15 @@ Em doze meses entra produto novo, entra cliente maior, sai coisa que a empresa f
 
 A consequência aparece no ano seguinte: a meta nova vai ser vendida com o discurso velho, e o comercial passa as primeiras reuniões explicando que a empresa faz mais do que parece.
 
-Por isso eu faria quatro perguntas com o sócio antes de abrir a planilha de 2027: o que a empresa faz hoje que não fazia em janeiro, que cliente ninguém imaginava atender, o que parou de fazer e se o site já sabe de tudo isso.
+Por isso eu faria quatro perguntas com o sócio antes de abrir a planilha de 2027: o que a empresa faz hoje que não fazia em janeiro, que cliente ninguém imaginava atender, o que parou de fazer e do que mais se orgulha em 2026.
 
-A última costuma ser a mais desconfortável. Qual das quatro foi a mais difícil de responder aí?
+Qual das quatro foi a mais difícil de responder aí?
 
 #Posicionamento #Planejamento2027 #Marca
 
 ## Notas de produção
 
-Versão LinkedIn da retrospectiva do carrossel de 26 de Dezembro, pela decisão e pela consequência (pilar 1). No LinkedIn, o post é a legenda; sem convite para seguir e sem "tua".
+Versão LinkedIn da retrospectiva do carrossel de 26 de Dezembro (a pergunta 4 sobre o site saiu em 23 de Dezembro, 2026, como no carrossel, e virou "Do que a empresa mais se orgulha em 2026?"), pela decisão e pela consequência (pilar 1). No LinkedIn, o post é a legenda; sem convite para seguir e sem "tua".
 
 ## Base e dependências
 
