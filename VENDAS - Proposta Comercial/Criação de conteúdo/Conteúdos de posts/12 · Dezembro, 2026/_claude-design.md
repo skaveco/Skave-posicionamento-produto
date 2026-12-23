@@ -37,3 +37,4 @@ Reaproveitadas do canvas de Novembro: restaurante sorrindo de lado (`/_blob/24a6
 - Página `22 a 28 de Dezembro, 2026` (id `s22-28`), no mesmo canvas, em 22 de Dezembro, 2026: infográfico do LinkedIn de 23/12 (`d23-linkedin-perguntas-01`) e carrossel das frases de 23/12 (`d23-carrossel-frases-01` a `08`), 9 artboards, modo claro.
 - Gerador: `Modelos de posts/LinkedIn-infografico/exemplo_23-12.py` (grava `dc/` e `pv/`; as prévias precisam de `avatar.jpg`, o asset `ec1fa96dc175db7beb969dc68f4f35df` do canvas).
 - Tweet da ceia de 24/12 (`d24-tweet-ceia-01`), na mesma página, em 23 de Dezembro, 2026: template Twich do brand kit, modo claro.
+- Carrossel da retrospectiva de 26/12 (`d26-carrossel-retrospectiva-01` a `05`), na mesma página, em 23 de Dezembro, 2026: modo claro, montado a partir dos artboards do carrossel de 23/12 já ajustados por Ritter.

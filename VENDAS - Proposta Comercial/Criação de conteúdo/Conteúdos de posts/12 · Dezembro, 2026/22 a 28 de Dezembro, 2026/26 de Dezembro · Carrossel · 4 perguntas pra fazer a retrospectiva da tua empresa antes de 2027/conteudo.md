@@ -9,11 +9,11 @@ funil: Meio
 pilar: 1 · O mercado ainda conhece a versão antiga
 dor: A marca parece menos madura que a operação; a empresa evoluiu e o mercado ainda vê a versão antiga (documentos 04 e 09)
 ordem: 1
-status: aprovado
-producao:
-template:
-modo_cor:
-link_arte:
+status: em produção
+producao: Claude Design
+template: Capa do brand kit + slides de texto (base do carrossel de 23/12)
+modo_cor: claro
+link_arte: https://claude.ai/artifact/SxYsCMmc5oB2Xgw7eb8Vdw#page-s22-28
 ---
 
 ## Texto publicável
@@ -41,7 +41,7 @@ Depois das três respostas lê a primeira frase dele e vê se ela ainda fala da 
 
 ## Visual
 
-Carrossel infográfico, sem foto, um desenho por slide.
+Carrossel infográfico, sem foto. Na produção (23 de Dezembro, 2026) os desenhos previstos abaixo saíram e ficou só tipografia, seguindo o ajuste que Ritter fez no infográfico do LinkedIn de 23/12 (tirou a linha do tempo e a página de site).
 
 - Slide 1: modelo Capa do brand kit, só o título
 - Slide 2: linha do tempo de janeiro a dezembro com três marcadores ("produto novo", "cliente maior", "time"), e um card de cliente com o rótulo "nem imaginava"
