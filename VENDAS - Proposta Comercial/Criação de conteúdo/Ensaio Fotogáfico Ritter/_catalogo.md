@@ -63,6 +63,7 @@ Duas palestras:
 | `ritter_palestra-bni_camisa-branca_olhando-camera-dedo-erguido.jpg` | Vertical, olhando para a câmera, dedo erguido | "Presta atenção" | Gancho, alerta, CTA | Vertical; banner BNI à direita |
 | `ritter_palestra-case-skave_colete-skave_apontando-telao.jpg` | Frame de vídeo: colete Skave, apontando o telão com o case de uma plataforma para clínicas | Autoridade, prova | Case, Skave, bastidor de projeto | **Resolução baixa (1910 × 1085)**: use pequena, nunca de fundo inteiro. Case de cliente no telão: só com autorização |
 | `ritter_estudio-cinza_polo-off-white_bracos-cruzados.jpg` | Estúdio, fundo cinza, braços cruzados, olhando para a câmera | Firme, autoridade | Uso pontual: fechamento firme, post sobre Ritter | Estúdio (uso pontual) |
+| `ritter_estudio-claro_jaqueta-couro_sentado-mao-no-queixo.jpg` | Estúdio, fundo branco, sentado num sofá verde | Pensativo, olhando para a câmera | Claro | Reflexão, frases, retrospectiva | Enviada por Ritter em 23 de Dezembro, 2026, em JPEG. Fundo branco: dá pra recortar sobre fundo claro. Capa do carrossel das frases de 23/12 (se aprovada) |
 
 **Ficaram no Drive, fora do repositório:**
 - **22 fotos acima de 10 MB**, que o conector do Drive não baixa: IMG_8448, IMG_4117, IMG_4127 e ANG_1194, 1195, 1198, 1260, 1261, 1264, 1265, 1268, 1272, 1273, 1274, 1275, 1277, 1278, 1279, 1281, 1282, 1283 e 1284. Para entrarem, Ritter pode anexá-las no chat ou deixar uma versão menor no Drive.
