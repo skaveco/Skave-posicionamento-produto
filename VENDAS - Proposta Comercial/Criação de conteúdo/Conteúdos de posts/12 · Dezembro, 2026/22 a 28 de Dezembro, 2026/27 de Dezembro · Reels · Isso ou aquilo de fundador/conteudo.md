@@ -20,7 +20,7 @@ link_arte:
 ## Texto publicável
 
 ### Take 1
-Isso ou aquilo de fundador, eu respondo rápido e sem pensar muito.
+Responde sem pensar muito:
 
 ### Take 2
 Café ou energético? [tua resposta]
@@ -38,13 +38,7 @@ Planilha ou sistema? [tua resposta]
 Vender ou entregar? [tua resposta]
 
 ### Take 7
-Logo novo ou site novo? [tua resposta, e se quiser um "nenhum dos dois, primeiro a frase"]
-
-### Take 8
-Férias em janeiro ou trabalhar em janeiro? [tua resposta]
-
-### Take 9
-Agora tu, comenta as tuas respostas aqui que eu quero ver quem escolheu áudio.
+Logo novo ou site novo? "Ah, daí tem que me seguir pra saber quais as melhores decisões pra tomar."
 
 ## Opções de gancho
 
@@ -62,13 +56,13 @@ Agora tu, comenta as tuas respostas aqui que eu quero ver quem escolheu áudio.
 
 ## Texto na tela
 
-- Takes 1 a 2: "ISSO OU AQUILO DE FUNDADOR"
+- Takes 1 a 2: "RESPONDE SEM PENSAR MUITO"
 
 ## Como gravar
 
 - Cortes rápidos: alguém fora do quadro faz a pergunta (ou ela aparece escrita na tela) e tu responde na hora, uma palavra ou uma frase curta.
 - As respostas são tuas, ditas na gravação. Se alguma render uma piada, deixa.
-- Cerca de 30 segundos no total.
+- Cerca de 25 segundos no total. A última pergunta não tem resposta direta: o convite pra seguir fecha o vídeo (ajuste de Ritter em 26 de Dezembro, 2026, que tirou a pergunta das férias e o pedido de comentário).
 
 ## Legenda
 
