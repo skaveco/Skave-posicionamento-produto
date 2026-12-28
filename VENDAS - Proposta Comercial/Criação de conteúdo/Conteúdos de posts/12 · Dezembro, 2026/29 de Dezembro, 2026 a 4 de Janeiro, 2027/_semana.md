@@ -5,9 +5,9 @@ Fecha a grade leve de fim de ano pedida por Ritter em 22 de Dezembro, 2026. O Re
 | Data | Horário | Formato | Publicação | Funil | Pilar | Status |
 | --- | --- | --- | --- | --- | --- | --- |
 | 29 de Dezembro | 18h30 | Tweet | [Obrigado ao sócio que ouviu todas as minhas ideias ruins de 2026](<29 de Dezembro · Tweet · Obrigado ao sócio que ouviu todas as minhas ideias ruins de 2026/conteudo.md>) | Topo | Faixa pessoal · fim de ano | arte pronta |
-| 30 de Dezembro | 18h30 | Reels · Frase | [A frase que eu mais repeti em 2026](<30 de Dezembro · Reels · A frase que eu mais repeti em 2026/conteudo.md>) | Topo | 1 · O mercado ainda conhece a versão antiga | rascunho |
-| 31 de Dezembro | 12h | Reels · Frase | [Empreender é terminar o ano cansado e já com três ideias novas pra janeiro](<31 de Dezembro · Reels · Empreender é terminar o ano cansado e já com três ideias novas pra janeiro/conteudo.md>) | Topo | Faixa pessoal · fim de ano | rascunho |
-| 1 de Janeiro | 18h30 | Reels · Falado | [O meu desejo de 2027 pra quem lidera uma empresa de tecnologia](<1 de Janeiro · Reels · O meu desejo de 2027 pra quem lidera uma empresa de tecnologia/conteudo.md>) | Topo | 2 · A reunião que começa corrigindo | rascunho |
+| 30 de Dezembro | 18h30 | Reels · Frase | [A frase que eu mais repeti em 2026](<30 de Dezembro · Reels · A frase que eu mais repeti em 2026/conteudo.md>) | Topo | 1 · O mercado ainda conhece a versão antiga | aprovado |
+| 31 de Dezembro | 12h | Reels · Frase | [Empreender é terminar o ano cansado e já com três ideias novas pra janeiro](<31 de Dezembro · Reels · Empreender é terminar o ano cansado e já com três ideias novas pra janeiro/conteudo.md>) | Topo | Faixa pessoal · fim de ano | aprovado |
+| 1 de Janeiro | 18h30 | Reels · Falado | [O meu desejo de 2027 pra quem lidera uma empresa de tecnologia](<1 de Janeiro · Reels · O meu desejo de 2027 pra quem lidera uma empresa de tecnologia/conteudo.md>) | Topo | 2 · A reunião que começa corrigindo | aprovado |
 
 ## Pendências
 

@@ -10,7 +10,7 @@ funil: Topo
 pilar: 2 · A reunião que começa corrigindo
 dor: Valor difícil de explicar: o cliente só entende o que a empresa faz na reunião (documento 04)
 ordem: 1
-status: rascunho
+status: aprovado
 producao:
 template:
 modo_cor:
