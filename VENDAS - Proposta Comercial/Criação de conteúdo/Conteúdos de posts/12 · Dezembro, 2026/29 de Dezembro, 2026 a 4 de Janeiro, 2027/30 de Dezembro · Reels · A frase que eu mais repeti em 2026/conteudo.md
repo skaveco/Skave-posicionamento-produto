@@ -42,18 +42,16 @@ Trecho real de palestra de Ritter em 2026 (palco, microfone, plateia), de prefer
 
 ## Legenda
 
-Ela tá no topo de todo post meu e eu falei em palco, em reunião e em conversa de corredor esse ano inteiro.
+Ela tá no topo de todo post meu e eu falei em palco, em reunião e em conversa de corredor esse ano inteiro. @mateusritter
 
-O motivo é simples: a empresa evolui, entra produto novo, entra cliente maior, e se ninguém conta isso pro mercado, ele continua escolhendo pela versão que lembra. Aí o cliente compara pelo básico e a conversa vira preço, mesmo quando a entrega já é outra.
+Se posicionar é decidir como a sua empresa quer ser lembrada antes que alguém decida por você. Se você não tem claro essa mensagem sempre vai ser refém da percepção das pessoas em relação a sua empresa.
 
-Se posicionar é decidir como a sua empresa quer ser lembrada antes que alguém decida por você.
-
-Me segue que em 2027 eu continuo falando disso, com mais bastidor dos projetos.
+A pergunta que deixo pra você para 2027 é: vai se mexer ou vai esperar que o público defina quem sua empresa é?
 
 ## Notas de produção
 
-**Padrão Radar:** Frase + defesa · gancho de frase forte. **Formato viral: Curiosidade** (trecho de palestra com a frase na tela, conteúdo na legenda). Pauta escolhida por Ritter em 28 de Dezembro, 2026, no lugar das 7 ondas, com a frase trocada por ele para "ou você se posiciona ou o mercado posiciona você". CTA: ler a legenda. Convite para seguir na legenda.
+**Padrão Radar:** Frase + defesa · gancho de frase forte. **Formato viral: Curiosidade** (trecho de palestra com a frase na tela, conteúdo na legenda). Pauta escolhida por Ritter em 28 de Dezembro, 2026, no lugar das 7 ondas, com a frase trocada por ele para "ou você se posiciona ou o mercado posiciona você". CTA: ler a legenda, que termina com uma pergunta pra 2027. Legenda reescrita por Ritter em 28 de Dezembro, 2026, sem o convite para seguir.
 
 ## Base e dependências
 
-Depende de um trecho de vídeo de palestra de 2026. "Ela tá no topo de todo post meu" se refere ao lema "Posicione-se ou será posicionado" do cabeçalho dos carrosséis; palco, reunião e corredor precisam ser confirmados por Ritter.
+Depende de um trecho de vídeo de palestra de 2026. "Ela tá no topo de todo post meu" se refere ao lema "Posicione-se ou será posicionado" do cabeçalho dos carrosséis; palco, reunião e corredor confirmados por Ritter na legenda que ele escreveu.
