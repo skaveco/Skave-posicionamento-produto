@@ -10,7 +10,7 @@ funil: Topo
 pilar: 1 · O mercado ainda conhece a versão antiga
 dor: Marca aquém da operação: o mercado escolhe pela versão que lembra (documento 04)
 ordem: 1
-status: aprovado
+status: publicado
 producao:
 template:
 modo_cor:
